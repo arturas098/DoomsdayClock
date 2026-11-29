@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-11-28T20:03:43.196415+00:00",
+  "fetched_at": "2026-11-29T01:16:24.526987+00:00",
   "source": "Google News RSS + LRT English",
   "query": "(war OR invasion OR ceasefire OR nuclear OR missile OR \"terror attack\" OR pandemic OR outbreak OR bioweapon OR genocide OR earthquake OR tsunami OR wildfire OR flood OR \"artificial intelligence\") when:1d",
   "source_status": {
     "google_news_items": 35,
-    "lrt_english_items": 8,
+    "lrt_english_items": 7,
     "errors": []
   },
   "items": [
@@ -39,16 +39,6 @@
       "sourcecountry": "LT"
     },
     {
-      "title": "Who are the five Lithuanians suspected of working for Russian state media?",
-      "url": "https://www.lrt.lt/en/news-in-english/19/3126174/who-are-the-five-lithuanians-suspected-of-working-for-russian-state-media",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": null,
-      "domain": "LRT English",
-      "language": "English",
-      "sourcecountry": "LT"
-    },
-    {
       "title": "Lithuanian prepaid SIM cards found in Russian drones used against Ukraine – media",
       "url": "https://www.lrt.lt/en/news-in-english/19/3124066/lithuanian-prepaid-sim-cards-found-in-russian-drones-used-against-ukraine-media",
       "category": "CONFLICT",
@@ -69,77 +59,117 @@
       "sourcecountry": "LT"
     },
     {
-      "title": "Magnitude 5 earthquake hits Los Angeles area - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EV0JXYWlvTFRyT05wbV9pYWVjZzI5Q0s5VzNVdGo0bEdQbzV0cDFiZFhhU0tOTklMRUhVVWZZWmNPaVFpSjlQdjkyaFMwRFY2VEpqbXJuNmlQbVAtQ1ZVWkl2UkJ2Z0hLNF82aHVZdTRwWXJGdGdYT09n?oc=5",
+      "title": "Nausėda: Lithuania may consider closing border with Russia following plot in Estonia",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3116219/nauseda-lithuania-may-consider-closing-border-with-russia-following-plot-in-estonia",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": null,
+      "domain": "LRT English",
+      "language": "English",
+      "sourcecountry": "LT"
+    },
+    {
+      "title": "A magnitude 5 earthquake rattles Southern California, followed by 4.5 aftershock - Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85Z3pOaFg3cENvUVEzQVRtdzNZemVBWnIwOEhnOWlidVJTQ3lweWN1UXBKMElZUUs0SDR0bjZtRUZ0djM5bEIxcEV3ZVhhZ3Eybm91VHRuYUJHR3h6Vjk2aHExVmRydlFpemFESGMwZC1zb1R0bGJTbkxB?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-28T19:50:00+00:00",
-      "domain": "The Guardian",
+      "seen": "2026-11-28T22:53:00+00:00",
+      "domain": "Los Angeles Times",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "5.0 magnitude earthquake strikes Manhattan Beach area, USGS says - ABC7 Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ01vcUVBUGJGWFhhMTlsZjE3Q1RIVXhKUzg0SkNZN2drX0FGWFk2cnd0UlNwaFltWEY4bVdKQWVoOU82VFBnTDlXbk9zZzFpTzdOcEFSTWh1YXpUTXBJR2N2ZlBoa1pTNzVNT1R5TEZ0T3FWRE9qTE9BVjdlNk1NYmVXcWY5SGdEM2hpR0lPdjdtMTFaZGJ4TNIBngFBVV95cUxQMElISkd6LWE0bklLVFN1S1dKR3B6akZvMFJKbHJBWjRfbV85TmRjRF96VWk4bHVOdUFhTU1qWHAtYThBYnF1Z0FVOTVNaXBTNUZJOXl1Q1gyWGYwSFpLMDZuWTNMTUJhR196Z1JLTGdFc2tVRHl2R3hnOTI5YjN4SFpxUGdfMExmRmcyVld3X1k0TFJWeVVkZFpuQ19uZw?oc=5",
+      "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries - Oregon Public Broadcasting - OPB",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZTJiaXRLXzFsek92R3hRb0FnX01yQnI4QW5lSVdRSkVNRGptaGVfcmJaVmJvSHF0aFZEbWtUaGszakt4dHB2NGNQZm81OFVtcnN4ellDYVhSTzZYaFpYcmxiNkdrbkQtbFY2NUgxdU9hX2N3Y1ZpdnZJOHhjZ2dmOG13U2JGV2V1VFpONU8tQTRxS3A5RWYydG9pS0lfcDd4bUt6WEZVRUdzSG40eVBFX0Jac0VWbFctUkQ0eXFzVG0?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-28T18:11:15+00:00",
-      "domain": "ABC7 Los Angeles",
+      "seen": "2026-11-28T19:53:02+00:00",
+      "domain": "Oregon Public Broadcasting - OPB",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Maps: 5.0-Magnitude Earthquake Strikes Offshore Near Los Angeles - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQTlLWW1Sbm94YWwzWk9pekdfamUtY250Ymc0WVF1VDdTaWJjVVNaZG55RzMyT0xZTkNRWnBzbFRvZ2FYZTJTTnloYzVnSmhrSjkybFBWT1hCYkxoTUNwYWowdk5veXNkRmV0WldpTk9TVl81VU5Hdjl6RkZuYXJIWV94Yw?oc=5",
+      "title": "Earthquake of 5.0 Magnitude Strikes Offshore Near Los Angeles - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ0lzQ0c1S0VLeElLdkVKRHZHcmltX0RUc2FCczBmdUNOU213WU5xcWhSd1RlcnRZRldTYWVDNjhzQ1pmR2ZFdjZnRTVzcENnNGo5R002eDFIYi1ITENXYmUwWm1XcWNqaUlaSjVvS004ZTFkUDlVV0xOLThIOVdINkhR?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-28T19:48:34+00:00",
+      "seen": "2026-11-28T21:38:23+00:00",
       "domain": "The New York Times",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Strong earthquake strikes off the coast near Los Angeles - CNN",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mV29KbW5aSllVaVRfdm5Sa2tENWI3cFJVc2FsOWFqdmJwTncxX18zWnJBQkIwMDl1S2JhVmxIV0k5RXR4TjJueEp6ZnpCLVFqaUhEamI2YXpobG1IMnlzOW9MV0RzZw?oc=5",
+      "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EV0JXYWlvTFRyT05wbV9pYWVjZzI5Q0s5VzNVdGo0bEdQbzV0cDFiZFhhU0tOTklMRUhVVWZZWmNPaVFpSjlQdjkyaFMwRFY2VEpqbXJuNmlQbVAtQ1ZVWkl2UkJ2Z0hLNF82aHVZdTRwWXJGdGdYT09n?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-28T17:47:44+00:00",
-      "domain": "CNN",
+      "seen": "2026-11-28T18:29:00+00:00",
+      "domain": "The Guardian",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "5.0 magnitude earthquake hits off coast near Los Angeles, followed by multiple aftershocks - KCBD",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUHo0djEyTGRXSnhYemlhRnZCQlNobjFTMmNHM3pSNG9kNU5zb0ZsZmhPdlNUUWRxMFJLdG1GZ054d0p3QUNsT1FmVV9PYjBuZFJwa2xSaV9YMzFvUWhpSHFWazkxbWdJaFNQdzZNVjNuNTJEbDBwemlZVEF3SjY0bHk1QmtXaXNiM0N0YVZERzRlUm1zZmNyTnhrVmxCVXBQMTZweHR5ZHdLSjZoaHJPTWZzZWg3WWhuQS1PWnFB0gHSAUFVX3lxTFB4Z3ZtXzlkNEsxOEJIQUVsMDFOZFpJTjRQdEYtcGQ1UzVHNXUwUjFFeVBrYXJWb25YNkNPQWJPSHo2QXR2MUJMTnp6anZQTUFQZURNRGpVUC1WX0padFdlTjBHdDJLQXlsclNrZDl0clB4eEdlejdMU0pjQXQ4STJRSDlmVmI4bFZMMm10My0wLW03NERTdXpRdkV5S2tiSmlHYXJ2Y3hhOW5iZkN1QjBqaEdNSlAyRHV3UGI4QWw1bXBFeTZLeHJJNDhxazRIVnBTZw?oc=5",
+      "title": "5.0 earthquake, numerous aftershocks rattle Los Angeles - Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLVpDLWJCYVdVWWw1TVhBZFFESVVNTC1ITTl1UU5oaGhLX2VFVEE5cGFURTdoMDZ5cDZEOGJtcmZzVXBiOTlsZGluTnNvOVZKM2hQZXhRZWIxUGx3dVpyN3pVS2pITEE5QUFTN0dVa3lzWm5FLTJoOU9KOHQ3alo1SkFINVlHaWpQRWNMSzdLVXRGbGtPUVZ2Y21oVVlkUFdJZGt1M3VhXzdCWFVDdHFyUFZmcXBwcmRvcGRFRzVYcV9Gdw?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-28T18:43:00+00:00",
-      "domain": "KCBD",
+      "seen": "2026-11-28T23:20:57+00:00",
+      "domain": "Le Monde.fr",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "5-magnitude earthquake hits Manhattan Beach; no immediate reports of injuries - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV3M2M2dqUjVPSHQxLURQSHJPZHFpUC1MQjR5VFRpMGhTb2JDeGVaQnZvUlhyODRlQlU3Z3JublNQQ0R1RENudmttSy11MWg0bWhHSXoxQzRLMEhibU1IZ05vZUw3RTRKSU9sWF96T3hLTVRWa3BDc21RUzEtc1lldzFQS0lVaGU3UFotYnUyLUgxSUp5cXB4Q0E4MkpBVnQtOHhndXVpRnRfQnUtcG94eTJHNkcwZEw0?oc=5",
+      "title": "Magnitude 5 earthquake rattles Southern California - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLWlwM25TUkxiSlJOLXItNkMyWlhab3JKWDJFU25tNUtwN0hJMDA1T2ZxRzZCNExlaHFrZmtob2l4VGJPZTVaMGtSeU1ndG1nV3dYU1BCSm1BbFE0d2VNRFVuSEhMSlJuQUZBYVdpZ3BCMFRkT2hWSWRRSExSV0h5S3BlZnp6ajRPMFNubDVJbmo3ekl6UkZocS0ta0tGb2V4WkxxZngzdUNHQQ?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-28T19:32:24+00:00",
+      "seen": "2026-11-29T00:09:43+00:00",
       "domain": "NBC News",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Earthquake of preliminary magnitude 5 hits Manhattan Beach, California - MS NOW",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HQnIzRmFTYzVlRm5MeWxEMjZhN0twYVNFbVFnSl9Uai1fX2Y4MGxrVndkMk1UbTZLZzhMODlhQm4xMjFIckhzbXpCYzh1ZnlVcjltN25ZdWdEdzhKanJlOFFuZ3I4ZGJaeExTMDRR?oc=5",
+      "title": "A strong earthquake has struck the Los Angles area. The quake occurred at 9:30 a.m. PT with the epicenter four miles from Manhattan Beach. Read more below. - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdnh0eFZ4Vzl4dnJmcjlsX3J4QUZLc1ptbUY2YUxuS0NDNUZTSU9wNUFaQ0xuUE1YT09HcDRZTHF2a3U5M1dPQnBLc0g3aW55NHpQMWFPYTJjOVJFUkRXSWYwWXhyVi0wdTFpNkYzMElvaHNHeC1GRXViLWZoajRkaEpSaVMyT3hnMUdsV2dXME1KOXhVcFBkR0FGRVNvSHJ1Z3dTN0k2MFVoM1daaGU0Yk9ZNjNTU05kdDNSMmRPQ1FRSnFtX3NlSUcta3l5YmFGTGMw?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-28T18:23:38+00:00",
-      "domain": "MS NOW",
+      "seen": "2026-11-29T00:30:37+00:00",
+      "domain": "Facebook",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "5.0 magnitude earthquake, multiple aftershocks rattle Manhattan Beach, surrounding Los Angeles areas - KTLA",
+      "title": "Los Angeles earthquake today: 5.0 magnitude quake strikes Manhattan Beach area near Redondo Beach, aftershocks follow, USGS says - ABC7 New York",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR1FOZThhczVCZ3lSeklta0hvWXBXbDRjWHVRMlM4dzh5VTZ6TWFkU29PT3ozRlljT1Zac3ZxRi1FVHhrbzVnbGdhdE1DbS1YU0tDc0FLV2JKanNleUxxNDJIc3Bpak1NbkVMckxGX1lfbFFyMnFCbEVCZzJIOTFsQlE2WUc0Q1VUNmRFTDVOZ1RpUGlvbk50MHRR0gGfAUFVX3lxTE1PelBWS3FKcjUwZldWMGlUZ2tYYlZvWnVUSFl5ZGpYT3dVNUFDVW1DV2RHYmwwSzVUUEp4Q1o1ZDlrRnRVRGtyR2p4MFFiZW5FQ1Z4LVN4X0pQRndPQkdkclRQT1JwWEFhcG93ZVRQazBtNmJPVlFuWXhnT09seV9JU0dZdndQY2huaGRTMm53R1VVQXZnVkRKRExHS0JBMA?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-28T20:03:17+00:00",
+      "domain": "ABC7 New York",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "2 earthquakes, aftershocks shake Los Angeles area; no immediate reports of injuries - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0JSb001X01hQzZkNDlKMnNZUFZuemlUR3BMM1NXWU1uc0Q5ZUVGUnRPVkhlZkQ1Sk9zOWpoMU96WWhaQUFZeXY4T1VGUWxXWWd3OUY3VnJ5TUliVHIzcno5WWNvY3ZZSE1fSHgySmI0OUtyd1p1ZTNlR0RaZ3VYaFRnLTM0MW5mVk5na0NTeGlDcFp3a3lPTC1CYnUzTU5wZHRRNHEzMk5UZ9IBrwFBVV95cUxNWDJuekpzOHh1ZlNjaGxRQnRTc2laNExERlFGYzl2YnlRdWhORXd3R0NNMHk4OWczM2xJbW00cHdQczJrbjh3ZnExcWJNSmJmbG56bFVpNFRWMHhrWDRpT3pJUkNDclgwSEw0UE53RVV2ZTkzaE1tNkdBQ25jVzU2dmFlYURidEEzSXFRX2loOGhoZWpYbHdZdWlTWkpOUjZieXRyM2NfenRCcl8zUzlF?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-28T21:51:21+00:00",
+      "domain": "ABC News - Breaking News, Latest News and Videos",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Videos capture 5.0 earthquake across Los Angeles area - CNN",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUm5ySFIySUhpemtTWUlJT2dfTmswaGFtWEpPakE2X3czcTFwQzdzcUtoNXloNWpsSEFHeFB2MjMwdlpDRWUxVzZLY3BMdnRUYlM1d3c0N1BrQl8zYTBlN0dZRDN0MG54R19haTQ2RXdnMnFJMGUwWUNYSXNDLTZ4WWItVnVLSDh6N2pMVkJpeUlvNmR3QmxjcTM1Rk1XeFlFMVJj?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-28T23:41:00+00:00",
+      "domain": "CNN",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "5.0 magnitude earthquake, strong aftershocks rattle Manhattan Beach, surrounding L.A. areas - KTLA",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOWVKOVd5WjRtdThqQjZmbDR2UjFkZTNleWhFUjVzWk5hNWhjTlJWMTNsdEFCMVdpelR2OFdNSk9qcHB1T1p1UHpzVmhzQUc1M3V1ZUJMZWhMZkVHcjlfbTNpWWt5aWZSbkwtejBvVzc1NEpkQTFBT0FsRmNlYnIxUThIbkw0b2d4WThYVmE1Y2pEOTRrUWFyWmdkdmFudmtIbXlJalhOb0VUb3lzUXRqQm930gG3AUFVX3lxTE9CbFBYXzNQcEpEa3dYUlYxY0lfckxoQmVjMElrTmJKWjJsWEpTa193OFdTMkRRLTlHOUszTlZwWTVyWl90VmN5MElKUE8zTjd2T2l1N1pUc016N0p3QkpPZTMxeGRSd21SSjJBM2l0V3JDQU0wRC1FNGtxeTFEcGxfYlpjNmpsZV9zQjdNd0k1MHNNRVNNblFvSTdwSHJWMlFWS1Y4eVhYWGtOY082RW5yYnYzZ3pkZw?oc=5",
       "category": "DISASTER",
       "severity": 2,
@@ -149,32 +179,102 @@
       "sourcecountry": ""
     },
     {
-      "title": "Strong earthquake rattles SoCal - Spectrum News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdlRqTG9nM0d1UWE0OHlhVGh0azJ6X194T01CZ0c1a1NHSzRSXzBwYk1hUjhmYTFYNnZlYXJtTnVjaEk1Y1Y0TEdhVlhmTEhpY1BHY0hEdVA1a2RydXFJWWhhSndxTVQ4dm5CTTFJby14WW1pMU53NDl5ak5JNHZoZHdLZ2pzUENFeUZjcDR5dHFOWThlUVczQXV3?oc=5",
+      "title": "The magnitude 5 earthquake should be a wake-up call for Southern California - Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTUg4c291a0tFdmtxVVBFbi1VTVRSVHBNaFlQQkQ5bVJDbUFBdnFKZG1QT0JGc3NRaEZMNTZzX2dfVFpRSTU0SWhMOGd5OUNpNkN0NTl3aDZ0QUNjclBrRW55cnVRQ0VwYjRrb0JkZlFrdFE2Tk15djJMOWdKZS14elU0dXpORjEtOUkxY3ZhRnNXTlpGOExOZWVjajdEMUthbWxKOEN6aDhjLUZQRG5hdlBEbzk?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-28T17:53:00+00:00",
-      "domain": "Spectrum News",
+      "seen": "2026-11-28T23:58:00+00:00",
+      "domain": "Los Angeles Times",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Preliminary 5.0 earthquake rattles Manhattan Beach: USGS - NBC Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUUo2dm5ZbTJES0JKdkNtVXc5YW9MOE9PTmgwTm03LXdsdVN2b0pJN240SG1qRWphcmFybXdyci1tWk1tMXZDSm95TG9Cb1huNXRrOV9vQXktNlRsZlVaSDg4aWw5aElLZWNIdVN2dlVYZkhTUHhWa2FIbGNvVGx1TDd5c2dhUDBZZmpMTtIBlAFBVV95cUxONDVYNzVUSzhGSVBxMWxpLTA1ZVZFTlFrYl9ocG9vV0RwUmhQaHFhVUdoX3o5QmZjUzhTaGZuamJoMDRjZ0ZwRjU5THlzd3dNZEdrUktrbmtYNVhqdXlIdGk0MGpXTURobTVEX1JrSTN4aDlnQl9vbmdZRWNKRC13RXZWN0hCWVF5X3ZKaGlXWU4yS1Bs?oc=5",
+      "title": "5.0 magnitude earthquake strikes Manhattan Beach area, strong aftershocks follow, USGS says - ABC7 Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ01vcUVBUGJGWFhhMTlsZjE3Q1RIVXhKUzg0SkNZN2drX0FGWFk2cnd0UlNwaFltWEY4bVdKQWVoOU82VFBnTDlXbk9zZzFpTzdOcEFSTWh1YXpUTXBJR2N2ZlBoa1pTNzVNT1R5TEZ0T3FWRE9qTE9BVjdlNk1NYmVXcWY5SGdEM2hpR0lPdjdtMTFaZGJ4TNIBngFBVV95cUxQMElISkd6LWE0bklLVFN1S1dKR3B6akZvMFJKbHJBWjRfbV85TmRjRF96VWk4bHVOdUFhTU1qWHAtYThBYnF1Z0FVOTVNaXBTNUZJOXl1Q1gyWGYwSFpLMDZuWTNMTUJhR196Z1JLTGdFc2tVRHl2R3hnOTI5YjN4SFpxUGdfMExmRmcyVld3X1k0TFJWeVVkZFpuQ19uZw?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-28T17:34:02+00:00",
+      "seen": "2026-11-28T21:32:19+00:00",
+      "domain": "ABC7 Los Angeles",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Maps: 5.0-Magnitude Earthquake Strikes Offshore Near Los Angeles - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQTlLWW1Sbm94YWwzWk9pekdfamUtY250Ymc0WVF1VDdTaWJjVVNaZG55RzMyT0xZTkNRWnBzbFRvZ2FYZTJTTnloYzVnSmhrSjkybFBWT1hCYkxoTUNwYWowdk5veXNkRmV0WldpTk9TVl81VU5Hdjl6RkZuYXJIWV94Yw?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-29T00:35:26+00:00",
+      "domain": "The New York Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Dozens of aftershocks follow Manhattan Beach earthquake. Here's what to expect - NBC Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWnNrczVFZW41LUdZQjRXTlAtMGw0VVZFMnlrTWZFdV9nZU5mWVg4YkFCS0d3TWZRREsxWkNZTmxtTWRneDdzNWRBUEQ5RUl4MXhSeU00MHpjU3JoRW5iVUx3dllpcTkxb1JnTXNsQ1lndUhxaVVTeVN0cnE5Y2ZnM0V2WC1ZdFFDeVVqWFI0Z0tDOGdOYnNrZ0lB0gGiAUFVX3lxTE5JSDhiUERKeGpZaUhTSUl0OFoxbDRuT3pWS1g5LXhLRENadXNPV09YWllRSWdReHVmQ1Y5WXVBcS1KM3NHczNiRnBpWEtYWkJqRl8zU0FqV2lOZUlrSjFvQUx3eldkTUFlY1IxR1BzenozY0lJb3lINmt4RXhFdHJidTdmQy10VW9wRTExLXFCNUxzOFZpNUdvNDEwV0dhZDU0QQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-28T22:58:49+00:00",
       "domain": "NBC Los Angeles",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Magnitude 5.0 earthquake reported west of Manhattan Beach, California - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0JSb001X01hQzZkNDlKMnNZUFZuemlUR3BMM1NXWU1uc0Q5ZUVGUnRPVkhlZkQ1Sk9zOWpoMU96WWhaQUFZeXY4T1VGUWxXWWd3OUY3VnJ5TUliVHIzcno5WWNvY3ZZSE1fSHgySmI0OUtyd1p1ZTNlR0RaZ3VYaFRnLTM0MW5mVk5na0NTeGlDcFp3a3lPTC1CYnUzTU5wZHRRNHEzMk5UZ9IBrwFBVV95cUxNWDJuekpzOHh1ZlNjaGxRQnRTc2laNExERlFGYzl2YnlRdWhORXd3R0NNMHk4OWczM2xJbW00cHdQczJrbjh3ZnExcWJNSmJmbG56bFVpNFRWMHhrWDRpT3pJUkNDclgwSEw0UE53RVV2ZTkzaE1tNkdBQ25jVzU2dmFlYURidEEzSXFRX2loOGhoZWpYbHdZdWlTWkpOUjZieXRyM2NfenRCcl8zUzlF?oc=5",
+      "title": "Multiple aftershocks follow 5-magnitude earthquake near L.A. - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV3M2M2dqUjVPSHQxLURQSHJPZHFpUC1MQjR5VFRpMGhTb2JDeGVaQnZvUlhyODRlQlU3Z3JublNQQ0R1RENudmttSy11MWg0bWhHSXoxQzRLMEhibU1IZ05vZUw3RTRKSU9sWF96T3hLTVRWa3BDc21RUzEtc1lldzFQS0lVaGU3UFotYnUyLUgxSUp5cXB4Q0E4MkpBVnQtOHhndXVpRnRfQnUtcG94eTJHNkcwZEw0?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-28T18:44:23+00:00",
-      "domain": "ABC News - Breaking News, Latest News and Videos",
+      "seen": "2026-11-28T20:37:22+00:00",
+      "domain": "NBC News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Numerous aftershocks felt after preliminary 5.0 earthquake strikes off the coast near Los Angeles - CNN",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mV29KbW5aSllVaVRfdm5Sa2tENWI3cFJVc2FsOWFqdmJwTncxX18zWnJBQkIwMDl1S2JhVmxIV0k5RXR4TjJueEp6ZnpCLVFqaUhEamI2YXpobG1IMnlzOW9MV0RzZw?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-28T17:47:44+00:00",
+      "domain": "CNN",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "CNN’s Sara Sidner describes scenes in LA airport during earthquake - CNN",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYUlnaVd6X0VIV0dXRDNvVWY5RUJhU2pEN2FoUmtpUW5PdV9COHQyTW5leExSOGxZcDNMN0U1VDUxbUVBTHBuVGJfREdIUVpPbXdON3RXR2lQV3BQOWhnU0NKd1hadkpuUmljS3lyU3VlUnk1cHlSeXBxY1F5c0xDNjltZU9mMUxtZWZ4MmFyLTJud1Bfci1OZ3FEUXhETE0?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-28T20:29:47+00:00",
+      "domain": "CNN",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Los Angeles hit by 5.0 magnitude earthquake, tremors felt across Southern California - CBS Los Angeles - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KbmU3X2tKUlBBVzM4NU9UYU9mcWpvLS1VYmZ3c05lak9IcWFVdmd0ZllqTDlaNnJabk1tb1l0MVVnY0ZPVG96bmhGazJvWFJGR0xzOFJnek8wbTNYcXkxS0xRX1djZU9oS1hGVXNzY2U1Mk1nb2gtWTBRQQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-28T23:50:21+00:00",
+      "domain": "CBS News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Magnitude 5.0 earthquake rattles Southern California. Shaking continues with aftershocks - LAist",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45bGpGcFlDLTk1aTdvR2hZX0NEczBJbUZ5WmpxY1NoRjZmbjFLT0ZYN2lubzk1REhaejZxUURET2duaDRuNU8yLW10U3ZuWEtTNGZWeHhYYUM1WVFpOUVnWHI1RFFjLVlnNXJpd3pRWnNlaWswdG14T0dOUzZ0UQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-28T17:40:00+00:00",
+      "domain": "LAist",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "5.0-magnitude earthquake, aftershocks rattle SoCal: USGS - NBC Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUUo2dm5ZbTJES0JKdkNtVXc5YW9MOE9PTmgwTm03LXdsdVN2b0pJN240SG1qRWphcmFybXdyci1tWk1tMXZDSm95TG9Cb1huNXRrOV9vQXktNlRsZlVaSDg4aWw5aElLZWNIdVN2dlVYZkhTUHhWa2FIbGNvVGx1TDd5c2dhUDBZZmpMTtIBlAFBVV95cUxONDVYNzVUSzhGSVBxMWxpLTA1ZVZFTlFrYl9ocG9vV0RwUmhQaHFhVUdoX3o5QmZjUzhTaGZuamJoMDRjZ0ZwRjU5THlzd3dNZEdrUktrbmtYNVhqdXlIdGk0MGpXTURobTVEX1JrSTN4aDlnQl9vbmdZRWNKRC13RXZWN0hCWVF5X3ZKaGlXWU4yS1Bs?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-28T17:34:02+00:00",
+      "domain": "NBC Los Angeles",
       "language": "English",
       "sourcecountry": ""
     },
@@ -189,211 +289,11 @@
       "sourcecountry": ""
     },
     {
-      "title": "Magnitude 5.0 earthquake near Manhattan Beach in Los Angeles County - ABC10",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVjNQNGcwekNFNV92bGcxOTctd21OdHRHSGNiVXJEcVpYRWlSWi1LSkc2dHVFT1RHNWtpcUhsZld3T1FKTDl6Y2JpeXFTbTl0UUprRmw2WnoxSmNJazB4cUhHaV84QUwxTjBBZ09nMjJoVGpsdHBIUzI3UVB4VDMyenBYNTJNcFg4WUpORVRBSnlzT25qSkJ3NlBRN0V3bWFtYXJ1YWNUTmtZN0VNSFdZSjE0U2dWdUh1MWJKQmZvS01UTldmc1k1SVB4b1VsbGhQOFNGZTFtVWs5QzBLc2FHY1dEU2NXN3V3SkZFbHZB?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-28T17:59:00+00:00",
-      "domain": "ABC10",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Map: 5.0 earthquake felt across Los Angeles - The Mercury News",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TR2ZnVUlnaGxtRkVhZ1pYTWJOcmlFcW8tUDlnR1RXYjNnVnJLMi1QS25KYy1taFI1T0U3dkxFdHZzcld6YXBHNWlENzl3LXZ1X3c2ZHU3TFdIUjZLU19lOUdQZElTSGFUWWFNeENQSk9oaFY0R004eFJ3?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-28T18:07:52+00:00",
-      "domain": "The Mercury News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdHhDcldYNUFKZnJyUF82cDRWN0xQdHdtMW5TTjRaR0V4RlBzS2JhWmNfZnhuZXRQUTc3bHJha0RWOHExa0R3YTlOekMtWmNEWi1WampVQ09vUXFESkVCV2RQZV9tMHBfTVljWGo1VFZCYWRhVnM2b0lwYjdKYnZ1MnEtdXVfZ01URm1PTTZaNEMtekQ1SnpSWGxTczFFRmQ2WFFQaHZEajd5S3NxSzNkTUt30gG3AUFVX3lxTE9fSXNRRW1FZk9ObV93Q3NtbU8za21KOWNnczRYOF9PMHAtWDdEbkJVaDFURTZzbVZzZWI2UEk2aWFNUzdmOWdSYmh6UzBjY1lWa3RpdmF1TmNrT2toV19aejNySm13LUxiQnhnNnZ3eVI3MHNnb3B4M2NlaDJ0ZlpPSU01RmlOYndjR0lCSzNnNlhYOEtacVFvSTdtd0w1LTk4SndmOTRaZ3VtZDFSOUFrN0NmelBaTQ?oc=5",
-      "category": "CONFLICT",
-      "severity": 3,
-      "seen": "2026-11-28T18:11:56+00:00",
-      "domain": "Al Jazeera",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "A strong earthquake has struck the Los Angles area. The quake occurred at 9:30 a.m. PT with the epicenter four miles from Manhattan Beach. Read more below. - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdnh0eFZ4Vzl4dnJmcjlsX3J4QUZLc1ptbUY2YUxuS0NDNUZTSU9wNUFaQ0xuUE1YT09HcDRZTHF2a3U5M1dPQnBLc0g3aW55NHpQMWFPYTJjOVJFUkRXSWYwWXhyVi0wdTFpNkYzMElvaHNHeC1GRXViLWZoajRkaEpSaVMyT3hnMUdsV2dXME1KOXhVcFBkR0FGRVNvSHJ1Z3dTN0k2MFVoM1daaGU0Yk9ZNjNTU05kdDNSMmRPQ1FRSnFtX3NlSUcta3l5YmFGTGMw?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-28T19:00:25+00:00",
-      "domain": "Facebook",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "5.0-magnitude earthquake hits Los Angeles County, felt in in Santa Barbara, Goleta - Santa Barbara News-Press",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM01EZDdPcjV4djJBU0EyM2VxOTFSV3ZvZnhzaE1BeEN2LXJLaEt4ZnNpbkZHeWo5UkFqTmlWdWNBeU1YdlJjSFFIcUtKWkFManRrVDJLdGplVVlJcGdGQ283M0V1bWNQX1FPeXJKWDd4b2Y1VTJfWDN1UHl3NDhNeEs4WnJCZUkzUEpiNGZUY0ZXMTZSTzA5Ty1pUHJiRUtTSlI3Q0ktTGpCanJreGttZlRSa3d0WXlQNkE?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-28T17:54:08+00:00",
-      "domain": "Santa Barbara News-Press",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbzBpemoxOFl4RTVfT2RFQ2NKTUdlTmxrU2lNTTZQQ01zMGgzcU5oTUctQzRhWG53QXBXbVFmQ2dlWUVBTXM3OTk2RmFZWVhHdjhvSGVSY1JCQUtfU1duMnlMWThmeGVwak5UeWFBTVNoLVhkWUhkSl9PWVZITFdPQ2pDQdIBiAFBVV95cUxPSkdLd01vQnlLVklZNDB5WnBwT1A2NGtDRTE5bVMxNFlNTFFrQmswQWd2ZEN2ZHpnOW5IVGtHYUk2ejJPRzZ5RWNpRXhPREZ0UmJRRDh2N2UtN0hvOW81UVRUQkF3U1AtQUJkZndjMW5xbS0xMXA4RzlrQ3ItbkRGS3FqM3NuQ1Mt?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-11-28T13:50:51+00:00",
-      "domain": "CNBC",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "5.1-magnitude earthquake near Manhattan Beach rattles LA area - Daily Breeze",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMzZhTTVjQ0hrZlY2dXRQX05YRGdzbkdaczl4djBIZ2pRYXF4SzdMekYxNi1fYVgxaEQ0SkdNSDZqallBNEtjZ3NpWC11cUZzU25kTG9hWW9JN05sSnE1UklyN242MWpmNUFkR3hGb2JrYXZGZjV4QWU3ZDdBaEdEWGItWTN2QTFVdUpZUzB5aWxhSmtjZzRRR2J0ZEZfWWxFRFlN?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-28T17:54:52+00:00",
-      "domain": "Daily Breeze",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Magnitude 5.0 earthquake rattles California coast near Manhattan Beach along Pacific Ring of Fire - FOX Weather",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa1VnSW5OenZ1UUd3aXRBQjNJeVAzdjhwVlJ1OW9WX09acVRHT29UakN5M3hqTjNGcFhRUXdWeEFiZWlRWEg3b0xWV0ZKbzYwT1F3Y0NoQThxeE9zWFJXMlIxOHZUSzUzQnVjaWROX19pVmxCWTI1VFktdlBTdGZSV1F6SHd0MjRCdmNPOFdCTzLSAZYBQVVfeXFMT21CVThwb09FQjR4ZFI3Qmd6eFAyQm81YWhfY2gxclZLR0hJWFRVcWpHemM0Znh4UUNfakdiTWJaMWJsbm14eERVZEFMbl9nNlRudVo4Sy1WYVYxSHg2alVlcnJhZkhBeVAxemZlMWR4ZzdvS2thQndLQmdrS2RDLWdCVjNWTDhMZm0xRkp1QmkxcnhXOFNn?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-28T18:05:00+00:00",
-      "domain": "FOX Weather",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Update: Seismic activity on Nov. 28 - 2.6 magnitude earthquake near Hermosa Beach, CA detected - Sacramento Bee",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lSnBGR2FHT2d5ek9udFdmQk00cm5WS1FZMTdaYk51UmhlWjJLN3BWMElvanZEY0hLMnRuaVAxNmhkbm5OOW1iQmtLRzFodE1ralJUMkRLa2FFaXoxQk1uUGFVSk4tcHBRNlNKOXJjZ0pUY2lUUlVUcW0xTHY?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-28T19:37:09+00:00",
-      "domain": "Sacramento Bee",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Strong Earthquake Strikes Los Angeles Area - Deadline",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wYm9WNElkdHZiam5FdmRKNmtldnhZSXU5UDhlMFVIb2lWRkFrd19uRmFvUmRrQTlPYk5YaV9NNE56NFczSzhObVlzelZuc2x4Q0JKd2tmTENvT045YjZxX2xJcDh3dXBpWWVPRVZMeE0?oc=5",
-      "category": "DISASTER",
-      "severity": 3,
-      "seen": "2026-11-28T17:45:00+00:00",
-      "domain": "Deadline",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries - AP News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTjc5dkM1TjZwRVJCbzF6c2lQU1BjSTQwU1JhUDhSaUswdC1IRmd5QTRjS3pCblZoVGNPcHlYYVVaaHZlVEctRVZuZjhiSlB0Q2FPYXpfeDZCekJva2lEeUVYaWx0cC1SR0lPNHJCZzdxMUdkUkdLR0VrQ0ZJbU40cklGTnVRZ0RseFFqdzRTaHh4SGVienpjb1JSZ0VDdw?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-28T19:17:00+00:00",
-      "domain": "AP News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Magnitude 5.0 earthquake strikes off Manhattan Beach - Santa Monica Daily Press",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQem1SdFJ3RGdObGhxQmI1cGZtRzJSOG5pNm1ueGJUQzJBQkZhMmdKaElrMGNzZGFCd0NxRW15WXkxTnY1MUw3d0ZZWEVFbHBRQVA4enhLaWsyLUF2MUc2ajQ1UmtBT3l2QWgwWHJJeHlWTWkxOU91N0dVRE1IYTA?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-28T18:48:41+00:00",
-      "domain": "Santa Monica Daily Press",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "World War II Veteran celebrates 100 years and a family legacy - VA News (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vd0trMEVPbVRwMjhxLTFCNWhwRjJyMVY2RmV0QUwtUXNUN1JWbUxEMHNsLUhjZ25JTER0VlUxbnlUT2xINWp3cXk3N0JuSDFEcUZjaTlsOEpfWlNkN3ZiQnduQ2R3U3VEZXVuTkdrRlU1M0FsZ2xsbm4xeXo?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-11-28T19:30:00+00:00",
-      "domain": "VA News (.gov)",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Los Angeles hit by 5.0 magnitude earthquake, tremors felt down coastline - CBS Los Angeles - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KbmU3X2tKUlBBVzM4NU9UYU9mcWpvLS1VYmZ3c05lak9IcWFVdmd0ZllqTDlaNnJabk1tb1l0MVVnY0ZPVG96bmhGazJvWFJGR0xzOFJnek8wbTNYcXkxS0xRX1djZU9oS1hGVXNzY2U1Mk1nb2gtWTBRQQ?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-28T17:36:00+00:00",
-      "domain": "CBS News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Magnitude 4.7 earthquake off Manhattan Beach felt in Los Angeles area - KTVU",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5NzA0VXdsczJobHBNYkktNWdrZHVaNjcybEcyVS1EemZhWXozcVlJdHFhSXhDSTZ1clVhOFZBXzk0TlVRX2l3eDVRWXZJU3B6d0VfRXNWSERYT1o3LXpLUVFSWVNOYzFPeHJV?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-28T17:37:14+00:00",
-      "domain": "KTVU",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "A magnitude 5.0 earthquake rattles Southern California - LAist",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45bGpGcFlDLTk1aTdvR2hZX0NEczBJbUZ5WmpxY1NoRjZmbjFLT0ZYN2lubzk1REhaejZxUURET2duaDRuNU8yLW10U3ZuWEtTNGZWeHhYYUM1WVFpOUVnWHI1RFFjLVlnNXJpd3pRWnNlaWswdG14T0dOUzZ0UQ?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-28T17:40:00+00:00",
-      "domain": "LAist",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Strong magnitude 6.7 earthquake strikes far-east Russia along active Pacific Ring of Fire - FOX Weather",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSkZqVUNfUjVBdW53SzM3SGtIWUFEbm1hLUtnSU9fNGRHZmpxcDZBb0pXRGhoZU5SSzI0eWExMTJtTkpZcUdTRERheDRhV3R5ODNEM1ZmZVkwLW8tOXZEa0l4Q0JLWmNHd0l4d2xoS2twRi05bmhqSmtER1Eta2NWRUtQc25mT1V1Z3NJc2k2WDQ0d1J0cEVHS3FGVGNCcXfSAaQBQVVfeXFMUEthNEpObGx5QjJEeXV4X19CdW9ZNkJjbFdXSW90aVdXSERxVGFfeEFjcUtlNFZSX1dwYUE1QV84SmE3OFN2Q0ZKQnZHdm1RNXd3ZHR3Sks2dFM1clBJNl83YXR0T2kxRzRoaTVBVG1IRFd1ekRyMDhIcnpiZHM4STczVzZsS2NsZTVwMlUyVFBxWWN1OE51ZFFkUFR3M0p6MExZc0c?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-28T14:41:00+00:00",
-      "domain": "FOX Weather",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "5.2 magnitude earthquake reported near Manhattan Beach in Los Angeles County on Nov. 28 - Orange County Register",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQanJJOW9UUEVXRFVPX3h5WDZyRFFHd2NndV81TVB6TE1wbS1FNDRfVUROUkQ5YUg3NmN1MkZ3MWVuOEJ2eVpfQU5QaGpxYjlmZzRKbjJpOVdOXzh5OXlqZFhkNEFWa09OUkI4eGJlS1ZXeDZPaWhwaEpEc1lDUUtxcUxhUFotMEZCYlpsSUdpeVNkdy1kUWVtOFc3Z3JEZC1jRXhZRi1CZDRYWkh3TUxJNXVySHFySG9UWXlHSXppQ1lGdEU?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-28T17:33:42+00:00",
-      "domain": "Orange County Register",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "5.0-magnitude earthquake near Manhattan Beach rattles LA area - Orange County Register",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbWxhM3JnNWF6eUJMaFBiTWs3Yzd1ZGZRVnlRLTdFQjdwWGtreS1VYXg0cmNwYnlFbEp1b29XSjdNRlYySThPUV96NlVZcTZjejdtUzlKTlpQdjM1YUtGRkdBb3ViUm5lX1hLX09LOWVON1JONkJESkxtellMUFdZLXV6Q05sMW1kYjByTkcxWEZrQlN4VzBvdlBxeTQ4Rk1TdlE?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-28T17:54:52+00:00",
-      "domain": "Orange County Register",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Update: 5.0 magnitude earthquake jolts near Manhattan Beach, CA on Nov. 28 - Sacramento Bee",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4tRjRSX0pnVVRfN1h2VWFmOGZsYXJ3SGt4Z3c1eXhqcmJVWFZxNHdEckpEWmVVY1ZTaUZGbTliSFVBaHpZZ3hPV01MaTc5Nkh3dXczVGotVk9oczhFX21DcTRhaERfREdoa0hGTzhYYlR6QUE5RFhjczVhanU?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-28T19:17:18+00:00",
-      "domain": "Sacramento Bee",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
       "title": "5.0-magnitude earthquake shakes Southern California - The Washington Post",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaDhzVXhocFF5UVFmczRCSm1EMHlIZHNBQndkMzN2TDhJenhQVzdsejRna3I1enBhTWxRUXhXa3lyWkZTY01mUm05bnBvbVZ5dXZHODFCa25ENHM2ajBXcDZFTmIwMUJsYnRqanNkYXlQSVllTU1hODlLTnJoaDg0V3NyZTdOSkVsWHg3bkJWaUU5bXRuTkVxWVpMZjRJMXI5R3c?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-28T19:38:14+00:00",
+      "seen": "2026-11-28T19:37:56+00:00",
       "domain": "The Washington Post",
       "language": "English",
       "sourcecountry": ""
@@ -403,8 +303,108 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlJsN0JMTmhycjFPOEZvaGo0aXpxem9sZ1RzU0ZoUXJvdlZXSTIxTDFjNzdVdkljOFNmRHZNempORWRXcTExM3NYeVItQk9zcEJnSVRjWlpORGZ5c2drUm5NbWViaDNzeGlmYjluOXdlTU1taTdQVFZHVUVjWUloaHdyZ0ZfNzBaUk5GNTN4YWFsbklISndIcTI1OUlzaDFoN25sUWFB?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-28T18:26:56+00:00",
+      "seen": "2026-11-28T20:49:15+00:00",
       "domain": "Bloomberg.com",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Earthquake of preliminary magnitude 5 hits Manhattan Beach, California - MS NOW",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HQnIzRmFTYzVlRm5MeWxEMjZhN0twYVNFbVFnSl9Uai1fX2Y4MGxrVndkMk1UbTZLZzhMODlhQm4xMjFIckhzbXpCYzh1ZnlVcjltN25ZdWdEdzhKanJlOFFuZ3I4ZGJaeExTMDRR?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-29T00:57:05+00:00",
+      "domain": "MS NOW",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Could a bigger earthquake follow Manhattan Beach’s 5.0 quake? Experts explain the odds - KTLA",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZVl0ZVY3VVZHUFdMRDJONmlNOXRFblZLNE95T0pEeGtOUWF5Y0s3WEFrYldrd2MySjdOV3lSbTJOLUY4eXU2RHZPejZtR2MwMEFSaVBKbWtyNnRRZjFpR2czM1JCQzV2VVZNdWtnQzV2RzlJZFpxNVljd1FwLXdWVEtIR1BFNXpaTkJ3S0p5Y1NGaElLSGJ4TNIBngFBVV95cUxQclJmVjhJMXdpUjdzYks0TklFcXlEemtNa01ySlFWODJTTHl2anBMS1ZWbnRYbWFnUkxGUXB2Y3Z0ZWFyR3ZSQmtQb2JpSEhRTzI3Q0VKN0RFR0ZibFlOODJTSGh2MnNveGZLNnJiUGtnVWo3UGRTRUFmTXFGeHpVRTRTQnJXY3FkLTh6bUo3MEtuVmRsOG1xa0ZrcmhYUQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-28T23:37:01+00:00",
+      "domain": "KTLA",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Watch: Flight aborts landing at LAX due to earthquake - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LcmhNQk5EZE1vZndSQUxBc3J1RE1YblBRYkpuNy1GUFJtNjFtU2FMeE9TTG1UdWUxUUZVMS1tVVFDM1M0YmRTSkJxVm1uRFZmWkpNVDRwUGM?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-29T00:15:37+00:00",
+      "domain": "BBC",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Plane scraps landing during earthquake at LAX - CNN",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMkp0dUpPRlg5WXp6ZXgwa2pjaC1MU3huUENNVUxzR3Z3Z3BRTW9mOVY4ZFJEa1h6TVBMQTVid0VEYkhFOHhhYWE3UldwM3FQT29KaTdMMTFrYzJ5RHJQSUd6Ti1FaWItVWRkVDhWanFZWDNMVjU2UHBsZnZpN3pxbF91cU9pVmJTdG9RaWFBc0NXeThRLWYzRnVNY1FiYW0wenhnZURta3pnR1VhRUQ0U2swbkMwZHJuMWkyZk1fLWU?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-28T19:54:00+00:00",
+      "domain": "CNN",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Smoke rises from California refinery after earthquake - ABC7 Chicago",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9McDNxRmxRaVlHOEpCajk4U0d5U3RtamI5dy0wTW9jT0hwY1FTUXBKNTM1S25EZkpPS18xNkRfOG00LU1JbXNqQWdfME5KUEVTUW0yWVhR?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-28T20:52:45+00:00",
+      "domain": "ABC7 Chicago",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "5.0 magnitude earthquake near Manhattan Beach rattles the region - Daily Breeze",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMzZhTTVjQ0hrZlY2dXRQX05YRGdzbkdaczl4djBIZ2pRYXF4SzdMekYxNi1fYVgxaEQ0SkdNSDZqallBNEtjZ3NpWC11cUZzU25kTG9hWW9JN05sSnE1UklyN242MWpmNUFkR3hGb2JrYXZGZjV4QWU3ZDdBaEdEWGItWTN2QTFVdUpZUzB5aWxhSmtjZzRRR2J0ZEZfWWxFRFlN?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-28T17:54:52+00:00",
+      "domain": "Daily Breeze",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Magnitude 5.0 earthquake rattles Southern California, causing damage at LAX, triggering dozens of aftershocks - FOX Weather",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa1VnSW5OenZ1UUd3aXRBQjNJeVAzdjhwVlJ1OW9WX09acVRHT29UakN5M3hqTjNGcFhRUXdWeEFiZWlRWEg3b0xWV0ZKbzYwT1F3Y0NoQThxeE9zWFJXMlIxOHZUSzUzQnVjaWROX19pVmxCWTI1VFktdlBTdGZSV1F6SHd0MjRCdmNPOFdCTzLSAZYBQVVfeXFMT21CVThwb09FQjR4ZFI3Qmd6eFAyQm81YWhfY2gxclZLR0hJWFRVcWpHemM0Znh4UUNfakdiTWJaMWJsbm14eERVZEFMbl9nNlRudVo4Sy1WYVYxSHg2alVlcnJhZkhBeVAxemZlMWR4ZzdvS2thQndLQmdrS2RDLWdCVjNWTDhMZm0xRkp1QmkxcnhXOFNn?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-28T18:05:00+00:00",
+      "domain": "FOX Weather",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries - AP News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTjc5dkM1TjZwRVJCbzF6c2lQU1BjSTQwU1JhUDhSaUswdC1IRmd5QTRjS3pCblZoVGNPcHlYYVVaaHZlVEctRVZuZjhiSlB0Q2FPYXpfeDZCekJva2lEeUVYaWx0cC1SR0lPNHJCZzdxMUdkUkdLR0VrQ0ZJbU40cklGTnVRZ0RseFFqdzRTaHh4SGVienpjb1JSZ0VDdw?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-28T21:35:00+00:00",
+      "domain": "AP News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Update: 2.5 magnitude earthquake shakes near Hermosa Beach, CA on Nov. 28 - Sacramento Bee",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kRFpMMHVTNlFfcVZUTm4wdTVUSldtWG84M3hIRktpWHFINXdzSGhOM2VmRWJwVmttRE9PRXM5SE1Nb0N6b0diV1pNaTRtbFlsYmRDM3ZGY19pbzYzdEx4UmtVVnpNLVdJQjhiS2E2dmNVakdsVEQ0WTU5dFY?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-28T19:55:08+00:00",
+      "domain": "Sacramento Bee",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Update: Nov. 28 - 4.5 magnitude earthquake registered close to Manhattan Beach, CA - Sacramento Bee",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xeXRZeE9fUzdLdzFXSThUVmZWbjVqb3JFTUhiSkdOWXcyc2FOVTJtRHlIRkJ1ME5iUkVyUUhtSXRKTDUxS1lRQmkwU2JSSkFkR01qeHJEemhmeWlhakVCNkt5NnUyT3NjZ2FxRHRINHNjQ0pmSGZwY3NENWU?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-29T00:00:07+00:00",
+      "domain": "Sacramento Bee",
       "language": "English",
       "sourcecountry": ""
     }
