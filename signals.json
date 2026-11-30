@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T17:52:19.537769+00:00",
+  "fetched_at": "2026-11-30T00:17:36.362310+00:00",
   "source": "Google News RSS + LRT English",
   "query": "(war OR invasion OR ceasefire OR nuclear OR missile OR \"terror attack\" OR pandemic OR outbreak OR bioweapon OR genocide OR earthquake OR tsunami OR wildfire OR flood OR \"artificial intelligence\") when:1d",
   "source_status": {
@@ -69,12 +69,52 @@
       "sourcecountry": "LT"
     },
     {
-      "title": "3.0-magnitude earthquake hits in Tuolumne County, USGS says - KCRA",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xMkhiNW9KaEFhanZ1Sk5IUEVpZDl5bTJ0NGNtT01XXzRoT3JUV1ctQ21LS2VkLTdMemRLMVhwZTExZGhhYThFbGNNR1FqTVFXREpzLWRnRkNCTm9ZTjNnUFJ1bl9PZTBrT2lOUndwd0Ytdw?oc=5",
+      "title": "Maps: 5.0-Magnitude Earthquake Strikes Offshore Near Los Angeles - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQTlLWW1Sbm94YWwzWk9pekdfamUtY250Ymc0WVF1VDdTaWJjVVNaZG55RzMyT0xZTkNRWnBzbFRvZ2FYZTJTTnloYzVnSmhrSjkybFBWT1hCYkxoTUNwYWowdk5veXNkRmV0WldpTk9TVl81VU5Hdjl6RkZuYXJIWV94Yw?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-29T14:48:32+00:00",
-      "domain": "KCRA",
+      "seen": "2026-11-29T22:30:52+00:00",
+      "domain": "The New York Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Aftershocks keep rattling Los Angeles. How long will the earthquakes keep coming? - Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX2g4enNRd2dPOFE1cUFrbjh2OThWOFZTUER6OHJBRkROYkN0YUpOZ0NfNkJhUlNtZGtTcGQ2RWwxR21CcWw5M25ueGl1QWVSemRZTzk4TUl6NEVzT0h1X3Q4SjFIb0ZIZTZPaFZpWnJMa0NkWFdGeTE3YnJEbUtudE9QZGQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-29T23:46:00+00:00",
+      "domain": "Los Angeles Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Mayor Bass Directs Citywide Action Ahead of Dangerous Storm Forecasted For L.A. Region This Week - City of Los Angeles (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObUVUYmdDYUtnb1BDMExrQjhjWWE5RjhMMVcwallyZ1I5UVNPdkdRWThRRlAzZFRRSXZ5Skp3dy1qQnhtT3BuUDRRNTlRMHZyVjIyaWEwNmZyM3dXenFyelRaRkxkWW1vdjhJU0VuQWZYb0xZSTFqdXdSS2dYVlJUZnRmd25xOVRmWWdFX3dBVFlLMjB5aFE4blJ6c3NZWlMtNHBxU0lJYlJjaklSUVh2RGd3?oc=5",
+      "category": "CONFLICT",
+      "severity": 1,
+      "seen": "2026-11-29T12:00:00+00:00",
+      "domain": "City of Los Angeles (.gov)",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Incoming Democratic veterans call for end to Iran war — and Hegseth’s tenure - Politico",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3pEb3o5Z3QxdGZhblJiXzhoUGRLT0VMYzdtYkppVjlFdmhsaENmbjYzaTN1SlpZRmV4ZFB1d3dJLUN3UkVIbm1RZzM0ZjZqblBkRW1aQ1ZDVi0wVTM5NVVidGpDcnZ3VUtRb1N0RzlVYzlZd09NTDBQdW9GTDFWR0Zzb0ZjRUdvNzVtZ2pfNXJPVGYxNzF1b1BMdW10bktnY0tFNC1n?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-11-29T18:30:00+00:00",
+      "domain": "Politico",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "1 Manhattan Beach home red-tagged, 9 yellow-tagged after earthquake - NBC Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV0FRSUduTEdpdzYyNWNXRzduakhQSnIzMkJTeUkzT1FWTm5oZXhLSUl0ZjMySkNjdXdzd0lZVzBqbWd1ZndMYlFtb3BOMlpJQzlzNUhrbjBVNWFFUDFxZmZKejhiRU4xX2ZqYlZKM2dhY1dfM0Rva242YkVBTWt4NHJjczJ1VDNPY3huWWZPa3N1bTlWQVBHNEgwMV9XQl9LNHZQNWNKc0VpTmZYcno5N1ByYzdkM2vSAb8BQVVfeXFMTUcyWUU2Z3dtekxPSFY1RExiYWEtVDF0ZXZydVJ1ZzJmYjNLNFpJVk94US1qYTh3ZGVmSlBONzJmTGl2aWpBQ19IdV9SQi1BUkRvVTAtYWNsTFpQeUJfSlBBaHVLUkhzY0tCWmE5d2xpY3l4YUFKLUNENU5pM3ZBYTRJal9YS1N4SlN6bktBVmhrRV9QeTVwOVdxODB2ZzRNMktsbHNpbkNCZC1XcXdVMEw5U3lYWjhPMUFSa3p2Ujg?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-29T20:30:12+00:00",
+      "domain": "NBC Los Angeles",
       "language": "English",
       "sourcecountry": ""
     },
@@ -89,12 +129,92 @@
       "sourcecountry": ""
     },
     {
-      "title": "Maps: 5.0-Magnitude Earthquake Strikes Offshore Near Los Angeles - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQTlLWW1Sbm94YWwzWk9pekdfamUtY250Ymc0WVF1VDdTaWJjVVNaZG55RzMyT0xZTkNRWnBzbFRvZ2FYZTJTTnloYzVnSmhrSjkybFBWT1hCYkxoTUNwYWowdk5veXNkRmV0WldpTk9TVl81VU5Hdjl6RkZuYXJIWV94Yw?oc=5",
+      "title": "More than 100 aftershocks reported after magnitude 5 earthquake rocks Los Angeles County - cbs8.com",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeFNseXhwSzBabHE4dDNWQzFETlFwNUFUdTZPYWhTOXBMS0MyN21uSDV1MEZWQ2k5TW9UdFBKUlBKcjg0dFlYZFdDd1hWak51ZUpqZGJERW9UdTFLaWF3dEZmMXFpeGtDQ0ZRVUxHdjl2Um51cUMzSnM0S0xyUWxxYm9YVkVWTEhsUkZmWXByUDZnbDgzZ1lJTVRYdVlnUjZFT3o4MXpDU3ZXWkFueEd5TFZzT1FjanplaUIyYnZOaTVxX3NzTDJXUGdERTdZdmVXLXAwYW8zOGxnTllNQ0wwWVNGbHB6bVU2U2RzSTVVczFxY3NzX2JseUhicy1Rdw?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-29T16:36:01+00:00",
-      "domain": "The New York Times",
+      "seen": "2026-11-29T21:36:00+00:00",
+      "domain": "cbs8.com",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "New California insurance commissioner has a bold plan for state-run wildfire insurance - PBS",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa0ZrN09XT2ktNmJzTkFZYVRrdWFkSWt1c0hlRHJVUFRXQ182ZUMtaFU1R1JuSUJUcmhPTWluNjl6U0hIUDZIbGtkVVRsS0oxaGFyQnB4TnZraEdmZkY0ZmYzQWRTSmQ2TVVvVkM5UmU4anIxY1kzZ1lLLUplVHVFcDNMX2thUS14MEhRdENHcXBvY2E1WEl3ZVU1NVlpNGJOMFFQREh3ZnA4OWF4c2FlVGVSUmdyZ19XX2VudGNpNA?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-29T18:43:58+00:00",
+      "domain": "PBS",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "5.0 magnitude earthquake causes dozens of aftershocks in California - WUSA9",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS0ozYW5mVGVRSk9DX2tWcXpUbVI4R1lWa2UtYTQ2SmNKMXZyVjllLUFIWS0yX2d5UTJYSWFJY1VvbldoeGxuQXllQ1lDV1JMVkRXMHZ0ODBxR0hmM1plSUFDSTZlbWhOVjJCSlJTUHdMVGxDd3pSSXBKT2NJTkNzRmZtTS1zX0VNLW1QbU5SNHotb2xEcVRfVzJ4alo5NVFyOFRfbkFqTnpEbDFuTHFieURMWXY4aEZaWjdHZnVSQXhkWTR1VDlHUEdEY05oVFdpdF8yUWlkLTBhMl9qWnFQX1J0ZV82THo2ZTNZb0xR?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-29T20:34:00+00:00",
+      "domain": "WUSA9",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "VIDEO: Wine bottles crash to the floor during Southern California earthquake, aftershocks - KCRA",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYlAwNzJZaFM0MFJ1dHJQdFg0UWdYeFUxRWZFVUczLXdXUXJsZUUwLUhiZkxMQmZhRi1KSm1zbkwzS0RxQW5qNl9TRlBEZ1oxQVVCY0RaYU1Oc3FPUi1vUVFJVHFXVDFJUEN3cHZlUlJBWDVXT2FIQXZxVldYdEN5bFlWWE5UcWdaRlpSeGFCNjhUTE95TWtYZkVTMjFzaV9YaXNrcVJFYw?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-29T12:33:00+00:00",
+      "domain": "KCRA",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Celebs React to 5.0-Magnitude Earthquake in L.A.: “Frightening and Horrible” - The Hollywood Reporter",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd3VHa0I5WER3cnMxZ29Gd2l1RG1EYU0wRzhWYU8xX3NuNXBBYmZtV3ZWeHlfLVZna2ZZZGp0UTRXMkFjaHh6dFlYWUd0LW10Vm1rMUlvdGtZeDdxaE1fZzVZcnlnYnlNWFA4Nkd3VGR4and0VWpuMzdBTDBjTmh4Qy1vTTltSm9vdjV6LTd6MTBNMXRCUmpYXzhKVHhrTlRrcWJaT1NrSkdDRWZQWUE?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-29T18:15:34+00:00",
+      "domain": "The Hollywood Reporter",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Los Angeles under rare, life-threatening flood threat this week - CNN",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUGxBNjEwUGR4bUVNVDZtYTVWRWpBUERoSVZDM3lNcHhwaVc2eGR3LW5OQ2wwVk5qUVAxNHdIaG12Nkx2LXRPUkR4bVVQLWcxNW1LOHZYQnljdHF0Q0NhQTZsTGt5QnJkT2k1WWVVVkQ0dFR6SzVTMHlXbkVYLWRaWlM1R2h2b0Jt?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-29T18:36:19+00:00",
+      "domain": "CNN",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV21PbzhmclNPajRGeHd3Rk9BekIwOHMzREY2RERTT3V5d0JOZmdsM0NXVzM5YWljUXJvaHFLbG5Eck1hc1RjUUtrVGpWb3Fqei1RTmJ3RlgtR21zZFhaZUJhR01oRVBSVUNCXzZwQkd6MFhnWTRkbXdqNUlWS3ppVjdLQmZTZHFRcF90bDBNaXlHMU5SeTZnUkU4M25aT3RKWE9Wc3RrdlE1anVNUU9fMEFaaElnRWR5NFRLYWJNcG9QeFNRWUR1dDNMMA?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-11-29T19:00:29+00:00",
+      "domain": "Reuters",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "3.0 magnitude earthquake recorded close to Hermosa Beach, CA on Nov. 29 - Sacramento Bee",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NYUQtenRyUUZZS2ZZbE14aDhCaHBxQTBOLTNMUU9GbE0tM20yLWpKZ1NlX2NsdTgxcDNyRnRFTl9kTUFfMDEtTXdETURrZXc4YTNKV2JENHJ1N253TmNsT1dQQTRhZTlXT3huQjB4ZDZUSHd3YlVIWTd1RTY?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-29T17:43:08+00:00",
+      "domain": "Sacramento Bee",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Earthquake triggers flaring incident at Chevron Refinery in El Segundo - NBC Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZUlGbHZRdFNTUlI5Rkd2UVVlQlo1QWdld1FFOHRsUElYUmJwRjJ4cVhRX1hyZkNPSWVnXzVmLUNwWEMyQUtFUF9jclpaV2tSbUowd1ExMFVXS0VLQTItUGhnSVgtZVJLLVNBREozRGJsMkVWOU93VjVnVHVicDJmRF9lSdIBiwFBVV95cUxOdW5HN2ZqU3VGQnIxMnhtUGtNYXg2NWhlTnZyWHBMTDRRVjMxazBkMk1VWHFSUVlxTktJZndzUG5UeUs3Qzdha2NYUnBZdDNXaFFobHp6N1FBdHR1SGRqVEF3MWxRM3VKcDdYcnVxS3kxbGJoSG9DT2ZRU2M2UG9qY3d5MlpreGpHMUFj?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-29T18:08:56+00:00",
+      "domain": "NBC Los Angeles",
       "language": "English",
       "sourcecountry": ""
     },
@@ -109,22 +229,12 @@
       "sourcecountry": ""
     },
     {
-      "title": "Aftershocks keep rattling Los Angeles. How long will the earthquakes keep coming? - Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX2g4enNRd2dPOFE1cUFrbjh2OThWOFZTUER6OHJBRkROYkN0YUpOZ0NfNkJhUlNtZGtTcGQ2RWwxR21CcWw5M25ueGl1QWVSemRZTzk4TUl6NEVzT0h1X3Q4SjFIb0ZIZTZPaFZpWnJMa0NkWFdGeTE3YnJEbUtudE9QZGQ?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-29T15:51:00+00:00",
-      "domain": "Los Angeles Times",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "‘Is this the Big One?’ Southern California resident describes fear after powerful earthquake - NewsNation",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYm9FWFVBd081ZUJlWVM0MW4td0d4TWFMOFd6dDVYbFhlT2w5STdtbUVndjQzZ2o5SUxmdUhlSVF3eHVTeklDazJiWjFrSTVzb2MxMmRfN3pyZUJYc3FzWW9nRmhBb3RaUEZqWW16RHNIS2ZrZXczcjZUel9mNi1JdWJvcnlaQllZTVctYm9kZXhlNG1HVDFZck11VEzSAaIBQVVfeXFMTnpHY29iaFBpdWtTLXgxWW43enpkQXUzTVhGZlFSNGFvMGxXUFlaNFB6WV9zeHVFeVJyMGxCTlV2TkhNakJxMFlSa3ptN0Q0VVU4MFdyVUtDRDRBdGI0Uk5uQlFHS21jRTkxZmRPdUhpY25seTdJRHV5RzBLMjNiODhaNUdUWWZuclFnR21sSFIzMGNwQVVhNWtUcHVsUy1RX0RB?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-29T15:05:22+00:00",
-      "domain": "NewsNation",
+      "title": "Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRkRyVV9rWENYU04wMWVsaWFKSFFGSU5ZUzZTOFFTSTdURDl4S0ZrYlkwYS04ZTdmQVI1QUpTWTBOQmVUSmc0QmFGQ29ibWtsblFnYkptODBwTnpNSU5jTjBMZDEtZ19yOEVOOHF0cU8wR3hLNC0yZVRnVnN6SEd1eXd0LTd1Z3BYd0hPVmhMOThkU19kODFfSzNnQm9Udw?oc=5",
+      "category": "CONFLICT",
+      "severity": 1,
+      "seen": "2026-11-29T17:09:20+00:00",
+      "domain": "The New York Times",
       "language": "English",
       "sourcecountry": ""
     },
@@ -139,32 +249,22 @@
       "sourcecountry": ""
     },
     {
-      "title": "Southern California Rattled by Dozens of Earthquake Aftershocks - TODAY.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeThrRV9rRmhzWGMyMmhrYUxUYjcwTVNNVms2NW0tanA3MDluUGlFTTZkb3cweGJUOV9OLXdlc2JpLThIREg3QlNKejkzVS1TaGRra0ZESFFlVTNqU29WeDVfekVoUmNBcmluRnl3VUhDWUNBZUszWXNBTXVTRW9wM3JvY09lZWhnQVR0WWZ0a2ZlQUlGLW1RYWdhSVF2NW44Yk1hZzRrdw?oc=5",
-      "category": "DISASTER",
+      "title": "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Xb2M3MTlzZjZoNFc5QlFXTkhpcDIxTFBQc050QnBtQkQwczJnM2daRUZGQzFfcl80RmZGYy1qLXRXeUF0Y1hmejlfemVQVk5uNldZclZscUpiQ1hSX1FsdXB1MG4?oc=5",
+      "category": "PANDEMIC",
       "severity": 2,
-      "seen": "2026-11-29T14:28:57+00:00",
-      "domain": "TODAY.com",
+      "seen": "2026-11-27T08:00:00+00:00",
+      "domain": "Centers for Disease Control and Prevention | CDC (.gov)",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "5.0 earthquake near Manhattan Beach rattles Southern California - NBC Bay Area",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSkhsU21GWXU1d1dORDNhMU9CUWRVMEpYT3BSUjF4NS0xX2NsYUhUTmV2YXI0QjE4ZzY2cW8wZ25qbHlpV3RwR2kzT2t6ZjRRNjQ0MjRZazZBR1pJYzVaOGhhRnZiWG9xbzBLaWtDQVFrX2ZwTUFfc0pia2o2cFdmT0tIdkQ0aXk4cFB0WGVjZV9rMm1seldvUG9iUWpTNmFkUkk1dE56MTJGSTJkVktkZWZ4Q3rSAbwBQVVfeXFMTlNKZVYwNV9ORWRHcXFzTWxKemowem1JTXB6VFZuaENlUnVZLTNSZ0RKaFFoVzRxYnpGdmpFS0dkNnQ2TTVOUEdSLURYelhYQ1ByUDdfOE5namNBTDlzT0VIUzdjQnFrejBqdnFwNE55TG9LT21EbjN3QkpvSlo2MzFnbWVSaFNKX0p5bFpWMXRnRFAtZFBROUZzdGZaa3hVcGI4eWtqQnl2Y0QxaW1Hd3AzVlJfaUNaUVZfejk?oc=5",
+      "title": "Flood watch issued for Southern California for Tuesday - Sacramento Bee",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzOGZsNVJMN0dMT0huVVhvLXZMM1g4ZkZVRkFNT0d2QkFpaEsxUTY1aGdybFVySm4yQldLenNtamxLcmVOQ3Z3MHZ5TTNBSTQ2UjlseUxWMWVPWXN6U2Fka2dMNkU0SWNoaXlMVUJVRQ?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-29T04:42:21+00:00",
-      "domain": "NBC Bay Area",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "2 earthquakes, aftershocks shake Los Angeles area; no immediate reports of injuries - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0JSb001X01hQzZkNDlKMnNZUFZuemlUR3BMM1NXWU1uc0Q5ZUVGUnRPVkhlZkQ1Sk9zOWpoMU96WWhaQUFZeXY4T1VGUWxXWWd3OUY3VnJ5TUliVHIzcno5WWNvY3ZZSE1fSHgySmI0OUtyd1p1ZTNlR0RaZ3VYaFRnLTM0MW5mVk5na0NTeGlDcFp3a3lPTC1CYnUzTU5wZHRRNHEzMk5UZ9IBrwFBVV95cUxNWDJuekpzOHh1ZlNjaGxRQnRTc2laNExERlFGYzl2YnlRdWhORXd3R0NNMHk4OWczM2xJbW00cHdQczJrbjh3ZnExcWJNSmJmbG56bFVpNFRWMHhrWDRpT3pJUkNDclgwSEw0UE53RVV2ZTkzaE1tNkdBQ25jVzU2dmFlYURidEEzSXFRX2loOGhoZWpYbHdZdWlTWkpOUjZieXRyM2NfenRCcl8zUzlF?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-29T05:58:48+00:00",
-      "domain": "ABC News - Breaking News, Latest News and Videos",
+      "seen": "2026-11-29T20:25:07+00:00",
+      "domain": "Sacramento Bee",
       "language": "English",
       "sourcecountry": ""
     },
@@ -179,32 +279,22 @@
       "sourcecountry": ""
     },
     {
-      "title": "San Marcos resident feels aftershocks from magnitude-5 earthquake - NBC 7 San Diego",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdXF2bGdxVUlfQkRmUHpDSDNfcFBTcXNqZ19QaHpWM1JmNUc2TzZSZkZFbkY5aHUya2hDN21MalNuajQ4cUJuZXdtZm1UbjlVdGJRb05Wd2VoTUNvNWRnUjlOdGNxV2ljUmVRVkJfVzZpd0lpLXNOaE5VZVlNM0dnLWJtRmlBbUR4UzNhbUNB0gGWAUFVX3lxTE5kVG9pUUJFN3llWWdWNlItXzR2dGV3UllOTzlHRmRIWTRubk5YRUtpVVYyeFVRSU5sTlp4UTlsQ1VDazdFaTJDSHJPUUJrcktKSllCT1hsSDFoS28xT1FsU0E5YTlCYkpzaFhBdzVvbGhuZTYtSS1XNFBKSGx5aFBXNVdmWDAtM2NJMTE1emdtLXNMY3Fhdw?oc=5",
+      "title": "2 earthquakes, aftershocks shake Los Angeles area; no immediate reports of injuries - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0JSb001X01hQzZkNDlKMnNZUFZuemlUR3BMM1NXWU1uc0Q5ZUVGUnRPVkhlZkQ1Sk9zOWpoMU96WWhaQUFZeXY4T1VGUWxXWWd3OUY3VnJ5TUliVHIzcno5WWNvY3ZZSE1fSHgySmI0OUtyd1p1ZTNlR0RaZ3VYaFRnLTM0MW5mVk5na0NTeGlDcFp3a3lPTC1CYnUzTU5wZHRRNHEzMk5UZ9IBrwFBVV95cUxNWDJuekpzOHh1ZlNjaGxRQnRTc2laNExERlFGYzl2YnlRdWhORXd3R0NNMHk4OWczM2xJbW00cHdQczJrbjh3ZnExcWJNSmJmbG56bFVpNFRWMHhrWDRpT3pJUkNDclgwSEw0UE53RVV2ZTkzaE1tNkdBQ25jVzU2dmFlYURidEEzSXFRX2loOGhoZWpYbHdZdWlTWkpOUjZieXRyM2NfenRCcl8zUzlF?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-29T05:44:56+00:00",
-      "domain": "NBC 7 San Diego",
+      "seen": "2026-11-29T05:58:48+00:00",
+      "domain": "ABC News - Breaking News, Latest News and Videos",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRkRyVV9rWENYU04wMWVsaWFKSFFGSU5ZUzZTOFFTSTdURDl4S0ZrYlkwYS04ZTdmQVI1QUpTWTBOQmVUSmc0QmFGQ29ibWtsblFnYkptODBwTnpNSU5jTjBMZDEtZ19yOEVOOHF0cU8wR3hLNC0yZVRnVnN6SEd1eXd0LTd1Z3BYd0hPVmhMOThkU19kODFfSzNnQm9Udw?oc=5",
-      "category": "CONFLICT",
-      "severity": 1,
-      "seen": "2026-11-29T17:09:20+00:00",
-      "domain": "The New York Times",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "The magnitude 5 earthquake should be a wake-up call for Southern California - Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTUg4c291a0tFdmtxVVBFbi1VTVRSVHBNaFlQQkQ5bVJDbUFBdnFKZG1QT0JGc3NRaEZMNTZzX2dfVFpRSTU0SWhMOGd5OUNpNkN0NTl3aDZ0QUNjclBrRW55cnVRQ0VwYjRrb0JkZlFrdFE2Tk15djJMOWdKZS14elU0dXpORjEtOUkxY3ZhRnNXTlpGOExOZWVjajdEMUthbWxKOEN6aDhjLUZQRG5hdlBEbzk?oc=5",
+      "title": "Video Earthquake hits Los Angeles - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16VUVJQ3dhcGllaVJIWmpLWjd0TzlPM2JOOVZ1ZTBVbGhyaFI4UmVaZzRFNncwT3liWXMzMnlHQ0pDTTJHeC1kbEN3Q2k?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-28T23:58:00+00:00",
-      "domain": "Los Angeles Times",
+      "seen": "2026-11-29T14:08:50+00:00",
+      "domain": "ABC News - Breaking News, Latest News and Videos",
       "language": "English",
       "sourcecountry": ""
     },
@@ -219,112 +309,22 @@
       "sourcecountry": ""
     },
     {
-      "title": "Dozens of Aftershocks Strike After Earthquake Offshore Near Los Angeles - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ0lzQ0c1S0VLeElLdkVKRHZHcmltX0RUc2FCczBmdUNOU213WU5xcWhSd1RlcnRZRldTYWVDNjhzQ1pmR2ZFdjZnRTVzcENnNGo5R002eDFIYi1ITENXYmUwWm1XcWNqaUlaSjVvS004ZTFkUDlVV0xOLThIOVdINkhR?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-29T01:45:43+00:00",
-      "domain": "The New York Times",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "More than 100 aftershocks follow Manhattan Beach earthquake. Here's what to expect - NBC Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWnNrczVFZW41LUdZQjRXTlAtMGw0VVZFMnlrTWZFdV9nZU5mWVg4YkFCS0d3TWZRREsxWkNZTmxtTWRneDdzNWRBUEQ5RUl4MXhSeU00MHpjU3JoRW5iVUx3dllpcTkxb1JnTXNsQ1lndUhxaVVTeVN0cnE5Y2ZnM0V2WC1ZdFFDeVVqWFI0Z0tDOGdOYnNrZ0lB0gGiAUFVX3lxTE5JSDhiUERKeGpZaUhTSUl0OFoxbDRuT3pWS1g5LXhLRENadXNPV09YWllRSWdReHVmQ1Y5WXVBcS1KM3NHczNiRnBpWEtYWkJqRl8zU0FqV2lOZUlrSjFvQUx3eldkTUFlY1IxR1BzenozY0lJb3lINmt4RXhFdHJidTdmQy10VW9wRTExLXFCNUxzOFZpNUdvNDEwV0dhZDU0QQ?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-28T22:58:49+00:00",
-      "domain": "NBC Los Angeles",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Aftershocks could continue after 5.0-magnitue earthquake rocks Southern California - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU0c1Y2xaQ2N3d0FjR2MyUnVwNElnUGhnV2E4NlhhQ3V1b2lQS2gxVWx5aEtSMEJDRGhaeUp2RWV4NVEzOFJxSzZYVUJFaXg1V21kQW1oODEtRjJnOXZaLWxNLThYMFlhWDlUZkhPeHR2R3NDWS1VOHNNOE1JVW96QzJKdm9SR2syWEF1Q0k3aS1FUHlNUUhlQTQ2clpmZlNoT0FkeDhfWDB3bFBwemlaajJyQTd4UXJqUEQ2WFJn?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-29T13:06:00+00:00",
-      "domain": "CBS News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV21PbzhmclNPajRGeHd3Rk9BekIwOHMzREY2RERTT3V5d0JOZmdsM0NXVzM5YWljUXJvaHFLbG5Eck1hc1RjUUtrVGpWb3Fqei1RTmJ3RlgtR21zZFhaZUJhR01oRVBSVUNCXzZwQkd6MFhnWTRkbXdqNUlWS3ppVjdLQmZTZHFRcF90bDBNaXlHMU5SeTZnUkU4M25aT3RKWE9Wc3RrdlE1anVNUU9fMEFaaElnRWR5NFRLYWJNcG9QeFNRWUR1dDNMMA?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-11-29T10:44:12+00:00",
-      "domain": "Reuters",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "5.0 magnitude earthquake strikes Manhattan Beach area, strong aftershocks follow, USGS says - ABC7 Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ01vcUVBUGJGWFhhMTlsZjE3Q1RIVXhKUzg0SkNZN2drX0FGWFk2cnd0UlNwaFltWEY4bVdKQWVoOU82VFBnTDlXbk9zZzFpTzdOcEFSTWh1YXpUTXBJR2N2ZlBoa1pTNzVNT1R5TEZ0T3FWRE9qTE9BVjdlNk1NYmVXcWY5SGdEM2hpR0lPdjdtMTFaZGJ4TNIBngFBVV95cUxQMElISkd6LWE0bklLVFN1S1dKR3B6akZvMFJKbHJBWjRfbV85TmRjRF96VWk4bHVOdUFhTU1qWHAtYThBYnF1Z0FVOTVNaXBTNUZJOXl1Q1gyWGYwSFpLMDZuWTNMTUJhR196Z1JLTGdFc2tVRHl2R3hnOTI5YjN4SFpxUGdfMExmRmcyVld3X1k0TFJWeVVkZFpuQ19uZw?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-28T21:32:19+00:00",
-      "domain": "ABC7 Los Angeles",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Xb2M3MTlzZjZoNFc5QlFXTkhpcDIxTFBQc050QnBtQkQwczJnM2daRUZGQzFfcl80RmZGYy1qLXRXeUF0Y1hmejlfemVQVk5uNldZclZscUpiQ1hSX1FsdXB1MG4?oc=5",
-      "category": "PANDEMIC",
-      "severity": 2,
-      "seen": "2026-11-27T08:00:00+00:00",
-      "domain": "Centers for Disease Control and Prevention | CDC (.gov)",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Then Again: Vermont’s nuclear missile history - VTDigger",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdVRkU0JyZFhKZi1zMkMyQkJBbUJxck5mMmdCX3pZcHVpYWExZ28wWGdobHlRRjRISVAzQXlLYktHUWRaV3p4aFZJUGVhT2ozbU54c2RUb242Z1NsVnFHYkhNUDVOdEZRNzl1LTZ0U2pZdnZYa21EWWppdFhsaTR3TGx3?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-11-29T12:32:00+00:00",
-      "domain": "VTDigger",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
       "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
       "category": "CONFLICT",
       "severity": 1,
-      "seen": "2026-11-29T17:26:56+00:00",
+      "seen": "2026-11-29T19:13:52+00:00",
       "domain": "Reuters",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Magnitude 5 earthquake rattles Southern California - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLWlwM25TUkxiSlJOLXItNkMyWlhab3JKWDJFU25tNUtwN0hJMDA1T2ZxRzZCNExlaHFrZmtob2l4VGJPZTVaMGtSeU1ndG1nV3dYU1BCSm1BbFE0d2VNRFVuSEhMSlJuQUZBYVdpZ3BCMFRkT2hWSWRRSExSV0h5S3BlZnp6ajRPMFNubDVJbmo3ekl6UkZocS0ta0tGb2V4WkxxZngzdUNHQQ?oc=5",
+      "title": "Southern California under a flood watch Tuesday - Sacramento Bee",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kLW42cXpIWUl2LU5nbU1xcnhKaElBc1AwQVpnQUtWTFdMTnNxN3llWXdlblBMVEY3eTB4UERzNzA0WmZ3UGhlY0dCZGh1WEI1S0xpNzhkaS1EUGJuMjF0b1BpYVFRdThfWUc3RTVSRQ?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-29T00:09:43+00:00",
-      "domain": "NBC News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Vermont Climate Assessment details flood risks as researchers seek to help towns adapt - VTDigger",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNW0tU0xibkVoeDRaSFVPcTFYODlJdFp6X3Zkb1QtSnRMMUZqNC1uVmU5VXBlVEVpcldtZklSSUwySzhhaERMT29iNzNlUEhYYTYxQVNhVHV5Y096WFkyeFIwYnRuRWpQcEgwYUJzWG5iY3lORHZDYUFVdFR3ODN1UXpqQ09TMDNZb2hubjFObHlYZERkRmt4MFFtU05JU2lmcmluU2d0VVdPNnFBRmRFQlBsX2RFM2laTlc4?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-29T11:42:00+00:00",
-      "domain": "VTDigger",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Magnitude 5.0 earthquake, multiple aftershocks rattle Los Angeles - France 24",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdTlMbFA5Q3hDeHl4TUFnblo1bVlta1h2bnZOaDB6d3djY2ktaHk2RER4OTVIS20zdENQYVBUSnFTTnNXYmktUUxCZHY5MldFVGRoYjJZUHdpV3FVRjJJdk9PcVRYSDZFN1BfZmNkTDAxbE14WWdzUjhZT3FUWlN1ZkFFX0hYVW5tVlpaTG5mbzFKa1dxQWM0?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-29T11:43:07+00:00",
-      "domain": "France 24",
+      "seen": "2026-11-29T19:07:07+00:00",
+      "domain": "Sacramento Bee",
       "language": "English",
       "sourcecountry": ""
     },
@@ -339,12 +339,52 @@
       "sourcecountry": ""
     },
     {
-      "title": "Swaying piers, clinking glasses and spooked fish: How the South Bay rode out Saturday’s quake - Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc2d6c1pzVnk5YWxNcEdHYlI3Mmh4b3pwVDRucTE1aXNmSDBzMjRxM2JiM2syTW5YckFDSnF6dVBkeWlIT1paeWdLWVprNko5RnBpTlJEQ05JMV84NmpLcTBkVXJDRGFMYTFSSHNCTmtaRzV0Q3VldktGZ25Sci1IRGlmZWZ5RC1jZzVtT05BeEZjTkRtdk9GYW00T214SThJSmo4cmhaYTZTeVNKNTAyTjRrQl9ROEJOdkg0TzB3?oc=5",
+      "title": "Los Angeles Earthquake: What to Expect After More Than 100 Aftershocks - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcjctQVhXQnU0aXByVnNDcWpzbjhHcnNrMktJOHhZVDdHZG5ZY3ZLamdmem13d3d6TUJUOGl0eXpHcXJnNHZRMnRkNzdBbFhuM2dGb3daN1I4YmZGSjB6WlNpSVNjSzMwMUpEUGFocklLNURNRVlSTVBKR3lMX0UzeVdLYTVMd0VMak1zeGdCcXJkM2RweDQtM0txdlJrUHBjT1hLZHNR?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-29T21:52:00+00:00",
+      "domain": "Newsweek",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Why I take earthquake alerts seriously: I once watched a quake head right for me - LAist",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMThXVFV0VG5CNVBJUFA1Q2xuOGd3SE9ycWlibGVCcXBKYUlxNVlUYzl5WDVZNDlmZlFTbnlXRl9XOFU3TjVpcHpnNGgwREJHMUJGclg4Q0ZLMzNiSkQ4RFhVOFFQajJIM3ctSUNYLTZXbEJOazZ3RGVfRGVORm5hOHZmenRqTWplOUZLV1hXMUVFZ2p4a0s1NDJrQTVBZFY5UDFMM2x1cEVtT1diZS1jOXZsOVI5Q3ljb1lELXNobw?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-29T16:22:00+00:00",
+      "domain": "LAist",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "How to prepare yourself for a disastrous earthquake, according to safety experts - NBC Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdVN3ZzNsZHE3SGdPbjF6ZjY4dGM1czdtQzdheW1Fa3h2Mm5NZ21MLVVsQ1M5OVJBdk5NaUFtNkk3LWlYdFlVUk12cHdGeFdMTG9KV2dBZ0hkVmh4STJ4NUZCcjhmYU55SktZaGdNdHpjcnAtamh4RWppb2lhNVNlMEl4SWnSAYwBQVVfeXFMTzZ3YVV6eXRydWxCUkM3SlBxU29fZmtDekpmQmtYUVloeFd6b3FuTWZaeU9jcmc1a0xPX2NSOXltWGlHTEswV1JoRHFnSFVIYjhIQUozWng2QkhNd05JVDVyLVdQRmkzbC1pY2VsTnppQUdhNl9BSklDVkFvNVJHa2o2d2FtaG80N3QzNnQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-29T23:20:03+00:00",
+      "domain": "NBC Los Angeles",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3SktMZldSdDM4SzlDMEJFTDdja1VvYUZxM2tEX0J4TzVoWUt1SWx4dHNDVDBTdzRZM3RHbHN1VlIzbUpRUEZPcWFxN09hd1pyTzhVRXVDVkJPN2ZSWl9RNUlLTG9BSlJjUGIyNmtqQi04RjRyYVZzSnQzb0d0ZVU?oc=5",
       "category": "CONFLICT",
-      "severity": 1,
-      "seen": "2026-11-29T00:53:31+00:00",
-      "domain": "Los Angeles Times",
+      "severity": 2,
+      "seen": "2026-11-29T13:00:55+00:00",
+      "domain": "The New York Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Dozens of Aftershocks Strike After Earthquake Offshore Near Los Angeles - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ0lzQ0c1S0VLeElLdkVKRHZHcmltX0RUc2FCczBmdUNOU213WU5xcWhSd1RlcnRZRldTYWVDNjhzQ1pmR2ZFdjZnRTVzcENnNGo5R002eDFIYi1ITENXYmUwWm1XcWNqaUlaSjVvS004ZTFkUDlVV0xOLThIOVdINkhR?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-29T01:45:43+00:00",
+      "domain": "The New York Times",
       "language": "English",
       "sourcecountry": ""
     },
@@ -359,52 +399,12 @@
       "sourcecountry": ""
     },
     {
-      "title": "The New York Times. . A 5.0 magnitude earthquake shook Southern California on Saturday morning, rattling buildings, triggering car alarms and forcing at least one plane to abort its landing at Los Angeles International Airport. https://nyti.ms/4jcfiAA - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU1ZLanBOYV9yeVRCSUxacFlBY2hpNFdXTVN2Mkc0UlFuYWtscEptU2JGNFlfNHlpY3VjTXZMWHNOMmpRclBNeGo0dmVKcUVKTTVfY3JvbDhua3N4eG0tSW96LVc5SVo2bll3SzBXWUlHZWVHTEE5WUxfb3B6cGlqN0VCcWJPNTVmUjVmaWtxa0Fya3d1RFlqN09NZ2FCdEtaZ1V3SU9kc0lSQlE1VkE?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-29T13:40:04+00:00",
-      "domain": "Facebook",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Nikki Haley says U.S. must ‘quit trying to negotiate a deal’ with Iran and ‘end this war’ - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVlo4bmw2dGZhZ2JkSzdISnE4MFlHYUJZMXlyWEN1eXNiY2F3ZWNnck81ZVZsXzhRTl8ybjlSLXdZUWtjSl8zWFFSbmhUOFhzX05tMlduRFFOSzc1cEJOMjFyVDFqdXRZSkJmLTktR1UzTnh5SlRwQmppQkRmYkhZUk5IU0tIYXRCaWdMNV9VT0w0NURTMF9hUkI1WS1VZ01sMUppU2xpdk44TklzbFJRejhQd0F5RGlEUEJmemo0MUFaSmpBUFVKdmFuTXVuUUlZNXZNTGZKQXZaZw?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-11-29T16:20:53+00:00",
-      "domain": "NBC News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Earthquake of preliminary magnitude 5 hits Manhattan Beach, California - MS NOW",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HQnIzRmFTYzVlRm5MeWxEMjZhN0twYVNFbVFnSl9Uai1fX2Y4MGxrVndkMk1UbTZLZzhMODlhQm4xMjFIckhzbXpCYzh1ZnlVcjltN25ZdWdEdzhKanJlOFFuZ3I4ZGJaeExTMDRR?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-29T02:01:50+00:00",
-      "domain": "MS NOW",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "OPEC, Allies Say War Weakens Ability to Stabilize Markets - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYS04NnhqaEJacTVIVlA4Y21VRElPTm0xcDJUajZiaFNqTl9QQ3NhblpTMThRN3BnUW5FdXdZNjJpS2dTWjU2RnZRZV9LMVp1ZW16cVVyRzhqZGw2WXBRTTFUX0t5dWJWVU1na0FGTUptN3ZONGtEamhTcEpIdDdNdlE5bHUzWE1mS0pWQVh4Uk9jbVNsb3VYNEFqT1U1OE1aLVV4em5NVzg?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-11-29T15:31:00+00:00",
-      "domain": "WSJ",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Southern California earthquake: Magnitude 5.0 earthquake strikes Manhattan Beach, USGS says; aftershocks reported - ABC7 Bay Area",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRGVBTkZXdlRBb003SnpzRm9oT1FDNzBQdG4zRjVzN2Izc0x5T3JoRjBrcXVWM3JhdnZ3cXhpaXF4bTUyeDJpZTZDRjdnY0k1dzk1ME43SkpzdTJ3OG5Tcm9DaDNVQkl5bng3N2FzZ0hsaldCaU1NQlpHTkppa2VvNVhhaExOMW4tbVZGTDRYNjlOZDducG9vZ2lsNXVuNDdYX3AtMzB3M0NFRTdhMllIRnRFSWVQZktYZ0tPWUVKN0xNZ2fSAcgBQVVfeXFMUHloM3g2VW1KTTEweFphRWxTMkhHVU8tSlZ4dG1xdTktV05obnExSFg1RURlWDVqckFETjZqQ250VzZrTlI3N2Fxc0VUbW5KQ1BtOWg2UnJWNF9jQi1Zdm5mVDRKNzF2U2ttMlBZOWlxdEJueDhJbExxbnJVMDB4bnhUZjlKdFNRNlVleTdibVYxbm9rSFcwOXR4bDQ1Q01EZWFJV2F4b1ZRQWFJY3RsMlZBeEpCREFCSXljaFpsTl9xT1BUR0l2YTg?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-28T21:49:04+00:00",
-      "domain": "ABC7 Bay Area",
+      "title": "SEPTA ridership in October was the highest its been since before the pandemic - WHYY",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZbTlXSWNENng5U1lLTTNPRFFUQk0tQmtXNHBmLXZNSlYzSUpQTWN4WU0xZU9fMndGQndaSDRSa3FibC1Ob3lPeFlwbFlkdnd1bzc5WURPYXQxWnczeHF2VXRfWkhjY2RPdXJDRFFQYkhEWEk?oc=5",
+      "category": "PANDEMIC",
+      "severity": 3,
+      "seen": "2026-11-29T22:15:13+00:00",
+      "domain": "WHYY",
       "language": "English",
       "sourcecountry": ""
     }
