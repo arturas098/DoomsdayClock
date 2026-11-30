@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-11-30T00:17:36.362310+00:00",
+  "fetched_at": "2026-11-30T09:52:44.117827+00:00",
   "source": "Google News RSS + LRT English",
   "query": "(war OR invasion OR ceasefire OR nuclear OR missile OR \"terror attack\" OR pandemic OR outbreak OR bioweapon OR genocide OR earthquake OR tsunami OR wildfire OR flood OR \"artificial intelligence\") when:1d",
   "source_status": {
     "google_news_items": 35,
-    "lrt_english_items": 7,
+    "lrt_english_items": 5,
     "errors": []
   },
   "items": [
@@ -21,16 +21,6 @@
     {
       "title": "Latvia, Estonia issue drone warnings overnight amid reported attacks near St Petersburg",
       "url": "https://www.lrt.lt/en/news-in-english/19/3127097/latvia-estonia-issue-drone-warnings-overnight-amid-reported-attacks-near-st-petersburg",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": null,
-      "domain": "LRT English",
-      "language": "English",
-      "sourcecountry": "LT"
-    },
-    {
-      "title": "Grybauskaitė, former EU leaders urge bloc to commit long-term support for Ukraine",
-      "url": "https://www.lrt.lt/en/news-in-english/19/3126363/grybauskaite-former-eu-leaders-urge-bloc-to-commit-long-term-support-for-ukraine",
       "category": "CONFLICT",
       "severity": 2,
       "seen": null,
@@ -69,12 +59,92 @@
       "sourcecountry": "LT"
     },
     {
-      "title": "Maps: 5.0-Magnitude Earthquake Strikes Offshore Near Los Angeles - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQTlLWW1Sbm94YWwzWk9pekdfamUtY250Ymc0WVF1VDdTaWJjVVNaZG55RzMyT0xZTkNRWnBzbFRvZ2FYZTJTTnloYzVnSmhrSjkybFBWT1hCYkxoTUNwYWowdk5veXNkRmV0WldpTk9TVl81VU5Hdjl6RkZuYXJIWV94Yw?oc=5",
+      "title": "Aftershocks expected to continue following California's earthquakes, authorities say - NPR",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbkdZbl9UYVdGV1JqOEZlTktvbFpndkVJbTNLNzlHVWhoVlN2aGtHUjVZSWlUWEtMY1F1S3AxbVhGNDdRUUxmc0tvRzBsSE4tc1h1UXpFYTVjaGJmbDBDckZCNmowNWZuTkphR1FRSU01Vndjb2dqaS1XYlVqM216blNYSQ?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-29T22:30:52+00:00",
+      "seen": "2026-11-30T06:11:20+00:00",
+      "domain": "NPR",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Map: 7.4-Magnitude Earthquake in Near Alaska Prompts Tsunami Alerts - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUUpsWm1pcjYxaHdjMmVrQjUwNUNYTmNRb2FHU0ZrT1ltWFBrZUh1RmcycUN5aUtyYVpjdld1d1lNcVdxWHhMUFVjVldxbnY3TEVBNjBNVl9JNUkzUzNVWUFPWWNPUEx2MC05NlQ3RVVBS0hHN3dFU0dDVGRSdnVJbmhEM0RqYm8?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-30T09:33:38+00:00",
       "domain": "The New York Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Strong 7.4-magnitude earthquake near Alaska prompts brief tsunami advisory - CNN",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWFBIdFYyNnI1ZGZRZmR2SlMwSWFEQ095RHZiUEgxN0dmODA2a1VvZVZrSlpfR0h3TTZHWFk2c04tWkc4NXlJaG83SWtiUXFGR2NDMExLTG8tUG5yNVdGLTlyQ01mZHRWbWFQM1RESzI2S3l4YzdXaFFUeDBGVUxmWEpZeGhvSjBMRXc?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-30T06:43:15+00:00",
+      "domain": "CNN",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "San Diego County Storms to Bring Heavy Rain, Wind and Flood Risk - San Diego County News Center",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWHhpWWxVMkptYzN6Y2g1SWxOcWx3eDZONkRmWWplSTc5SDZzeWZLWUdkQmRoZ3AyS2thd3JWYnBuTFFlWnVtSFVRSXVWLU5kdDdMeWNQd0lKMU02ZFRwQTlLUU13S0pHYlVPZU01bkdlU2JadEloNGtLbFpqQllDRXdDUk9yeFJWNzVCcERVUDVUdzRDQXlIeFdIdENWUQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-29T22:28:09+00:00",
+      "domain": "San Diego County News Center",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Magnitude 7.4 earthquake near Alaska's Aleutian Islands prompts tsunami warning - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQazRuRjNnamsyaHJVVGZ3NW9uY1hFZWppYXF0TEU3R28xYUd6amxLZjBobW1kcnplR0xRR0plRkxYVGhfNEtzdzYtdlgtNkNOYlhVOUNpUjYtVWhjOGFody1iNV9pX2lYT0FzWXdGaGlZSGdPVldqTlVyMTlTbl9sNmg2clRPeF9QWnFtdVRnV0RNcFJzREV5OXdsRWhON2F3NjJjbkN6UFhEd9IBrwFBVV95cUxPejdULVJzVDZadldEZldORjdTcW9wNHBFUzFOWUpvQ3cweVlfdGtXclpuNzVYRkwtU19BeHQyOTFyckI5NEtTNHRSWnpra29kNjFtVGl5dFF0anhrbGQ2cGhnWExrV0YyOFhiRzQyTlZiVGtrcXF6ajBldHp4dElqREpfa29wWFJyWWp1LTFFeTd0WVlBTXFCWWk4VzQyQk9wNHlsdUhNMzl1ZHc2Qkx3?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-30T04:57:01+00:00",
+      "domain": "ABC News - Breaking News, Latest News and Videos",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "More than 140 aftershocks follow magnitude-5 earthquake near Los Angeles - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV3M2M2dqUjVPSHQxLURQSHJPZHFpUC1MQjR5VFRpMGhTb2JDeGVaQnZvUlhyODRlQlU3Z3JublNQQ0R1RENudmttSy11MWg0bWhHSXoxQzRLMEhibU1IZ05vZUw3RTRKSU9sWF96T3hLTVRWa3BDc21RUzEtc1lldzFQS0lVaGU3UFotYnUyLUgxSUp5cXB4Q0E4MkpBVnQtOHhndXVpRnRfQnUtcG94eTJHNkcwZEw0?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-30T05:56:00+00:00",
+      "domain": "NBC News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Washington state tsunami sirens mistakenly sound after quake near Alaska, officials say - KPTV",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN3VxWGlLM2xicXg4b2NOaWZsSXdxbWF0UHJyd2RqeWkyc2lSRG9feXlMbkg2QzdkTmYwbUJpMTFVS1lXZnp2Wm1UNk9wMTVjOG91dVZlZ3h0RGpPeVZ5LUNMWFpwaTdiQV9UM3RFTGtsMnJsTEtPTTJsUmRqSG1BMTJfQUcxeXBTUVJsRy01VHY3cEFLR3JPMFV3dVptZGdaem1iZ2NJUXlmX0xPRFc1Y3UxdG9VSlR5N0tF0gHPAUFVX3lxTFA2NWRQenkxU3UyMVE2QVA0YjBrS0lTQ3hOZkstYWptLUwxelFJNHpfSzlDbF9ucVNDcVlvZ3VyRGR4YzExNzhUMWFpcTMwSGpuVUVCcE1na3ItT1JQQUtGZWU4UzcwYTY4OTlxcXZ6ZHJoTWlyc1ZKQXhVeTZtYXduakNCR0hmanp3VTQ3RThjbTlINTNOdTZueTY1dm5BelNkc1lROWoxSEExc1hGbnNhcFRyVURaSk14MGhDX1N3R1RPZElLT19uN1VNWloyZw?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-30T06:10:00+00:00",
+      "domain": "KPTV",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "7.4 earthquake shakes Alaska’s western Aleutian islands, prompts tsunami alerts - Anchorage Daily News",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaUF0ZFF6R1lRSVplejR1bnY2VHdaQXhQbi16LVBVbTdsWWdBMmlVQ0FsRlNOQmFOM08zRXV2eVpsVnI3cm9wZTVXZXIwR1NoZDFRU3h6VWZzcXUta1ZZajQ0STlvZnkxMXlhRlZkMURJaDU3X25WT1poZ0VTSEtseF9JWTJkalVUV3NHWGR4M241VGxXSzdxbDNxZ204bGM0eEFVSUJyU3l1NW9mSlhFMGtka053UUl1SVBFalBRSEhuekNsbm1TaDZHRmNsQQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-30T05:19:39+00:00",
+      "domain": "Anchorage Daily News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "7.4-M earthquake strikes near Alaska, tsunami advisory issued - upi",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ2JxTXJaTUNFZExRQkoyRVdFRmVIY0M5Yk11UWQ0c3Uwc0dtYXlxa25Kc2l4LU12czkzVjMteER2anIyY0tiWVpPNnNtX0ZYMVc0bkQ4OGRyVy1EYmNmckJNS2FqcEtnTi13RkttZ1dQbVAyb0VOTkw2NnRraXhXctIBhgFBVV95cUxPV3FLWEdYNnliODlIMzNFN2MzaDlPOTdxanF5b1dCeXVHOUVDdUNoUGplQUlkTDdMVFcxOHB5Zks3Q1ZoaUhMb1dsR0FpSU9jV3JqNGVGWXZDbGJ4c0xIU1o1T2VFZXpyRjRSTEtlRnRuN1VwWHNaWFpzU1JrR3BxU0kyU0VIUQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-30T05:01:03+00:00",
+      "domain": "upi",
       "language": "English",
       "sourcecountry": ""
     },
@@ -83,28 +153,178 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX2g4enNRd2dPOFE1cUFrbjh2OThWOFZTUER6OHJBRkROYkN0YUpOZ0NfNkJhUlNtZGtTcGQ2RWwxR21CcWw5M25ueGl1QWVSemRZTzk4TUl6NEVzT0h1X3Q4SjFIb0ZIZTZPaFZpWnJMa0NkWFdGeTE3YnJEbUtudE9QZGQ?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-29T23:46:00+00:00",
+      "seen": "2026-11-30T06:08:08+00:00",
       "domain": "Los Angeles Times",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Mayor Bass Directs Citywide Action Ahead of Dangerous Storm Forecasted For L.A. Region This Week - City of Los Angeles (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObUVUYmdDYUtnb1BDMExrQjhjWWE5RjhMMVcwallyZ1I5UVNPdkdRWThRRlAzZFRRSXZ5Skp3dy1qQnhtT3BuUDRRNTlRMHZyVjIyaWEwNmZyM3dXenFyelRaRkxkWW1vdjhJU0VuQWZYb0xZSTFqdXdSS2dYVlJUZnRmd25xOVRmWWdFX3dBVFlLMjB5aFE4blJ6c3NZWlMtNHBxU0lJYlJjaklSUVh2RGd3?oc=5",
-      "category": "CONFLICT",
-      "severity": 1,
-      "seen": "2026-11-29T12:00:00+00:00",
-      "domain": "City of Los Angeles (.gov)",
+      "title": "Tsunami sirens activated along Washington coast by mistake, state officials confirm - KOIN.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONm1Xa2MxZ0VJcG1RLTJwTFh2cjVLQnAtd3o2TnlfOGNXN0hsbng2d1hJLTJCbjdoajFCTmZodGJ6QVNlcFM3cnk3XzBTa0Y3dmMtbGg0MUNaZXJDSDJVMHB6YlZRTzlmMkhpbzhkRXNOZmVlT3Y3Qlk4U2FZakxhYTNSVkNWdUhaaVpQbVpQSnV3OXBrUEdmYjJFMkdZV1VMODM0Z0g1bkljY05ZVDNaRC1fX29CUncyNEpHMNIBwgFBVV95cUxOZHlMaWM2by1DZWZ5ZzdQc0lBc1d0djFubEdMZjNnMGRtQUNwa3hmRGRJcElfMTk5OTBSQTFESTVINDg5STJ2R1VGamo2aTI4dDU5RktyVDFQM0VucnN3NU1PdV9QRzIwR25ZNXU2TnBoMFp1VHZnRDZSNjdNV3NEbThhdEI2dVFPbVdKU3lPREhNeHpzZC1SdkVEUlhhcjBCblhHdVB5d2d6Si1QbnV2S2xBbkJOSVdpNHJEYzdPVWdIZw?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-30T06:34:37+00:00",
+      "domain": "KOIN.com",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Incoming Democratic veterans call for end to Iran war — and Hegseth’s tenure - Politico",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3pEb3o5Z3QxdGZhblJiXzhoUGRLT0VMYzdtYkppVjlFdmhsaENmbjYzaTN1SlpZRmV4ZFB1d3dJLUN3UkVIbm1RZzM0ZjZqblBkRW1aQ1ZDVi0wVTM5NVVidGpDcnZ3VUtRb1N0RzlVYzlZd09NTDBQdW9GTDFWR0Zzb0ZjRUdvNzVtZ2pfNXJPVGYxNzF1b1BMdW10bktnY0tFNC1n?oc=5",
+      "title": "UPDATED: Tsunami Warning, Advisory cancelled - Alaska's News Source",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQlcwMEFHWGRMQzIxS2lHbWYydG9idUx6VHRaVGJkdWtJSlhEbXFmV1daSEdqd0llenJmSE1lV1psaTg1MjUyc2RvRUhxalZkVzN4Q3lZQXhtMXNqUE5VcjRwc1l2NFNYOXNpdFFLc0N4aERBREFKTV9SVFQ3S19aMTNITkQ5dDBWRkcyS3k2eGk5cG1hcUNkcUNR0gGuAUFVX3lxTE9PU2NCazl1MXhfNjlRaDVTbERhTFZsWkNhUFBoWVRhQldPd0pIWEpGcnYxRVZ3c2twSWhjeDJ0TDVvQS1GVUQwT1QyMlJVb0pxRnJwWWo1S3ZGVlYzZzRjTGZiUWRMSTFadlpPX2NqbFBSNHU3NFVHMGdVTmdHVWh3YmlUWUxGVGJGUTZhcWxVVTRxd19kak9fZWRWdnhpc1dSWGhOX0R5ZnR5allkdw?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-30T04:27:00+00:00",
+      "domain": "Alaska's News Source",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Magnitude 5.2 earthquake strikes India's Kashmir, GFZ says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd0taYkdnbWxuMlYzTlRnWGlKZldtczhrNlpndkdudlA5ZWV1eVcyWVVtMGhObXlPSTVTUkZXSkkwWHFNb3dPUjdXbDc0VjFSN1h2ZVBNUEczamhGMGZwblI3M1FoRVJsaVU0Q1VKS2hXZWdRVkxPMUg0cGZfcHhWT0xhanp1SlE2TTRKbl9rc0lqVHJWZVlCUGF2R2x5bjhuc3pfM3ZFQkh3TzJZa05YV0xB?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-30T03:05:00+00:00",
+      "domain": "Reuters",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Incoming Democratic veterans urge end to Iran war - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYlJnekg1Sml6aDhQUjgzOHlSVW5JbjRqNE5Xei1qdjAyRlJqM3F0LWFJczVYRXlieXpsMkQwajRzNS00Rk5lQXJyd180Rk5WLXJ1OGp4M0U0Qmozck8tVmwwQWhtYmJzWHJwNG56UHVNV3RzSW9TdjVSU3FTcEhfdTdoZllFNWNpUko2TFVta9IBlAFBVV95cUxNZHNOVzZlcUtDQ19BZzlQamtoTTlVYWhnMWowTlowVEJKUk1ZTV91WExNTHo3cnNtVHJHdXNodFFOMnRvQmhsbFZxRXNfZGlENFU4SmlCaWJDbG5ZWUQzUFRYUzlFYnYxYl9ONHNYQ1pXTk0zcFlkb19BcGplRFFPamhkS1lPRkhVdVVqc25BLTlOZE04?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-11-29T18:30:00+00:00",
-      "domain": "Politico",
+      "seen": "2026-11-30T02:29:00+00:00",
+      "domain": "The Hill",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Tsunami Warning Downgraded to Advisory After 7.4-Magnitude Quake in Alaska - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcVBsb1dtbUlwWk00R1dLVlpGYTFmc3V3ZzgwdHJXMFJzZW5fY2EtMWUwRjF6NF9jcVdGZ0hvbnV3LWd6OGNyN1FBT1NodkE4VWlPZTNKZXVuRmRpeDctNGdTN051SlIzTDlsVldSaU9YWV84UGNBNEFIZ2lKcjhlS2s4Y2h6U0F4LVJMNHROX3ppM2trb1FUeTBuWHg3UktzVkNsag?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-30T03:38:00+00:00",
+      "domain": "Newsweek",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "A magnitude 7.4 earthquake shakes southwestern Alaskan islands but doesn't cause a tsunami - AP News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM0xUSUVxZC1FLUlYYTJJS3A1OExXS0dJMGF0aDFzTDY4eVRIUTg5OUltZVJoUm1KM0hXRW9vV3p6ZkFYSU4zTVl1UE5uUUhDQS1CR3NYU3F5cWpQZHB5M0NDQldqRzg3c0hPS1RqdjN6NktncWlzaU0wN0M4endEcFdjeExIVmhwWGU4anpBWU1fenE3ZDAySQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-30T06:27:00+00:00",
+      "domain": "AP News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Earthquakes continue to shake Los Angeles as 3.6-magnitude quake strikes off the coast - KTLA",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRXdReUNtNmZFd3kwRWpENjRELVhST3dsU3RPdEQzdXJnWHVLaE5MUmtDYmdiRWJRcTFHMU03RUtIaVd1MFBtV01GYVotZmlad2NUcnJFZ1pjN0xMeVZJQkJ1aC1yYUlZSS01bHg2bWN3eE5veFp5Yi1jejd0aW5xWktYWGRkVEs5bHI1UjZfWTNST2RnLWJJczZXdEV3Vm9GM21jWVEtN2hZWFZfZGdlNlhRWGxtYlR2cl9VeHNn0gHDAUFVX3lxTE1aWlJVNTkyTnlXbUVmTUFSd0FrT1Y0eV85SWY1TDhoQm51YXZIVW0xRXRmOHNNdjVFeHd1REktcUZ5czd1SzdzM1lKeFJxaUxGU2hicjZUN19RYXMwc2hFWjFzSlEtM21McTkya1AzMTJ0NXlUZDRxR3JHUTJ5TzdWQWw2bFpDdUhlal8tTE5aUWM5OEpPRl9uMTNuRTNMazQ0OGN3WkVPY0hieWVJM192dGVsQ3dUQk5PbG1lUFZMcnRlTQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-30T01:11:08+00:00",
+      "domain": "KTLA",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Magnitude 7.4 Alaska earthquake prompts tsunami warning for Aleutian and Pribilof islands - FOX 11 Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPejkzVXR5UzhKN0pVVm54aHZJY0UteUJtM0xXOFFfTlZXT0V2YjRjNWpYczZ4S011T0hOcmtzWjMxU0xWamVHXzNaeU55cU91VXJpYWpybWZsMmx3cTkwTGJrdDlSMGFRWndFX1hQNTZYSHJreFRmRVh4enRqQWM4dG44RjlreXdTV1RZa2FDME8wRDdQMHNUX3ZXVXJBMUxBQzF0SWtjOFlDRzRa?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-30T05:15:53+00:00",
+      "domain": "FOX 11 Los Angeles",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Opinion | The French Culture War That Became a Food Fight - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kaWtwQlRFRS1uSUtpNTlxWG8yRjFGTXlMNUN6RnZsVWVjOFlka01EaWc5dlJZeHBKb0xneXRNWTJDYzdUNkFIWkdWOEFqTC1iZ2paQnkxWkx0dzV4TVo3TnNoV3hLVjV4WFp5dUxwOGx4dw?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-11-30T06:00:25+00:00",
+      "domain": "The New York Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Oregon officials monitoring Alaska earthquake, say no tsunami threat to state - KGW",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTXhhZndWLWYyNFBlMlM3ZWMwaEtjcWVsbGxUVTE0YUxOSF9hTUtseWRaNHFrWXVzSkJqTU5xUkNmSVBydUZKbjJqWlFNcVNyNlg3VVFaYnlBellXZF9HUWduWGRhYWl4SWVuWDctLTNIN0luTW4yLUt1Ri1GYUFjSWo1c2diYVRhVVcxVDRJNkJKWVpEbzN1TGoyTW1BcTVHWUc1ZFJTQURRVGVKZHFSM3NqejRJWmMwWTg3REpDSnNrbmNpMHhzU25YUkM4MkNlVDcwWHFFV1BMa1dRb0ZtSGpxSm5HXzJwWFFVQ0VzWU5PWmlCem13cg?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-30T04:22:00+00:00",
+      "domain": "KGW",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "7.4-magnitude earthquake off Alaska’s Aleutian Islands triggers tsunami warning - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN1F3STNZYU9FVmtMTGU0WmhOSkEwbzZ3N0VFSm91bmMta0RIX2h5cW5VejQyQWV0WGh1YThTX1hCSW1KWm5ua2o1dDJKdlctU1hiVjV6QU9PRW9oVzYzYnFmRTRuSm53MHZucDE5eFptYmdVTlozZ19iRmhnbUlDVzRUV2l6QzFRS0lWcUNWeUVLTTV6Z0g5N0hJQ0dwemxnbmN2Zm9iLUhTaFVsNVpVdkU4eGVXU0JFMURwZQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-30T04:44:57+00:00",
+      "domain": "Anadolu Ajansı",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "More than 100 aftershocks rattle California after earthquake - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTWdMR2dHRzlzN3FDeHpXMjJIbUVvS1lOcDFxQU1QNEpvUV91VmhwanFJRlRzYkFNYXQ0MXN0QTlmckFTRUlVc1B5aDZqZkdwYzd0WkgtR25BTUo0SzI5dEtiMTdxYzNHaUFvMlNwbkc2amRxQ2E3S19sWWhxTVdZbkg4TkxmTEtzY3FOU2Q3WUlwZXlvTHVNLUV2MG9sWENqSkx1eGg2QmZLM3FuMmdGZ1VaeGQ5cUk?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-29T23:55:09+00:00",
+      "domain": "NBC News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Quake off Alaska prompts sirens, but ‘NO tsunami threat’ in WA - The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObDRXUk1DZmJIZXg5QXQwYUdtUXktY0p0NVQzZ01xTl9RMVlYM3VROGM4NXVVbDdmTTdWcE9vRkcxaE4yVVVnOFN1MEVaX0FVaWlBbVJ4aWlsUXBjeU5icDljX3k1a2Z0THluSVRocjJQbGxlRzF1eThLdTctMnB1RExndGJsQTlaSDdrX3lTWGJJa2NLNzJHRFU3bmhFcjJmenJWcVc5WkZIUGFlbXFycS0wTXFfQl9SMERV?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-30T03:54:12+00:00",
+      "domain": "The Seattle Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "No tsunami risk for Washington coast after magnitude 7.4 earthquake off Alaska - MyNorthwest.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JYXhaNEF0Qi1ITXFoeHpyY2FPYVBZVl85Nnh3dXlUVUE3cHZEa0NJcFZVT3JDQXVIWjAwcUpNZXFpR2pfdVVBZU9oSGVDT2h3MmpVUFZraDcwZlFSRHdleHJxMHNiaS1RVmllVmd2a1U?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-30T05:05:08+00:00",
+      "domain": "MyNorthwest.com",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "UPDATED: Tsunami Warning, Advisory cancelled - KTVF Fairbanks",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRVZIUnFnYXZIMXZDRFF4QzRpRElHdDRQVF91U1RZdlZJVmVRbklXUHBua0VtVjZncDRodVZsbkJ3WVFtbVNFQXZuWk9YR2UydWFiRm1ldUFrQ1BZOEpzcHViQXVJcjk1QXZVbjNvcml2V3lMVE9COGNOa2pSaHBHODc2LXg0cFF4MTlpSXFOWFRMMnpXb2FsanFMVdIBrwFBVV95cUxORXFqRUVlQ1liOGhKSGE3ZWl3Tmx6TmM4Zk5ZTmlPcmcwRl9iMmh3dFRGUXpUd1ZjZHNmdnQwT0YtSl9oRkZhal9KeWl6T2lNcGprVVZqMDl4VmZJek50ODlDRjRWZmJmU0JOb1J5TlJZLTdzd0wtR1dlVGdMZjhxR3ExYUVWZU42Y2lVamQwSmZKeHgzYlV6bEJMN3lqU0ZaMWFiYkNCTHZyRk1JaHFj?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-30T04:27:00+00:00",
+      "domain": "KTVF Fairbanks",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Update: No tsunami threat to Hawaiʻi following 7.4 Magnitude earthquake near Alaska - Maui Now",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOUk3X3F5bW1lZE9RZFhTbmVPWXMwR0xFTktfb1hRSDVhTlJKTWxxUm5OUk1OZnNMS1ZwMGxxT05aUWhYVlBCSDR5VFNuLXVYQWxUeU14eDBELW1MLVFJdlYwY1IxaWRRVGljbmpxdzZDUUR6aTBmRkJHaUVNa1plTEtRM1c2cFRsVlFxSzF5MFFSdDl3NGgzRW1xQmhuV0N6UGJwZHFIRkxZWXdQVnVuZFFha2djTnpMMmVtTlpPUUJDdw?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-30T03:27:51+00:00",
+      "domain": "Maui Now",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "False tsunami alarm spurs confusion following Alaskan quake - Chinook Observer",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTWgyUTJmYkFHM3JFZFFuMXpvSVpreVhwV3BnVndNZjBjNGJMTGM4OEZQSFI4RXVIeUNmako4UXV5c05TVkpjR21lZ0YwRGF3clFvVFpSM0NzQWdaejZlVWJaV1VZZXJaV1k1NE9jTGtYNzI5NzlVd1l5SE5qYUduR3R5QW9DWEljMVQ3QmMyeGV0Y3dnR3oyb2cwRVkzd3dr?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-30T05:44:01+00:00",
+      "domain": "Chinook Observer",
       "language": "English",
       "sourcecountry": ""
     },
@@ -119,132 +339,62 @@
       "sourcecountry": ""
     },
     {
-      "title": "Nearly 100 powerful aftershocks follow magnitude-5 earthquake near Los Angeles - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV3M2M2dqUjVPSHQxLURQSHJPZHFpUC1MQjR5VFRpMGhTb2JDeGVaQnZvUlhyODRlQlU3Z3JublNQQ0R1RENudmttSy11MWg0bWhHSXoxQzRLMEhibU1IZ05vZUw3RTRKSU9sWF96T3hLTVRWa3BDc21RUzEtc1lldzFQS0lVaGU3UFotYnUyLUgxSUp5cXB4Q0E4MkpBVnQtOHhndXVpRnRfQnUtcG94eTJHNkcwZEw0?oc=5",
+      "title": "Tsunami warning issued in Alaska after 7.4 magnitude earthquake - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVXJUWHVDSXhtRU9FUDVlVXBaRWFUZzE5bmM0ZU5sRHh1Z3gza1ZDcU0tVnd1OWJuX1RnYUs4OE1Va3NWU1hpVHdXUUhkMTNKaUtIMWQtdFI0b3hSWlFjd0lVRzRuZU1hNUdhZUpCR3NDQ1VIX1VPdzk1a0x3Y3NXdUlvRmdSR3hBNDlGd2lsUV84bEhSd25HQzdVVGhPR0FUTWVHUg?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-29T13:51:00+00:00",
-      "domain": "NBC News",
+      "seen": "2026-11-30T04:43:00+00:00",
+      "domain": "CBS News",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "More than 100 aftershocks reported after magnitude 5 earthquake rocks Los Angeles County - cbs8.com",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeFNseXhwSzBabHE4dDNWQzFETlFwNUFUdTZPYWhTOXBMS0MyN21uSDV1MEZWQ2k5TW9UdFBKUlBKcjg0dFlYZFdDd1hWak51ZUpqZGJERW9UdTFLaWF3dEZmMXFpeGtDQ0ZRVUxHdjl2Um51cUMzSnM0S0xyUWxxYm9YVkVWTEhsUkZmWXByUDZnbDgzZ1lJTVRYdVlnUjZFT3o4MXpDU3ZXWkFueEd5TFZzT1FjanplaUIyYnZOaTVxX3NzTDJXUGdERTdZdmVXLXAwYW8zOGxnTllNQ0wwWVNGbHB6bVU2U2RzSTVVczFxY3NzX2JseUhicy1Rdw?oc=5",
+      "title": "Magnitude 7.4 earthquake near Alaska triggers tsunami warning - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2ZMbWl0WEREOHFTMC14MHdrSENQNUNzLUE4WVgxNjJ1UWNQeEEzaVNfYmt2ZFQxN1ZoLTRVNXBwYjJRYzJBV3g1Y2JiN1I1OTNWcGNnb0QtdnlSdEJvVlJyXzJQTE80d3hvdWNUZUFwajZJV2VqUV9wcEFTT0dFUGE2Vng1c29QTHU4UmhfWW1SOG5WSk9kQ0tmRnNyQ05uZlE?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-29T21:36:00+00:00",
-      "domain": "cbs8.com",
+      "seen": "2026-11-30T04:05:00+00:00",
+      "domain": "USA Today",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "New California insurance commissioner has a bold plan for state-run wildfire insurance - PBS",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa0ZrN09XT2ktNmJzTkFZYVRrdWFkSWt1c0hlRHJVUFRXQ182ZUMtaFU1R1JuSUJUcmhPTWluNjl6U0hIUDZIbGtkVVRsS0oxaGFyQnB4TnZraEdmZkY0ZmYzQWRTSmQ2TVVvVkM5UmU4anIxY1kzZ1lLLUplVHVFcDNMX2thUS14MEhRdENHcXBvY2E1WEl3ZVU1NVlpNGJOMFFQREh3ZnA4OWF4c2FlVGVSUmdyZ19XX2VudGNpNA?oc=5",
+      "title": "No threat to public in Washington after coastal tsunami sirens activated - KING5.com",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcnFUS1NwM0ttWkNPZUNJeWhINFpKRmgwU3FNRXYxZ3o3UDlfV0J5a2ZXWEhJQnN6UXpFSTZSQktmc1hwdEhvMldteXB6T2RFRWdBZ2kxY1pZbl8zYTVOQ1pnbXdnVHROMmt3TVpmQ0MycHNhM3dNTURwSHUzbmZ0VTg0ZUNJdWpJeGxiU2NqUEpqWldtYld3eVVVT3J2NWdrTXM2X2dUYnh1SWtocENRRGhuQXhQVm5PeUt0UDF1UjZTcWtjSEtKUEl2SVI2cTNxMFczVFA5eDFER3lKTnFKbTQ0d2VkaFpEckxmamRydkdScUh3TVJKbTluTkg?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-29T18:43:58+00:00",
-      "domain": "PBS",
+      "seen": "2026-11-30T03:59:00+00:00",
+      "domain": "KING5.com",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "5.0 magnitude earthquake causes dozens of aftershocks in California - WUSA9",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS0ozYW5mVGVRSk9DX2tWcXpUbVI4R1lWa2UtYTQ2SmNKMXZyVjllLUFIWS0yX2d5UTJYSWFJY1VvbldoeGxuQXllQ1lDV1JMVkRXMHZ0ODBxR0hmM1plSUFDSTZlbWhOVjJCSlJTUHdMVGxDd3pSSXBKT2NJTkNzRmZtTS1zX0VNLW1QbU5SNHotb2xEcVRfVzJ4alo5NVFyOFRfbkFqTnpEbDFuTHFieURMWXY4aEZaWjdHZnVSQXhkWTR1VDlHUEdEY05oVFdpdF8yUWlkLTBhMl9qWnFQX1J0ZV82THo2ZTNZb0xR?oc=5",
+      "title": "No tsunami threat to Hawaii following M7.5 earthquake near Alaska - Hawaii News Now",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONlVadVhQNzFHMEF0R1pyME1ORl9lakVUSmhoT0IyTTk2d2ZzbUp0WEozNWprcnpPQzZZeEZxYmxwX0tiWFFQdFdTYU1YTDJseGppVGJ0d0RHVlB2Z3hsdUt3eDZXM2lPVWZNWlFiZDZuSUl3V1RHN1RCY2hiWUxvUmlLMFo0N0MzbWJlTjc4WTlEeTFGQ25fY3Q5RkRFRk9CMzlReXp30gG6AUFVX3lxTE1SS1hZWG4teDZQRVdUYTVQeXBZWUpSXzhULTZ0c0NMT2s4bHV2T1Vvd1BWVmU1Q2JXajlscmJtV3B6WjQweGVpcEc5NEJwNzhySmRvMUVjdzhia2F6U1NCME9Ia2tDaUxwek1veE85Rm1pVnZYeldXLWVhZ0x5d2dTSWQ4dk54aTE3UF9xSU1ydjkxS0gwMTJTX1dlWjltcGQ5QjlqOWNkUlN6dUs4cjlkdXlzUVlpbUJydw?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-29T20:34:00+00:00",
-      "domain": "WUSA9",
+      "seen": "2026-11-30T03:47:00+00:00",
+      "domain": "Hawaii News Now",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "VIDEO: Wine bottles crash to the floor during Southern California earthquake, aftershocks - KCRA",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYlAwNzJZaFM0MFJ1dHJQdFg0UWdYeFUxRWZFVUczLXdXUXJsZUUwLUhiZkxMQmZhRi1KSm1zbkwzS0RxQW5qNl9TRlBEZ1oxQVVCY0RaYU1Oc3FPUi1vUVFJVHFXVDFJUEN3cHZlUlJBWDVXT2FIQXZxVldYdEN5bFlWWE5UcWdaRlpSeGFCNjhUTE95TWtYZkVTMjFzaV9YaXNrcVJFYw?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-29T12:33:00+00:00",
-      "domain": "KCRA",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Celebs React to 5.0-Magnitude Earthquake in L.A.: “Frightening and Horrible” - The Hollywood Reporter",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd3VHa0I5WER3cnMxZ29Gd2l1RG1EYU0wRzhWYU8xX3NuNXBBYmZtV3ZWeHlfLVZna2ZZZGp0UTRXMkFjaHh6dFlYWUd0LW10Vm1rMUlvdGtZeDdxaE1fZzVZcnlnYnlNWFA4Nkd3VGR4and0VWpuMzdBTDBjTmh4Qy1vTTltSm9vdjV6LTd6MTBNMXRCUmpYXzhKVHhrTlRrcWJaT1NrSkdDRWZQWUE?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-29T18:15:34+00:00",
-      "domain": "The Hollywood Reporter",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Los Angeles under rare, life-threatening flood threat this week - CNN",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUGxBNjEwUGR4bUVNVDZtYTVWRWpBUERoSVZDM3lNcHhwaVc2eGR3LW5OQ2wwVk5qUVAxNHdIaG12Nkx2LXRPUkR4bVVQLWcxNW1LOHZYQnljdHF0Q0NhQTZsTGt5QnJkT2k1WWVVVkQ0dFR6SzVTMHlXbkVYLWRaWlM1R2h2b0Jt?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-29T18:36:19+00:00",
-      "domain": "CNN",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV21PbzhmclNPajRGeHd3Rk9BekIwOHMzREY2RERTT3V5d0JOZmdsM0NXVzM5YWljUXJvaHFLbG5Eck1hc1RjUUtrVGpWb3Fqei1RTmJ3RlgtR21zZFhaZUJhR01oRVBSVUNCXzZwQkd6MFhnWTRkbXdqNUlWS3ppVjdLQmZTZHFRcF90bDBNaXlHMU5SeTZnUkU4M25aT3RKWE9Wc3RrdlE1anVNUU9fMEFaaElnRWR5NFRLYWJNcG9QeFNRWUR1dDNMMA?oc=5",
+      "title": "Incoming Democratic veterans call for end to Iran war — and Hegseth’s tenure - Politico",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3pEb3o5Z3QxdGZhblJiXzhoUGRLT0VMYzdtYkppVjlFdmhsaENmbjYzaTN1SlpZRmV4ZFB1d3dJLUN3UkVIbm1RZzM0ZjZqblBkRW1aQ1ZDVi0wVTM5NVVidGpDcnZ3VUtRb1N0RzlVYzlZd09NTDBQdW9GTDFWR0Zzb0ZjRUdvNzVtZ2pfNXJPVGYxNzF1b1BMdW10bktnY0tFNC1n?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-11-29T19:00:29+00:00",
-      "domain": "Reuters",
+      "seen": "2026-11-29T18:30:00+00:00",
+      "domain": "Politico",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "3.0 magnitude earthquake recorded close to Hermosa Beach, CA on Nov. 29 - Sacramento Bee",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NYUQtenRyUUZZS2ZZbE14aDhCaHBxQTBOLTNMUU9GbE0tM20yLWpKZ1NlX2NsdTgxcDNyRnRFTl9kTUFfMDEtTXdETURrZXc4YTNKV2JENHJ1N253TmNsT1dQQTRhZTlXT3huQjB4ZDZUSHd3YlVIWTd1RTY?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-29T17:43:08+00:00",
-      "domain": "Sacramento Bee",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Earthquake triggers flaring incident at Chevron Refinery in El Segundo - NBC Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZUlGbHZRdFNTUlI5Rkd2UVVlQlo1QWdld1FFOHRsUElYUmJwRjJ4cVhRX1hyZkNPSWVnXzVmLUNwWEMyQUtFUF9jclpaV2tSbUowd1ExMFVXS0VLQTItUGhnSVgtZVJLLVNBREozRGJsMkVWOU93VjVnVHVicDJmRF9lSdIBiwFBVV95cUxOdW5HN2ZqU3VGQnIxMnhtUGtNYXg2NWhlTnZyWHBMTDRRVjMxazBkMk1VWHFSUVlxTktJZndzUG5UeUs3Qzdha2NYUnBZdDNXaFFobHp6N1FBdHR1SGRqVEF3MWxRM3VKcDdYcnVxS3kxbGJoSG9DT2ZRU2M2UG9qY3d5MlpreGpHMUFj?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-29T18:08:56+00:00",
-      "domain": "NBC Los Angeles",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Aftershocks rattle Los Angeles area after magnitude 5.0 earthquake - CNN",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQVYycm5VLTlhSjlkSk5Ib1hjUlZhWlZ0S2dHeDk3QjBUdjkxS3V6SUpibW5tWm9ZWHVaU3ZmZ0NnNlJtbndLV2NGYWpUMlJfbUxZZ25kQjFxV1hmTHJfR1kxWmdGZ2pLNExNZUQxcXF3RnhVMXFUbnJOSVNPR2Jidk9TTFpMbE1Qa0MzV3lR?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-29T10:21:34+00:00",
-      "domain": "CNN",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRkRyVV9rWENYU04wMWVsaWFKSFFGSU5ZUzZTOFFTSTdURDl4S0ZrYlkwYS04ZTdmQVI1QUpTWTBOQmVUSmc0QmFGQ29ibWtsblFnYkptODBwTnpNSU5jTjBMZDEtZ19yOEVOOHF0cU8wR3hLNC0yZVRnVnN6SEd1eXd0LTd1Z3BYd0hPVmhMOThkU19kODFfSzNnQm9Udw?oc=5",
+      "title": "Trump Says ‘It’s Possible’ Iran Used Musk’s Starlink During War—After SpaceX’s Denial - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZjJFd2VjMHAyS1R5MUVZMUt3R2xldFd5TzJ2YVFEV1FSR2s2MFpkaFRab2o5ZDhrbEZwODZvT3BGV05mdjBQLXJrRUdOWnVfRmZPUGVFWC1HUzZuMzJaZ0dKUVBSX1VNRUhPc3BkSkF1ZEVqMldoT2hGakktWjhNNE1WbjV2VFl5c3A4SEVlLWIxWU5GakxHWXc4YWtZaVpHdjA0a2M3UWdIblFaRlNFR3JMR0R2QjFjNlRWcklXaGtJVThNOU5kUlZLVEV1NkE?oc=5",
       "category": "CONFLICT",
-      "severity": 1,
-      "seen": "2026-11-29T17:09:20+00:00",
-      "domain": "The New York Times",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "The shaking continues: 4.2-magnitude earthquake hits Los Angeles - KTLA",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPODVHX2czM2VhRW5USXE5VHNUSkcwTUhlZVdRS3lTVnVPT2t0dTgwbkpyaGo0RnVQXzNfTXo1UVdRRHBXM21YUDNaUkhGRmJhN1VGOFRvY2NsalA1akI0Tjhac3NLajduQzhSZjF0aGJfWktBVlZLanVyUVhyaUQyVFMyQ2FtdzZhcWoyX004bmxqMVROUDZfUDZRQU8yQW_SAaQBQVVfeXFMUHFvVHZTZkRRN0lFSXVjS3JXUDktTk94NmF4anhPTjVqTWllT1Z6UnRoMDJOY3ZlMVEwNFY4eWxOb2dMNFZlVHRTdmlLRHBtaFJMV3pNR3FZSVVVQVdmc3J2VlFwZTdRWlA2MlBxZGdQLWswa041NmphdkNmeHJ2blpLbkRrYVRBOFZ3LUtvVjNNTzdRVmlpYVQ1NzE4WlNKRkc4dUo?oc=5",
-      "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-29T04:20:28+00:00",
-      "domain": "KTLA",
+      "seen": "2026-11-30T07:26:28+00:00",
+      "domain": "Forbes",
       "language": "English",
       "sourcecountry": ""
     },
@@ -255,156 +405,6 @@
       "severity": 2,
       "seen": "2026-11-27T08:00:00+00:00",
       "domain": "Centers for Disease Control and Prevention | CDC (.gov)",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Flood watch issued for Southern California for Tuesday - Sacramento Bee",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzOGZsNVJMN0dMT0huVVhvLXZMM1g4ZkZVRkFNT0d2QkFpaEsxUTY1aGdybFVySm4yQldLenNtamxLcmVOQ3Z3MHZ5TTNBSTQ2UjlseUxWMWVPWXN6U2Fka2dMNkU0SWNoaXlMVUJVRQ?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-29T20:25:07+00:00",
-      "domain": "Sacramento Bee",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Magnitude 5.0 earthquake shakes Los Angeles area, followed by more than 100 aftershocks - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONFFQQmZEQmJNcHdTX2R2YUlKOHUyc3FiNlZpVUR1NlFGTTlVV2lQSHA3QktNVWhRLTlRSWRmUm94ZE9tYVRVYzFLMlF1Ui1KT191bTExZmZHSEhWWmdOOUg1MkpUUHZJMlJCTFJ5akNwWUw2cVc1Y0t0MVVlOF9PNGNFd2xQeWVrNVVkOERZdVozUFplUXY3LWRfeUw2NVMtcnliRlgtVGR0NFVWbFAxUEJfUzExUlZPOHYzS1FkVnU?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-29T15:26:37+00:00",
-      "domain": "Yahoo",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "2 earthquakes, aftershocks shake Los Angeles area; no immediate reports of injuries - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0JSb001X01hQzZkNDlKMnNZUFZuemlUR3BMM1NXWU1uc0Q5ZUVGUnRPVkhlZkQ1Sk9zOWpoMU96WWhaQUFZeXY4T1VGUWxXWWd3OUY3VnJ5TUliVHIzcno5WWNvY3ZZSE1fSHgySmI0OUtyd1p1ZTNlR0RaZ3VYaFRnLTM0MW5mVk5na0NTeGlDcFp3a3lPTC1CYnUzTU5wZHRRNHEzMk5UZ9IBrwFBVV95cUxNWDJuekpzOHh1ZlNjaGxRQnRTc2laNExERlFGYzl2YnlRdWhORXd3R0NNMHk4OWczM2xJbW00cHdQczJrbjh3ZnExcWJNSmJmbG56bFVpNFRWMHhrWDRpT3pJUkNDclgwSEw0UE53RVV2ZTkzaE1tNkdBQ25jVzU2dmFlYURidEEzSXFRX2loOGhoZWpYbHdZdWlTWkpOUjZieXRyM2NfenRCcl8zUzlF?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-29T05:58:48+00:00",
-      "domain": "ABC News - Breaking News, Latest News and Videos",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Video Earthquake hits Los Angeles - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16VUVJQ3dhcGllaVJIWmpLWjd0TzlPM2JOOVZ1ZTBVbGhyaFI4UmVaZzRFNncwT3liWXMzMnlHQ0pDTTJHeC1kbEN3Q2k?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-29T14:08:50+00:00",
-      "domain": "ABC News - Breaking News, Latest News and Videos",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0VKSzJGQThhMHI4b0VpYUJtNk0tTzIyd2JEV1U5NlBoNGhhWC1XY285ZzF0M0JmT3lQSXNEc01WN296ODAtbEZmbTVaWlNYazlFckhsVGlseWN3cXRrbjBOQzBuQXpTOWEyVk5TZHhOak1IOGpTTWs3eHF6bTRIVmdWZGpaanlOQU92N1hiTlNNeG1zRDdLSjZ5QjJvSjBoYWQ5WWFyRXFJazFyZUV6ZkJR0gG3AUFVX3lxTE9OQ2hCQWdyU2RTRUsycHgySFBMRi1BMHBSaUNfOTNaWVhCM2dFbjAtV2pZakpreTVYckNkWlRNRnBfV3JuOEczd1V5dHJrOHFPcXdzd24wRWh6QWJOTm9YcHZDXzlSVHBycXBiRDhFUUlPaHpNM1hpdXRaWGtfSUxxSDQ4Y3dBWjJNYTYtWW44R3pScDdiaXAtTDRZQVJORFM0eVNuU0ZaRnZPWE9CRVJXNDNOUm5yZw?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-11-29T13:52:14+00:00",
-      "domain": "Al Jazeera",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
-      "category": "CONFLICT",
-      "severity": 1,
-      "seen": "2026-11-29T19:13:52+00:00",
-      "domain": "Reuters",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Southern California under a flood watch Tuesday - Sacramento Bee",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kLW42cXpIWUl2LU5nbU1xcnhKaElBc1AwQVpnQUtWTFdMTnNxN3llWXdlblBMVEY3eTB4UERzNzA0WmZ3UGhlY0dCZGh1WEI1S0xpNzhkaS1EUGJuMjF0b1BpYVFRdThfWUc3RTVSRQ?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-29T19:07:07+00:00",
-      "domain": "Sacramento Bee",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Iran reels from ‘silent war’ as Trump’s blockade hits hard - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcFlJa09MQzUzcTZWbEZQb0NZWXFSTlUyUk85cWpyNGlSSDdDQU1DdkpoRDNtSndjY0hMc3JEMUItM0hFbHpUSV9fU05TQ1RrMXFtUG1NYzBMN2hkdHBmaWFFbUFFUkRXbC0wVk44c3FpclBfV1RZamEwYzhjN2V4U0l2YW5IT1BhMzE4NnZqcXJKQzlqVzlDYQ?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-11-29T10:00:42+00:00",
-      "domain": "NBC News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Los Angeles Earthquake: What to Expect After More Than 100 Aftershocks - Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcjctQVhXQnU0aXByVnNDcWpzbjhHcnNrMktJOHhZVDdHZG5ZY3ZLamdmem13d3d6TUJUOGl0eXpHcXJnNHZRMnRkNzdBbFhuM2dGb3daN1I4YmZGSjB6WlNpSVNjSzMwMUpEUGFocklLNURNRVlSTVBKR3lMX0UzeVdLYTVMd0VMak1zeGdCcXJkM2RweDQtM0txdlJrUHBjT1hLZHNR?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-29T21:52:00+00:00",
-      "domain": "Newsweek",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Why I take earthquake alerts seriously: I once watched a quake head right for me - LAist",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMThXVFV0VG5CNVBJUFA1Q2xuOGd3SE9ycWlibGVCcXBKYUlxNVlUYzl5WDVZNDlmZlFTbnlXRl9XOFU3TjVpcHpnNGgwREJHMUJGclg4Q0ZLMzNiSkQ4RFhVOFFQajJIM3ctSUNYLTZXbEJOazZ3RGVfRGVORm5hOHZmenRqTWplOUZLV1hXMUVFZ2p4a0s1NDJrQTVBZFY5UDFMM2x1cEVtT1diZS1jOXZsOVI5Q3ljb1lELXNobw?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-29T16:22:00+00:00",
-      "domain": "LAist",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "How to prepare yourself for a disastrous earthquake, according to safety experts - NBC Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdVN3ZzNsZHE3SGdPbjF6ZjY4dGM1czdtQzdheW1Fa3h2Mm5NZ21MLVVsQ1M5OVJBdk5NaUFtNkk3LWlYdFlVUk12cHdGeFdMTG9KV2dBZ0hkVmh4STJ4NUZCcjhmYU55SktZaGdNdHpjcnAtamh4RWppb2lhNVNlMEl4SWnSAYwBQVVfeXFMTzZ3YVV6eXRydWxCUkM3SlBxU29fZmtDekpmQmtYUVloeFd6b3FuTWZaeU9jcmc1a0xPX2NSOXltWGlHTEswV1JoRHFnSFVIYjhIQUozWng2QkhNd05JVDVyLVdQRmkzbC1pY2VsTnppQUdhNl9BSklDVkFvNVJHa2o2d2FtaG80N3QzNnQ?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-29T23:20:03+00:00",
-      "domain": "NBC Los Angeles",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3SktMZldSdDM4SzlDMEJFTDdja1VvYUZxM2tEX0J4TzVoWUt1SWx4dHNDVDBTdzRZM3RHbHN1VlIzbUpRUEZPcWFxN09hd1pyTzhVRXVDVkJPN2ZSWl9RNUlLTG9BSlJjUGIyNmtqQi04RjRyYVZzSnQzb0d0ZVU?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-11-29T13:00:55+00:00",
-      "domain": "The New York Times",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Dozens of Aftershocks Strike After Earthquake Offshore Near Los Angeles - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ0lzQ0c1S0VLeElLdkVKRHZHcmltX0RUc2FCczBmdUNOU213WU5xcWhSd1RlcnRZRldTYWVDNjhzQ1pmR2ZFdjZnRTVzcENnNGo5R002eDFIYi1ITENXYmUwWm1XcWNqaUlaSjVvS004ZTFkUDlVV0xOLThIOVdINkhR?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-29T01:45:43+00:00",
-      "domain": "The New York Times",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EV0JXYWlvTFRyT05wbV9pYWVjZzI5Q0s5VzNVdGo0bEdQbzV0cDFiZFhhU0tOTklMRUhVVWZZWmNPaVFpSjlQdjkyaFMwRFY2VEpqbXJuNmlQbVAtQ1ZVWkl2UkJ2Z0hLNF82aHVZdTRwWXJGdGdYT09n?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-28T18:29:00+00:00",
-      "domain": "The Guardian",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "SEPTA ridership in October was the highest its been since before the pandemic - WHYY",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZbTlXSWNENng5U1lLTTNPRFFUQk0tQmtXNHBmLXZNSlYzSUpQTWN4WU0xZU9fMndGQndaSDRSa3FibC1Ob3lPeFlwbFlkdnd1bzc5WURPYXQxWnczeHF2VXRfWkhjY2RPdXJDRFFQYkhEWEk?oc=5",
-      "category": "PANDEMIC",
-      "severity": 3,
-      "seen": "2026-11-29T22:15:13+00:00",
-      "domain": "WHYY",
       "language": "English",
       "sourcecountry": ""
     }
