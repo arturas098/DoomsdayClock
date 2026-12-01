@@ -1,13 +1,43 @@
 {
-  "fetched_at": "2026-11-30T23:25:02.417383+00:00",
+  "fetched_at": "2026-12-01T16:06:59.193326+00:00",
   "source": "Google News RSS + LRT English",
   "query": "(war OR invasion OR ceasefire OR nuclear OR missile OR \"terror attack\" OR pandemic OR outbreak OR bioweapon OR genocide OR earthquake OR tsunami OR wildfire OR flood OR \"artificial intelligence\") when:1d",
   "source_status": {
     "google_news_items": 35,
-    "lrt_english_items": 6,
+    "lrt_english_items": 7,
     "errors": []
   },
   "items": [
+    {
+      "title": "Russian FSB officer sentenced in absentia to seven years in Lithuania for espionage",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3131224/russian-fsb-officer-sentenced-in-absentia-to-seven-years-in-lithuania-for-espionage",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": null,
+      "domain": "LRT English",
+      "language": "English",
+      "sourcecountry": "LT"
+    },
+    {
+      "title": "Lithuania unlikely to become main transit route after Estonia closes Russian border",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3131120/lithuania-unlikely-to-become-main-transit-route-after-estonia-closes-russian-border",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": null,
+      "domain": "LRT English",
+      "language": "English",
+      "sourcecountry": "LT"
+    },
+    {
+      "title": "Lithuania holds first bilateral meeting with Belarus official since 2020",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3131078/lithuania-holds-first-bilateral-meeting-with-belarus-official-since-2020",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": null,
+      "domain": "LRT English",
+      "language": "English",
+      "sourcecountry": "LT"
+    },
     {
       "title": "Lithuania campaigns to have EU designate Russia’s GRU as terrorist organisation",
       "url": "https://www.lrt.lt/en/news-in-english/19/3130237/lithuania-campaigns-to-have-eu-designate-russia-s-gru-as-terrorist-organisation",
@@ -29,16 +59,6 @@
       "sourcecountry": "LT"
     },
     {
-      "title": "Lithuania may need to spend at least 5% of GDP on defence until 2040, minister says",
-      "url": "https://www.lrt.lt/en/news-in-english/19/3127199/lithuania-may-need-to-spend-at-least-5-of-gdp-on-defence-until-2040-minister-says",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": null,
-      "domain": "LRT English",
-      "language": "English",
-      "sourcecountry": "LT"
-    },
-    {
       "title": "Lithuanian prepaid SIM cards found in Russian drones used against Ukraine – media",
       "url": "https://www.lrt.lt/en/news-in-english/19/3124066/lithuanian-prepaid-sim-cards-found-in-russian-drones-used-against-ukraine-media",
       "category": "CONFLICT",
@@ -49,24 +69,74 @@
       "sourcecountry": "LT"
     },
     {
-      "title": "Lithuanian, European troops rehearse potential postwar deployment to Ukraine",
-      "url": "https://www.lrt.lt/en/news-in-english/19/3120288/lithuanian-european-troops-rehearse-potential-postwar-deployment-to-ukraine",
-      "category": "CONFLICT",
+      "title": "Map: 4.4-Magnitude Earthquake Shakes Nevada - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNnJ0TEtOMEl4SlBsVm1IeFpOZkNKVHBUZXN1TVFWU1dxblFiUHJXVzRrMXh5WFJ0ajNTaW5OcFRkVUxtNnBvU0s2RHBfNXFSZXRHTWFLdTI1Q1l2blZmMDAyN2V2cFZ0aWZCaXpGVWZRSGhJa3doVzM5RlpiMTdkVEhNVQ?oc=5",
+      "category": "DISASTER",
       "severity": 2,
-      "seen": null,
-      "domain": "LRT English",
+      "seen": "2026-12-01T13:45:04+00:00",
+      "domain": "The New York Times",
       "language": "English",
-      "sourcecountry": "LT"
+      "sourcecountry": ""
     },
     {
-      "title": "Nausėda: Lithuania may consider closing border with Russia following plot in Estonia",
-      "url": "https://www.lrt.lt/en/news-in-english/19/3116219/nauseda-lithuania-may-consider-closing-border-with-russia-following-plot-in-estonia",
+      "title": "San Diego Storm: Heavy Rain, Flood Watch and Dangerous Roads - San Diego County News Center",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVkc4MXlfanIxN0JrWXVwNmlKUHpDU1JaSTM5R2tWbHRSWXQzUGFkNTg3bjVrWUdOTlRmMDZCZzVXQVU1V1d3VmxXbl9idEdWNXFYa05SRnh5Q2VJZi0ya3NxV1VSb2VCR0Z3RHhSUUtQbW9EUUd4YVpVdUprZ3RRaFpZbHBjY3M5eGpOdW5KdVdUVHlvUjVj0gGcAUFVX3lxTFBVZDVsdmVuX1dkdHk1WkJzNUhLX0JiY21OcFV2bkhUMG1KNG9BWHVtaG9JdzRnU2tZUWtKdlBsNXJNX1RoMXhxeWRXaUliVkN5bTVYRGxYcTN6REhSQ2JuWElGTzJVMWRsRm9hNHZaVGlERGdEeVA5bE1UeUo3LTIyeXY3RE44WlVzVlNZMjFjN2JyS3lwbjZQQkxqdw?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-01T00:11:06+00:00",
+      "domain": "San Diego County News Center",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Earthquakes have rattled California, Alaska and Mexico in 3 days. Here’s what’s going on - CNN",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIWnVoUXhXM1Fyb3hlNk9ZdGFqYTE0R1RydVltRmVWYWxfRGdMeUdFdllaS2dCeG1wX3lBR0psVlY4Q2N5bEpxX0lPWEZNX1VDRWdHNHA2WTdEbEFaLWkzMkI2V2Jwd0Ryd2hjTV9QcXFmQ3NERXR0YVN3ZUFndEk?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-01T08:00:15+00:00",
+      "domain": "CNN",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORDVTWEpXWU04ZzBIb1B5YmNhZUY4YUxBaU52N1Y4VVB0Rm8xb1R3TG81SjRLM3JoNXVXX2JiSzAzWmpEcE5sSm1Wdko0cFdibTVpdEU5LTFjM1Rvbk5jZ3lfZTlYeF9zWG4tR1hfOFAtQ0FLd09JNHlvb29TTlVEREZVa1YyTE5rS2JSaGRTMHNmaDBONEExcVlMWEJQTGxheGlrXzVqT0FyWnZQbExjX3A1UldrdWROX3Vvb1FHcXcxUDMxTm9UMDFvaw?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": null,
-      "domain": "LRT English",
+      "seen": "2026-12-01T12:01:14+00:00",
+      "domain": "Reuters",
       "language": "English",
-      "sourcecountry": "LT"
+      "sourcecountry": ""
+    },
+    {
+      "title": "More than 26 million under flood watch as heavy rain hits Southern California - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN0tDMU5QZEhqX3YxNF96MklNV0xRMDZaQnprRUNBWnI0djZ4amdDcFdsSUF6dk02WjlEMURYeUVoUl9zWVNuRTVYT1pvR1RYWWt0elBPYjhSMy1paVpSM1dKdnhVWkp0YmFyRE1GQm4wXzFWZl9lSVBod2d4cHZsV2R3OEZKYmpSMXNZT0RBOTVFR2_SAZgBQVVfeXFMTXZtaVZiVEk4UTN4MGJPY3hsWkt0eHhtX1RTcUE3ZTdzQmZMNHVlRnZISGJRSk91bEZBcVNIek9JeEc4ZmdHWmozVklYU2t6VDlRSWRrYkNJa1hzbzRFbHJmS000TGtEM0RxOUxRUElfN0FIS2taZDlRSXUyRGJkb0o2U2tMTXE5SnJkVTA1R3dPZ25zQzdtY0U?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-01T12:58:52+00:00",
+      "domain": "ABC News - Breaking News, Latest News and Videos",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Artificial intelligence fears and profits play yin-and-yang roles in California politics - CalMatters",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTVNKOHVZY1pOLTA3ZjE1OXJZNTJGVVBmS0gtNjFoZ0Q3ZVNITERCZFVZV3g4U1JLM0RaTXpuMzVsUEhFbjBVRzd2M1pXemh6MGdkbXFJSDFjdXZLdTJqTEV4MkJzUnlDNXpmRGh2RnZKNWNkQkhzdFg5SzI3T3pvZHk0Y1p1WU41UjczM1B2RnBlZ1NFZ0Rr?oc=5",
+      "category": "AI",
+      "severity": 2,
+      "seen": "2026-12-01T13:00:00+00:00",
+      "domain": "CalMatters",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks - UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85QmdDdC1KdnNZcS1KNXVhV0JZemRad2d4RzE5bl9PdWwyUG1ZdWtidVJtUnRBT0JzbFdaaHJFQ3k4bTlGUkxXNFZFY0Jzb1d4Q2RXNzM1MA?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-11-30T18:50:42+00:00",
+      "domain": "UN News",
+      "language": "English",
+      "sourcecountry": ""
     },
     {
       "title": "Powerful magnitude-6.8 earthquake rocks southern Mexico - NBC News",
@@ -79,82 +149,82 @@
       "sourcecountry": ""
     },
     {
-      "title": "Map: 7.4-Magnitude Earthquake in Near Alaska Prompts Tsunami Alerts - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUUpsWm1pcjYxaHdjMmVrQjUwNUNYTmNRb2FHU0ZrT1ltWFBrZUh1RmcycUN5aUtyYVpjdld1d1lNcVdxWHhMUFVjVldxbnY3TEVBNjBNVl9JNUkzUzNVWUFPWWNPUEx2MC05NlQ3RVVBS0hHN3dFU0dDVGRSdnVJbmhEM0RqYm8?oc=5",
+      "title": "Powerful storm threatens ‘significant flooding’ across southern California - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ1dUQXR6T25XbFhoMnNsNW1ITGRvT1VoaHFLWnVxeEQ2MW9COXhGalllcVcwYlpLbjJ1V1lOTUxyY3FIX0FYRDc0UHVrNEc2QTBaSEF3R1l5T01mMjVFMDZ2Q3BFOS1abjhMbko0Nk5jQzlqbFlta1lmU3ZJMTV4VTVVWmVOZ1E4Y0xxamwtOF8?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-30T21:51:56+00:00",
-      "domain": "The New York Times",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Alaska quake triggers brief tsunami alert as California grapples with aftershocks - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUWp6UGxZTnpvTF83a1Q1U1FZT2FQYVMzM3dYcjJ6ZWR5Um1FREhzbEZxSEpRV25PU0c0bU9OcVI4cnZ6ZDdZczJ2UkFRV3QxLVZvZmY2cWpfc01CTEJVZjY0cTYwQ2lZbGJUZmVpWU1lc0gzOTJBT3p2enJHM2VlbC05NnFnd1plM09QNHFhcE1TQk05VEtMS1R0V2d5c0ppWUg5RGF2amR0SElOYl84YmVFTjhxbjRSdld4M1UtV3VSelprdER3?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-30T22:17:13+00:00",
-      "domain": "The Washington Post",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "6.8-magnitude earthquake strikes southern Mexico - CNN",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DaTdyM0JzTE00SmI3LXVzXzZwVzd0ZHFPdkxubzBYNUE4QkkwUkRDTUpCbzAyWGhtb0l1d0pmM0pIMV9hUHZYSUhMWWRsaU0wZ1VnZ1NWaHZiZDRMU2lxdjhpMTVKS3V2bjdfRGJPUi1pSVZ1R0dlT1F3?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-30T13:55:01+00:00",
-      "domain": "CNN",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Expect more aftershocks in California after this weekend's earthquake, experts say - Scientific American",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS1UtNUdncDI2c1Fva0pQVVhZeTl1NU9VMHBSRUk2WHhhbHBoN3loQzR5d3ZQU2Y3S3Q1X01jMFhTejJIVUhJWWNHM1g4Q0I0X0NRNGZNd01yYXZJRC1DSHBzS3hoZDVjRHotYWFhZWZTWExoaVgyb2pnanR4eUctZnpIQV9BM1FVUEFRQU9XYktZWDJvR0sweUV3S05rcGhNbTNralRTUDY3S1MwblR0dTZhcHBwazM2TmpBSG5NSi1idw?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-30T21:45:00+00:00",
-      "domain": "Scientific American",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Tsunami alert canceled for western Aleutians after M7.4 earthquake - Alaska Public Media",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRjdVSUZRWTU2cnRlYkhMY2FIbEctYUVVaWtJSnk0OUllcFdhVkVNeDktR1ZpZ0pDcE84TmJvXzJZQWMwaF9kSjVqT0JINFBCeDJmZDEwNFhlbkxtRTdURTlGNGRmOWN5ZGVXalNDN19WeVF3aHNlbWszTWR0eGdteVdKOUZBQXppS2k5Zi1kdFh2OWExOE4tcnI0LXFXMllTR1dkRUdKb1J3M0dDTTZCVzhjQTlCajkyclZGcEF3?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-30T19:55:00+00:00",
-      "domain": "Alaska Public Media",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Magnitude 6.8 quake shakes southern Mexico a day after major Alaska tremor - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTHhBLTdkdXBUWE42ZnBaczlGYmMwQjh5eER1MDlBa011bTlKM0FHRjM2T19PWlN5S2RhSWtaMllfZE9PejFFTzZJOXliYWgyb0Y2c3hIV1dCTHZJU09scjBJdzdQb1RFaG9qYzl5TWtpN3J6MGU3U2VoYW85OGxCTUJjcW1xcFBGNXBSenNqcVRMaFVaUjNF?oc=5",
-      "category": "CONFLICT",
-      "severity": 1,
-      "seen": "2026-11-30T14:13:00+00:00",
+      "seen": "2026-12-01T11:01:13+00:00",
       "domain": "The Guardian",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Nearly Half of Orange County Under Flood Watch - Voice of OC",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUHAzVVYtZHgwcnN3cW95SGdvZlc3MGtDSldKUnA1R0x0QWdKanQzV2FYLXd2RjhWM2RvTERTdHBWb3MxQnVRcS1WYVpQbEh1SkMwR0M2blcweW9ZajlkM1pWRUhTYVV4U213d05GX2dPdUR6N3Q3X3ZEOXZyMmVxUng4dw?oc=5",
-      "category": "DISASTER",
+      "title": "NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI - New York University",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1A5ZmtUNkdiTlNEVEZtUmNGb29EMDU1S1oyN29hSjV0OGhyZl9HUk9USjVOeElJaUg2aWxLd1NxeTlpV0NlQy1HQnc1TlVOQ05UOGdLZ1dXa3RXMnVveDJXb1Ixa2YydGNDV0tOeGlEd25sbFd1dGpwUmNFNjRVdEstWTEwUTdOaG42bGloRzU2ZWJEaDdLYkZKYnk3ZEtocmpsOGFaZWdiaTVya0dqdGFrOTFsSk9hQzQxQmVpeTM2bVFnOUZ5MUNLOWc?oc=5",
+      "category": "AI",
       "severity": 2,
-      "seen": "2026-11-30T22:46:35+00:00",
-      "domain": "Voice of OC",
+      "seen": "2026-12-01T14:03:21+00:00",
+      "domain": "New York University",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Powerful 6.8-magnitude earthquake rocks Chiapas in southern Mexico, US Geological Survey says - ABC7 Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON3RFd19RUlpqM09paHN0RDYyOTdaSWlHWHl6aTBwUTlMNXhVaF9MSmtod2I0YzdaOUJFT0QxdWNxeE40aU1kd3k4cDhmTldFZ3p1QkVwUmx6VkNSTHNoQkZJbE5QZFU5bnZITFpGRzU4eEJ2bGhFYmVtSlN3X19Yek9pOHpxQWdDSjFSTko4c1ltQlJQVTFLNVNoNTlfOVVaMmhGbW13Wk5yeHNRem9pMVNBdHV2QdIBuwFBVV95cUxNTVpVbmxwWFpBSFNkbFdVNGZYYVBFaFkwbVQxUjBXejNJNlVPUVE3UEZSWEJlQ1RkRVBnVnhiakNWel9mZmhLcW16ZzZ2ZFJsR3B5UzV0ZWRPRmlVYndNTWpWOUtnN2VleERBQkdSeHRCa3c1blVJRE5STjJxR3ZqM3FGTDl0UlE1dHhOMUo0TnlldWdmVGZRcUgzMEhFemV1QWJOUU9pTDRXYWJPSFdoNWs2bWJMRWdFOTlr?oc=5",
+      "title": "Director General's Statement at the International Symposium on Nuclear Energy R&D: Advancements and Trends 2026 - International Atomic Energy Agency",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSnpQV1NKa2h2bUl3a1NUU3dnX2o2YllDeFBwS1dmY010NzVHY2o1R2ZvaDBMSGs0XzNDUHFPZksxWThWOFhxSEhGRFFneDRLdDdNamZsdGpsUGt4VmZGZXV2T2xrRUJDdDRTeWl4dWtMc05GRmF6bExLR283Z0RwbjExLTliMnVTZ0VDcXV1SG5kRm1sZU1RLXJrNENpYkVxdGVpc1VPRVJoc1BBNkVXRDNhQ3hfRE53U0pYOEZ0aFoyRGMyRUE3Skxnb3Jya1JBaTdsTkwzVjRjc1lfVzJnTVFWVG91Zw?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-01T12:19:03+00:00",
+      "domain": "International Atomic Energy Agency",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Map: 7.4-Magnitude Earthquake in Near Alaska Prompts Tsunami Alerts - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUUpsWm1pcjYxaHdjMmVrQjUwNUNYTmNRb2FHU0ZrT1ltWFBrZUh1RmcycUN5aUtyYVpjdld1d1lNcVdxWHhMUFVjVldxbnY3TEVBNjBNVl9JNUkzUzNVWUFPWWNPUEx2MC05NlQ3RVVBS0hHN3dFU0dDVGRSdnVJbmhEM0RqYm8?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-30T15:39:57+00:00",
-      "domain": "ABC7 Los Angeles",
+      "seen": "2026-12-01T13:25:50+00:00",
+      "domain": "The New York Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Map: Strong Earthquake Shakes Southern Mexico - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUWJPYXEya3hwQWZCOWxYbGtqekg5dXdESUFRUHdIUHlabTFuYVY2UFFibC1pU3dsekE1bXFMRTkyek9uc2F0aEJocGkxOE9ETXYxNG5mQllsLTNFWTlrRXF4UzExdXVjZjJ0MkZNZjBHb2M2U0Nfb3Y3aTlXSk9NSGlRckhaVTJick44RA?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-01T14:41:41+00:00",
+      "domain": "The New York Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "An Earthquake Rattled Nerves in L.A. Now Comes a ‘Life-Threatening’ Storm. - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdk9HLURYcy1jMzdyVUZjQW5wTThBRTl2cExtS3puaktTZm9Dck9MM3FmbFpmWW92cUlSSkx5VHJEWEtpc2JsdDRJRWJVV2hOV0hQS1BSSERfZU8xS2R4ZkF1SmhkXzRLYWpXWk1VMExQU0xmMWdjTDhtSnljMkVrUlkxeEg?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-11-30T23:59:11+00:00",
+      "domain": "The New York Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Congress Must End the Iran War and Decrease Reckless Defense Spending - The Equation - Union of Concerned Scientists",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObmhhZlBsVjRxdVdoa2Q2Z2Z5ZkRETG5peV9tdl9JQ1pUNC1hYi0xYzNnOVV6ZTh5Z1hhMk93NWVOU2ItZ3VySnhSd0lvN1FkYzV0TDNCeHdFT2xiQUQ4dW01YkN3NFBmRnUwd2F4NFI1a3RIcDBJSDJDSkY0aEdlNFF1T2tRUXdtWVNNXzFDWUx3TzRSa3doMzVxQlRHeXJwMnpOS1VDdmJCZw?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-01T15:30:00+00:00",
+      "domain": "The Equation - Union of Concerned Scientists",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "The War Room newsletter: China’s shifting nuclear strategy - The Economist",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMzhqcl9xNXdOUUJUcTQ2RlN4dkFmem94a0hyZ1NZR0RQSnhMYjNtWnJoYkJjSVVDY2VDRS1wYU1lOENMUUVPbGJBNWhNaE9tazk0U05XLVdjYkdzcVdIRTE0bWI1bDRNaS1GTnZoa0l1VW9lRi1LN1VJSW55aHRmdjdtYTlKbzh4ZWkwU09CNWJ2eVQxQ1UtNmE0TXRzbS1i?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-01T11:00:29+00:00",
+      "domain": "The Economist",
       "language": "English",
       "sourcecountry": ""
     },
@@ -169,242 +239,172 @@
       "sourcecountry": ""
     },
     {
-      "title": "Los Angeles braces for 'life-threatening' storms and flash floods - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CTDJUaS0td181Yms2b29tYmV1ZjFzRUZaeThiWXU5cWRqRUhLX3Q5d0dCeG1JVjNLb1o3YklwNjRBVUFfSFFYdDkzRWhwMDdpeU9Wa183TmZNNkk?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-30T21:24:33+00:00",
-      "domain": "BBC",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "4.8-magnitude earthquake strikes western Nevada, shaking felt near Lake Tahoe - ABC10",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVkR0ZC1CVXpMWS1Gd0RMOF9GS3NxcXRwc3NfQ1BMN1VscWRXSUdFVExndFRJSGRJNnBBSTc5V3pGUXVHOEJqWWhmVnlOZUhjaHBqUHNyXzE2NVc4Sl9POE5mc3lvMFdQcUotSEJNM2s1MlhpS2VEaUdVeXJyTFl2RFFCcDVHODczMC1UX2N1LVFsMDdJcFRtbGgyMkJTTmFiY0x4ODR6TllIX05pR2Z0a3NfOHNZb1BaRlRSczByRlJ1YTZqcE4zQzZ1Z28xTW9YVGtqcDdEekhWa093UEw3SGpyclMwdUhMSUZPNnpsV3o?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-30T18:40:00+00:00",
-      "domain": "ABC10",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "San Diego County under flood watch as heavy rain, high winds hit Tuesday - Times of San Diego",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOenNCNEhZQVRkcFFibWxpYU1fNUN2NWFtc3JxQU9FU0VTS09Wa0tSQXlwa1JOWjBSckxsREprYVVieG5UR2x3dDFwSmJ0RDExNzdjX1lBSnFja2pGcGExeTJrYXJySmNob1RTNEZQS2wtTjgwc3RkVEdzNGZoSlJGRm9pQkRWRlZEMVh0TlpzZFlsN3BGZ0hFclVIVGZWZmx1XzlraUhCSVFDNW9iVm5JYjVGb3dKRW80THdj?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-30T19:49:05+00:00",
-      "domain": "Times of San Diego",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Season 2: Legacy Brings 20 Years of Gears to Gears of War: E-Day - XBOX Wire",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRG82VlNQY1FkS2d0UFkyNnNCdVVoM20zNXkzQkotbllSTXNxVVIwOGF1TWNQSGpYU0dBVEZSdk8zdHhiNm9UWGJmTnFNZHVZcDlJUmVlMHB6VGFIaGo4VmM0VlpIWXNWUFdkNnFNZE9iZllOOGhiYnRwRk9ETktsZWJJNnBLQdIBiwFBVV95cUxPTjV1V0hldmhzMjVuT29FS1pQZy1PS1ktdVVaOENFVzJIN0FlYVdsalBWcElEd0t5eVZfRG1JLTlMVVBTS2Q3LWhBdzU2U3JsTzFNZG5tM2FnOHFlcEEtWkF1ZkxkR3psQ0ZwTGtldzVrVnVablB3cHEyTDcxZkdJS05ZbVZkY1lKenZ3?oc=5",
+      "title": "Israel likely committed war crimes in Lebanon, UN investigation says - CNN",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSmNWd3NCa0M2SFBvbDNpeFlPSjUyY0pqbHRPQjdmcW1FTUpvX2pRenpUOXZxUGFIUUpOM0UwekQyd1JGaE1Gek8wSy1VSmlwcU1VZTc3TmpwTE9DdXJHUnRReFhWYjhjLUVNTGFSejZ4MXBfYVowT0xXR2pBSDF4OG16Z2VEZXdXOUJjSlhLaWZNTlpkUmc?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-11-30T17:30:28+00:00",
-      "domain": "XBOX Wire",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Map: 4.4-Magnitude Earthquake Shakes Nevada - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNnJ0TEtOMEl4SlBsVm1IeFpOZkNKVHBUZXN1TVFWU1dxblFiUHJXVzRrMXh5WFJ0ajNTaW5OcFRkVUxtNnBvU0s2RHBfNXFSZXRHTWFLdTI1Q1l2blZmMDAyN2V2cFZ0aWZCaXpGVWZRSGhJa3doVzM5RlpiMTdkVEhNVQ?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-30T22:49:30+00:00",
-      "domain": "The New York Times",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Alaska tsunami advisory lifted after powerful 7.5-magnitude offshore quake - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQmVOWkgtRmRNNjhyaERGcWxqelNNcFJpYzRJc0s5bUdtXy1Pb0llUWpZV1ZBRl96SmpIR3p4bFJycGhGRHNGaUU1Y1lOQ2FTUzFIWVhFdjhCbkY3dHJDdEpZQ3kzc3dlWVZGWHFZbTB0WlBuaW1DbVRhdjJjZ0ZucktSNlAyeXFiempEVXVvQnFqd3pxc1JIcHZhbE0tYk5LRHYwRVpyM0s0NG92QmNxLWhHMU1NUW9z?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-30T09:11:06+00:00",
-      "domain": "NBC News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "6.8-magnitude earthquake shakes Mexico - CNN",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbi11emJvZW1XYmViaXdFTHFnaTFfeFFWbmRjaW5WYy1kWDk4TGs1RUY5U3lQdWVNcVZzNjlzZC1NNkl1b3F4bG5lVEM4cE9iOHNVZExoOHBPVVhkVWxXdXdKel9Gd1B4Z1dHUjVpaC1JWGFrSlhWb3Q2VGNoUlR3ZXUyU19qbTBz?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-30T18:56:00+00:00",
+      "seen": "2026-12-01T09:42:47+00:00",
       "domain": "CNN",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Map: Strong Earthquake Shakes Southern Mexico - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUWJPYXEya3hwQWZCOWxYbGtqekg5dXdESUFRUHdIUHlabTFuYVY2UFFibC1pU3dsekE1bXFMRTkyek9uc2F0aEJocGkxOE9ETXYxNG5mQllsLTNFWTlrRXF4UzExdXVjZjJ0MkZNZjBHb2M2U0Nfb3Y3aTlXSk9NSGlRckhaVTJick44RA?oc=5",
+      "title": "WA set off tsunami sirens by mistake. Here’s the latest - The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTl9aZlYwVDgtazMyQ3pkWjNfZVBpNGtzX1JEeENNcXlITlBNWHphS0dBa0JVRVVTSDhJaFhmMVNuYTMteFh0UklUMHNSY3oySWE2X1RKb3M3S05wWE5PV3FSM2d4cHBaVm5IOURXT0RXOTRZU0hhcVFGTHJ1VlVLQVBpQ0tPX3NFX2VMQy0tV2dpRGJwWDJ3VXVJN29QS1RnMXdhTU1CS3hJZGkt?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-30T17:57:46+00:00",
-      "domain": "The New York Times",
+      "seen": "2026-12-01T01:16:25+00:00",
+      "domain": "The Seattle Times",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Strong 7.4-magnitude earthquake near Alaska prompts brief tsunami warning - CNN",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWFBIdFYyNnI1ZGZRZmR2SlMwSWFEQ095RHZiUEgxN0dmODA2a1VvZVZrSlpfR0h3TTZHWFk2c04tWkc4NXlJaG83SWtiUXFGR2NDMExLTG8tUG5yNVdGLTlyQ01mZHRWbWFQM1RESzI2S3l4YzdXaFFUeDBGVUxmWEpZeGhvSjBMRXc?oc=5",
+      "title": "Millions face rare, life-threatening flash floods in LA - The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX19qSXpoQ3p6Q1gwS1B0LThCWTAwNm1UcktDUTBMd1oySFpsUi10RnIwZklONUVBLVJRQ01MWjBYZEhXaVJMc0lIdE1udVZncEptMXczXzR4MkJQSmwwMTktdjIyOG5fNkkxRWx3bWdPSl9MdHpLYmZnclljX29HdG9tbGUwdXJCa1ItS3FaVlNyTVRsQmo5VjNtN0YtTjR6RHJJQ0duakZLUGM?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-11-30T06:43:15+00:00",
-      "domain": "CNN",
+      "seen": "2026-12-01T14:44:00+00:00",
+      "domain": "The Weather Channel",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "ICRC president: We must put the Treaty on the Prohibition of Nuclear Weapons at the center of the global nuclear discourse - ICRC",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd0tXQ1c4RHNqejVablM3dVQyZFBHQlVSVmhQT1hmT2N5SVZaS0tueGlPbkRQaUpXeWZnaWdQZmxzWDZON29BT2pvY01HdkFxZDBoa1NkVWZ6bzdEcEgtY0FLNllvRHdGNS1HVjNsNEdBUWZGWG1HSldoTVc0QlRYNkp1eENDN0h5SzNHYlFINGFfam5hQUI0dnhXclVzQ1U5S3YwRmcyaXpIWGlsWm1rZG1kOUwteEZB?oc=5",
+      "title": "Lessons in Genocide – Israel's Destruction of the Education System in Gaza - B'Tselem",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMTJ2NTJ2ZjFlQmFPM3JPak1GY2FFX2E2MEVlVnFZX0xCb2ljaTB0RWFNbm5kYUhLeFgyOEFLeWxiM0RCNUs5VWdSTDcxOUZpeTVIZmtsWEZMTUtTbmlGRHJtQkttRWpaVVVTSzBzYnpPS2FaNG1MbzUzaXlkeTZNUkw2UjQ3SFhxeE9BYkM0aXRaM3RzWXVfakhUWlEzZ3NBa2tqRzlydDZ6Vi1UU0lsZlhZOENLUQ?oc=5",
+      "category": "GENOCIDE",
+      "severity": 3,
+      "seen": "2026-12-01T13:18:45+00:00",
+      "domain": "B'Tselem",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "EXCLUSIVE: UAE in advanced talks to buy $800 million BrahMos missile system from India - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdmdiUmpQQzdwS2h3WHhiekJwRUJ6c3RxanQ2ZkxGTVpuRTdJVzBNMDJkRnNIdHZfZU1Eb3l6ajlsQXZ0RW5lcWYyaWFSZXQ0bkdVbmYteEVNRDRkZ1VFMkN2alRRRUMyWm5XQUpQWEZ3WjlTQ3ZiQU9NV3dMbnpDWFR2WTdrbXFqeEVJd1A4UmZQQlgwaDhHYjR0WXFueVVRbWtUQ05Ia013ZDJOSmxJUg?oc=5",
+      "category": "CONFLICT",
+      "severity": 1,
+      "seen": "2026-12-01T08:49:28+00:00",
+      "domain": "Reuters",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wZk5lTmdCa1UtNEVwQUFnSWYtSDB6TC1KZ2lsTkRWal9QZ2NzYXNvRFBNUE9NeVhmRS1nMmYwWlZUTHJNTXo0LTZsNXJaVjVjQXBVQjk4eTc0X1N0YjJXdDFESDJoSTN0NWN5U3U4cTXSAXZBVV95cUxPUk9MX243N1A2alJHQWlvMGsxRHN6THQ2M2JnMjZCeXJfSUFJeWljUldKTnhIbHhjVXJPQjhEdFY4d09JSzVOODJfaGlYWk5wV2VYN0NRenhZa3h5OTVCaF95TTlNYzlhTTVBVnBDUG5IZS1UNzl3?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-01T04:06:00+00:00",
+      "domain": "CNBC",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "UK ambassador’s Kyiv residence damaged amid Russian missile and drone strikes - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tMUTBhX0hKWnFFeGxFWF9PaGpDVUhfWW4wRUY4U21PQnE5eFdBMlQ1bEx0bm8wb1o0UGJBbE1KcjBuMndSZVlOWVRwckZaQlFTVVNIZklLUlZLN09SdHkteF9vQXIwY2NTWGkwNzFQbm9BSHV1S040dENCNGhHUkEyT2hqSWlpQU8zSkdlTl9wc01sNXVqNkctMGlEUFZ3VU5DLXdB?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-01T11:02:00+00:00",
+      "domain": "The Guardian",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Russia proposes local ceasefire to repair Zaporizhzhia nuclear plant power line - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNG1JcDVjb3laTnBMMy0xc2pWbllkejNoUTRHTWNPQVNZUWRtVi12VXIydGpBRnB1aUgycEZ2WDRObFdkcUpBeWlRRXg2bE1VRnIzaWczQ3VmNVhwd0FtdVRmUUhudUlnaHRmWHo0Sm9NeHQ2ZXpSZFdVRlpSbmlSalFqUU1LS090UkpiTHhwODFMV2Jhb3M0VktwbU9OUW1jOGtzempwZTNmYTRCamNIVklXeXhFOHctdlNPOVQ3YTlvb09IZWttOQ?oc=5",
+      "category": "CEASEFIRE",
+      "severity": 2,
+      "seen": "2026-11-30T22:39:00+00:00",
+      "domain": "Reuters",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Powerful storm prompts flood watch, evacuations around Los Angeles - EMS1",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc1g2YUhLYWJLTVhJN1JoWlBxNmY4enNTRjBpZndvZzgybms5V29INlJ0eUJDNTFXa3VyMTNmazVBR0w4LWhOSk1lWkhFalRrTDR2TnA2N281U1BiSTRVNTJXUjJxd1B1OVZEX0dJQ3NqS0RzY2E3QXlMNHQzby1ZRFRMNjRBQVZ1OTlNSTNZMU1DQzhhNDB6ckNsTzV6aU5UTUlyc01UcDhYQQ?oc=5",
+      "category": "DISASTER",
+      "severity": 3,
+      "seen": "2026-12-01T14:45:10+00:00",
+      "domain": "EMS1",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Flood watch in effect as strong storm rolls through San Diego - KPBS",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdlN2YXdJdHY1MHZmSlMtOGpuY2F2Q2ZOTC1NQ3hRRlowc2FlOU5kaG5zV1ZNMzRTUVpGQ3llSGp0S1hCYnBUTWxieEJMUmUyMXgxODBsU19Uc1dQdHZqTF8waV94bEh1dzlnSWFCdVpTQllMNFFBN2xTSmVNT2hibWhUT1lQYzJzczNCNXU4RlFnYXQ3Q2c3Zng4Q0l0enMzbjVfRFNCYWZMMWt6RU9lT1VB?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-01T15:59:00+00:00",
+      "domain": "KPBS",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "6.8 magnitude earthquake rocks Mexico following tremors and aftershocks in Los Angeles, Alaska. Experts say they aren't directly linked. - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRmw4RTN6SUJjQjVjcm9ab0FjdmpsSk1ZVWRzb1hDTHBtXzJQZC14TS0yUS1HUGNMU0tUWi1OTE9GT0c3TG5lNE1JX0otZ21qdndMWnRaelZkSVhMWFRZazE2UlJQcmZUcUNjd1FSSjZ3bUtqWXZ5a1VVMC1zb2d3U0F2Ync5b0pHVUUwc0FmX1NlVVNGUGhyaUd6dElxbHFtZDBQZWw3Si1VNExMMkU1MEtqaHlDaUh2cW9CVUNKMlFfWFd1VmhZbXkya1kxTVpBZW5CQzRTem9UYnN1bU15X0Fn?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-01T10:14:06+00:00",
+      "domain": "Yahoo",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "The Gambia v Myanmar : Advancing International Legal Recognition of Mental Harm in War and Genocide - Just Security",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUTV3VHZhYnFXQVhxMEpaRzY2OGFrWTdKZV9LU01xQVNETklELXN0a3lVSnRrMmdjbjZTZE1xd1NJSHNsQXE4akNjbV9BTHl5WnZiT0s5V0diZHVUOFhuYl8yd0dILUNFMDlMal9lU1hKa1BVYVh1SEtlbzY0ZnRybFAyUEliQQ?oc=5",
+      "category": "GENOCIDE",
+      "severity": 3,
+      "seen": "2026-12-01T13:52:25+00:00",
+      "domain": "Just Security",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Taiwanese voters in support of nuclear power; South Africa plots 5.2-GW nuclear expansion - American Nuclear Society -- ANS",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSFkzcEJWREltVDgwSFVMQzluU0hSZmltbDF0Y3EtQzhNS0p1c1hNdFB1alBBbl94eHhLQ0hCZ05oYlRyOVQ3TzdwOXhoVXhXMXZPVlYwal9RY3FCNThyWEI2LWJqc1hDdHdMYTRxWlJzZ2tzNTQxUGhxMVdmaTA3Q1Q2ZTY5bWhPWHptUWYzMjZTRUdIWEs1d2Q3MWt4anNNeEVBSWg3a0cySDhBLUdReE9NYW4tTGVEMkJobERLbENkWmM?oc=5",
       "category": "NUCLEAR",
       "severity": 3,
-      "seen": "2026-11-30T18:07:11+00:00",
-      "domain": "ICRC",
+      "seen": "2026-12-01T15:41:01+00:00",
+      "domain": "American Nuclear Society -- ANS",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Flood Watch Issued for Santa Barbara County Ahead of ‘Very Serious Storm’ - The Santa Barbara Independent",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTnlKTjhtalg5elh0RmlxRnhGT0toX3JORTQyeVRES1k4Q3lOX21FMGhKMkdMbnoyaDN6TzlQZ2xuYnVvZ0NyZ3Mza0VOVGJiNmdGTmlmSEZWVHZVQ0R0TWtUazQxYmoxWlEtUEp5SlFtVnQ1bGlEdUZfTDhvVEt2dVNJcGZ3dm53U0VXYzRCODMwZjRFUVprQy04eks3T3hqdFBLeFdGb1V6NldaUGhOUg?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-30T20:45:39+00:00",
-      "domain": "The Santa Barbara Independent",
+      "title": "The UN buried Syria's nuclear noncompliance. Questions remain about the role of North Korea - Bulletin of the Atomic Scientists",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ2JrdXFHMUQ3OTdXZjNaV0VRV2ktd3FsVzhVUUJrZWJFNkVyMU9hb05ZSC0wY21WODZibGtBaXN3dDdvb1JDZlVSRTREOU9wSTh2MXlNWFlDWUlIZTI2MlVyaTZzWC1iRkZKR0hvWW5kYVJybERWR1phYi12WEs5WlBYMlJUckkwVmJfX0ZkUVEyNG40elMyNmRMSF9QOEE1SnJoM09aR2o5Uzd4LWpWdGRTeXRkWk55MVJ4eTJVOA?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-01T15:00:33+00:00",
+      "domain": "Bulletin of the Atomic Scientists",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Crying wolf: WA Emergency Management takes blame for false tsunami siren - Washington State Standard",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdW83S1pobUF2eVVIX3c1NFdIZnVHQVVDeXN2NlZpcllMeVFTYkJJNGNDRlU5WnRYQUNjQlZCYmp6RlJPZFU4M3JWWGJXbzFwT1BVMWNiTmNlQlF5VUJBY3p2V3FQVDFpVU9rd2pkR18yb0lpRFQxUktBcy1xekZhbElUanF5UFpaN0daQmZVYzhmQ044Z2RzYUd2RGl1endLQVdKbldlVUhRckI4dDZpX2dJM1hLMXJoMlcw?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-30T21:43:59+00:00",
-      "domain": "Washington State Standard",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Millions face ‘life-threatening’ flood forecast across Los Angeles, Southern California from El Niño-fed storm - CNN",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVW0tX0kwVUJzT0FQZ3NlbkxWZ3hGdkE1OVVsemE5V2dvRldYNmwwdUptU1N0Z1pWMVR5SEVha1NGWkg3Y0FhaGhMQUtHOGZUYU5UNnoyUHR0TGp0aTJ6ejNsSThIRVNfZDFEY3hRZEZVaUFNRG1KUjg0LU5RRjhKLXhtVDJZMjJ1LTBrRC1sUzdRT1ZsdXVTcVBzOWJ6M3FqbXpkNENSbDNqTV9MMGc3OFgzLVgxbHNiUTN3?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-30T21:14:00+00:00",
-      "domain": "CNN",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Mayor Bass Signs Local Emergency Declaration, Urges Angelenos to Work From Home on Tuesday Due to Dangerous Winter Storm Expected to Impact Los Angeles - City of Los Angeles (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdUhfWHU2ZElmd1k2Rnh4N192S2w1b3RWNkVnWGZDbUJ1MWpCYmR5a00tRlhNZTJJbEc1alhGcU8wTnpqQ0J3MExtemEyQXdQRFctQ0pveXVMamQybDY0SWxZdGRDSGdIRGRWUHZ4bGR2OHZDNVRPRWFQV3BkQjd6a1FBeUtGVldsNTJjV2lFeGhzSkRFc3E0MUpuVVRfX1llX1BWbWd1RV82cGdyazFlVGw4bFVlLURfUUthc2dQQQ?oc=5",
-      "category": "CONFLICT",
-      "severity": 1,
-      "seen": "2026-11-30T12:00:00+00:00",
-      "domain": "City of Los Angeles (.gov)",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Preliminary magnitude 7.4 Alaska earthquake today prompts tsunami warning; NWS in Seattle says no risk for Washington state coast - ABC7 Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNck13WnVtUFB4c1M3X2RjcEtiVXZybUd0WGNPb2s3cjlSX1pmcS1BdXVJdng1NFIwVUlOWXFMc0JReDFzQzREampudFc4a0tSQVAtWEZJbGpReXFMR01YdHllWC11MGxJeHJvSjhabVJjdWxJdHJtUERUbzdGMUpPZFNNRmMyTFZwbWV0anVjMTA0Mm43dFhPQUJUTnU2QlRVUnZCRm9HX0tKcldlcFUxSXhqQUpSaFFxdnd4dlRKVmUwdWhMV3JkVWU1OUJySE1jc28wcnFRUm5ibHhFbG9TOUJkNzNlYmfSAewBQVVfeXFMTmpDcGxjOGpkT0RfVm5JNTZqV0VGU1FSb1BUWUlNTDMzRjZLS2xtQ2ZNSVVXbHlLaDUtOUQ0UkNxNS13SC1tVmcxWEVRWmZKOF8yUndCNHdidnZVSVRmRjVnSC01ckp4TjhHSE5pUHpRMDRtNHpXNEV1WjFNVVN6NGNvdjNqN3hwcHhKVzdQQTlZWU5ZVVFiTUU5NnNzb3hFdTloYVZScUZ1djM3d2hMNVNUOTFmVndzQlZiT1ZCN0xwT01mbGpRUkIyc1Z0bVZuS3lIMGRGSTVfT3dlTDNBNUdTdEIydzhpV3ZnTEw?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-30T05:43:57+00:00",
-      "domain": "ABC7 Los Angeles",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Magnitude 7.4 earthquake near Alaska triggers tsunami warning - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2ZMbWl0WEREOHFTMC14MHdrSENQNUNzLUE4WVgxNjJ1UWNQeEEzaVNfYmt2ZFQxN1ZoLTRVNXBwYjJRYzJBV3g1Y2JiN1I1OTNWcGNnb0QtdnlSdEJvVlJyXzJQTE80d3hvdWNUZUFwajZJV2VqUV9wcEFTT0dFUGE2Vng1c29QTHU4UmhfWW1SOG5WSk9kQ0tmRnNyQ05uZlE?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-30T21:50:00+00:00",
-      "domain": "USA Today",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kamhTMFFEVW4yMHJ1a3d1aENCUkNWNHdTa3V0SHdLbXpXa0FqVjJETjhnYV9VTE9TenRKSXRjVXNCNWJaNDJ2Z2pYTGtJLWVwcGdMTTlZU3dJQTA?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-30T10:37:42+00:00",
-      "domain": "BBC",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "How Alaska Is Making Tsunami Preparedness More Accessible - Governing",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNVdxbW1tVnJOTEtkMzdvdDhYdTRVbTRqUzBDSGNCbXlZU0hNSW93cFRKRGUzZWllU1pScVdyVnhUV0htS0EyRTZCcGVfSERqNWxFNWhmSXd1Slp2N0o0bVBKM2FSVmlnRFlOalJ4ZWRkaFNHNmRwUkM3TGlBZmxDRjhFYVBGU1gzZTFzdUxrZExnLUQzWTFlR193?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-30T22:45:15+00:00",
-      "domain": "Governing",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Strong magnitude 6.8 earthquake rattles Mexico, sending tremors through surrounding communities - FOX Weather",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZDhDdjRob1dkaFhFN0V2S09qRThaWlA2em0yWG0weWRUU0RWRzRZTmJveFVQTGNIc0s3Qy1peVlUdHJDc3d5cHEwQ084a3gweGFoODFfejlyVkQyMjk2dmJBX01OdGZIUUZ1U0Z0UTNoT2FGUzBlb2tZbWRZTnFIOEJFODd5SV9mckFtczNjekd0NHNk0gGaAUFVX3lxTFB5NkVWN3ZmallVSTVjTy01aWRCQnJXYmhXc1d5TzhfOTIxczZpYWJtQ1ROcTg2aVRQbEdudmc0M3pJbG0wOS1YSWJ6VmhKNFViSEU4NzgtVWMyRFZNbnRZT1lhWTEyaF9rX0JIZjhRc09kREZOZ3NoWFBzdHl5bElndG9PS1RNcDljaXJjQ0R2Wm5GVGhwN3RkVXc?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-11-30T14:58:00+00:00",
-      "domain": "FOX Weather",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Are We Closer Than We Think to World War III? - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQW5MdWY4SEhiay1udzJuZUlQVW9PQlBmUE9tSGM2NWZDN1BsdHIyNmJqMUJGTXZHczlNbXNBU0dvMjRmXzJlTjlsRjAxcHpudnRzNzdlZ0tuXzVSd2tiS1kwaFdER2thYjg3Slc5YzVIOGk5bUJodUVMTHNoa3pWYldRYWxvRjBSLVBVOV9KWkFSMlZkQVE?oc=5",
+      "title": "UN investigation says Israel committed war crimes in Lebanon - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb09Bckw5dGV4dDk1dEg2R2JkN0E1cFVHNVVXRVYzU3c3UTlJX2MwR3dhZWVtWkZqdGZZbGt2TndmZ2tDQUxaQmt1aFBla3h5c2E2UVo2TzhfTllsQW5XM0RTclZCTXdDU01abWFxVlRzZFBxTko3dnU4SEdiMUt4b3RCWVhCVDM2bEI0eDQwVnV0X25JQVhjTXZyV2dKNkllR2ZoTFNFak1GRXNLSWE3YkgyRdIBuAFBVV95cUxOVTRyZE01Mk5VakVxYUQ0cnFCM2wtcEg3aGlEVFVTU2w0cFZoTEVXT285NGNTQ25EWVZuOEN6NjIzV1kwUkNXakpndnNHdTkteS1sMUZ0a2FITFFkSk9aOUV6c2ZwRWNUQ25xb2FnenhlMF96M0ExM0pLeGFQdmRfQUh5d3FYWmRxYklpVWR4cFNGTEkwT1VsOW9MZmVBMWZpUnhNQy1QOWxZSUc4d05qRE5FeXVVbzZD?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-11-30T10:00:32+00:00",
-      "domain": "The New York Times",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Winter Storm Update: Evacuations Ordered for Roughly 215 Properties in and Near Recent Burn Scar Areas as Dangerous Storm Nears - City of Los Angeles (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYm9KY09oREQtdW5xUmE5aTVkM0ptREFyeDZuQlc3TmtFZkg1TzdFX3hNeHR5TlY1OUNNYjBYQlMzN25KcHRsV3BCb3RTVEhXVFlhM1c2VTV1a1F6QTVpUUJ4ZjRURlB6a2huZDFMQWFmdnllMUZaMjd2T1dXaFh4dC1paEpOUnd2azh1N1g4bzl4bUZWS3JPSUt5V0dmZmZDdkRTbGVzbUtYWWJnb0p2ZlM2dHEzQ0syMGtRXzVNLUEwQQ?oc=5",
-      "category": "CONFLICT",
-      "severity": 1,
-      "seen": "2026-11-30T12:00:00+00:00",
-      "domain": "City of Los Angeles (.gov)",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM3VuME5lVEhZRFBYZmdHdHFEcUlOQkFQQ0VnUFRJZTk1QlE1ZmRjcGFsTml1SlBJazFpTXlrc3RaLTV5RkhwakFiWW41cng1Q1MyVzBpZmc4eHM0enJJRldMeUFNUEtoV0FRZWtDdUVKczhSTDBCamVVSUJuUnpYZG42VzFCUTloSTQtbTY5OE0xMTU0N3dkQXJNNlcyYWJ4ZjlOOHhfT2o3M3RqamY5MmNrcm_SAboBQVVfeXFMTXRSdVBLYzlwbDRhNlJkTi1aRE12cnBMUDVrLXJZR1Q2Um9uVC1yVThKQjRBUVc5WVhNZ09OSmtCWXFSa09idkZFeXM3RXJYM2pEanAwNklpV2x0cEZSWVpkcmkyVXJaOUp2QmY0a1FTU0VTaTRBOXNGRUp0MVJjTk9BMVBKOUl3bzI1Vm9idThKLUlybzJEU3R6dkE5b2Y2ZThIVkU3eGFUMTJOV3UxYnUwQmY5WjJ0UE1B?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-11-30T20:07:37+00:00",
+      "seen": "2026-12-01T12:37:37+00:00",
       "domain": "Al Jazeera",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Opinion | The French Culture War That Became a Food Fight - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kaWtwQlRFRS1uSUtpNTlxWG8yRjFGTXlMNUN6RnZsVWVjOFlka01EaWc5dlJZeHBKb0xneXRNWTJDYzdUNkFIWkdWOEFqTC1iZ2paQnkxWkx0dzV4TVo3TnNoV3hLVjV4WFp5dUxwOGx4dw?oc=5",
+      "title": "Israel Likely Committed War Crimes in Lebanon, U.N. Investigation Says - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSkU4bzJkR3pJLUFwX1pmWlVfbjhiRGhaZlpYcXdMYTloOTh2N1R1dTdJLTk1RVJDRXdMLXV3M3NybWRNLWxoN1dNcU1mZVFZazM2dFpGS2hxeG5WdzJnZmxzUEpoemZnUmg2Wm1FLXFXbnZ1R2RDcTZtWnNzYWhHQTBzaDJfREJWNnlsdHZ3?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-11-30T06:00:25+00:00",
+      "seen": "2026-12-01T14:33:04+00:00",
       "domain": "The New York Times",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "PvE is returning to Topside: Ceasefire map condition - ARC Raiders",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VSENWUmxuMHF1dUtmN2UwblJWNVhOWDRfeVJGeFhDSlp5LVZLZWNOUWdyQ09IcHQzM2JoSzliZWlwRVNKTHRJWXktaGR3azJQTWZqOU1CM3JLWEV4d2ZqaTVEN3lBZ3c?oc=5",
-      "category": "CEASEFIRE",
+      "title": "Air Force says local infrastructure work for new Sentinel Missile System to begin in 2027 - Cap City News",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNUNLbW9Tamtlb1ptMy1EUW5Uclh6NjRXZ2taX2tHTm5wNWpVd2tFZVItWk9rU1hfdHVZcnVfQlpiMGh4NDk3M2oyVXdTNWFFVmFtWnhjOEgtLVI3Uk8tZU5MWkE4YkxaZlBvOG5HZnVrOVJlVmh2aE95cXJwdUZfclcyVXJoR2ZWS2RVMU9tS0lVRXBIVjU3a185X2VpLVVib3RldXdaVDByS0lhZXJNVWNGTE5lRWNMMVMxR09wVzV5dkJDVUE?oc=5",
+      "category": "CONFLICT",
       "severity": 1,
-      "seen": "2026-11-30T15:31:34+00:00",
-      "domain": "ARC Raiders",
+      "seen": "2026-12-01T14:00:00+00:00",
+      "domain": "Cap City News",
       "language": "English",
       "sourcecountry": ""
     }
