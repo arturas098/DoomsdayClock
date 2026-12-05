@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T09:05:29.020007+00:00",
+  "fetched_at": "2026-12-05T17:59:59.061174+00:00",
   "source": "Google News RSS + LRT English",
   "query": "(war OR invasion OR ceasefire OR nuclear OR missile OR \"terror attack\" OR pandemic OR outbreak OR bioweapon OR genocide OR earthquake OR tsunami OR wildfire OR flood OR \"artificial intelligence\") when:1d",
   "source_status": {
@@ -69,12 +69,52 @@
       "sourcecountry": "LT"
     },
     {
+      "title": "3.3 magnitude earthquake strikes off Manhattan Beach coast 1 week after 5.0 quake - ABC7 Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYXVsUkxfT1RTY3lkeHk2ZU1DX1RUTDNQNEhzRkp5U2oxSlNqYkYxMHd0NXMyR0hoWTltN3FSR29rYmt5TG9mY0ZDTEhKTFFyV0pfOXIzbmxlM0lUTmR2NER4M3VfRmpEYzJITmpUSzRja3lsU3F4R09BT0ZuNTA2ZGxyV3JWWldzVmQ5RHRvMm9SMXJQZjJSTHNZRTZYTkM5Nl92ejktaVLSAa4BQVVfeXFMT1BzbDJMNGM3cmJJUjh6ejY5WlVzLXpTZUppU2FpbkM1X3VGeDBlVGpMdXpSVUpvaVBVNVZ2SDllLW1SZHlQeWNWYzBIQnpjeFRXMTdzb3ZUWlVjYUdzUDBxMGU5QjREbE1qcG53Si05MmhQVFh6SFZRbTFHVVhHcWZ4djhYZmVRUDkycEJlZ0ZaMnByWjBQbmdubHhJbllsU01FNkNERm5xTVRiLWdR?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-05T16:03:34+00:00",
+      "domain": "ABC7 Los Angeles",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Preliminary 3.3-magnitude earthquake recorded near Manhattan Beach - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMzZtMk12V1ZzTEhWQWdqTGg3ZVg2UGVNYlN1eDJVS3BqaFZTempGSExDbkd5dUV0aEN4Q1BzQmVWOFVqOHNaZ2YtTUVGWEZsTF9UN1J5MGVOdGpfYlZFMTZKeGlaQjVJUGZXaWNEWWVwUlFxQUNwNUF5bmk1dmhqX2ZHcEc?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-05T15:37:51+00:00",
+      "domain": "CBS News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
       "title": "Trump Highlights Military Successes During Defense Forum - U.S. Department of War (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTE5Yb09qQTg5WFJSRXR2SUJzRVM5NkFiaG5FWjVLMGgzb0tlbXRvQ0VmbUw1U24tYWhxU1EwWDNPWWxMSFFqbjVQLU4yNGgyVHZNUm5uQ0lEQ2NRZmh4amt5NDdJdGJTWkIyOFdaRmhqMlVDWU4yTU9RNkdaZ2szMFlzdzhMbUlBb1ExcXhhOU5MME5SZFNWYjRBenBVZTVpM2x6SVVWVUw2MVo4eVhJRURqLUgyV1NoLUU0?oc=5",
       "category": "CONFLICT",
       "severity": 2,
       "seen": "2026-12-05T04:43:39+00:00",
       "domain": "U.S. Department of War (.gov)",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Swept away in an instant: Flash-flood, mudslide deaths highlight El Niño dangers ahead - Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaVFfWENuMVVwSkZrUzI0eXJ6SHFlNTFWaVA0MjYxajE3YTRfNEI2Y3ZmZ01UdERYRTRkRkRONDA1cnRSOFU2TFVqTUtaU0VESXJHbVlDcm9DVTJMZEIwc09CMzRtcXN6ODhGajFoVkVLQ3F0QTU1RV9mWGV2dDlGMTFmMWhpTVU?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-05T11:00:00+00:00",
+      "domain": "Los Angeles Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Ukraine: Recent attacks by Russia could amount to war crimes, EU says - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT0l4TFFqTUxSYUZjVUpqdXlyaVBTYTQ0ZUFLaU9Ub1FtWVpvUGNWSkVEUEQ1a2ozZzNwV2QxSlJIZXhhZ0hCT2JkZ2J5Q2NQRzBLNnk5M2wyWlJLaHdJd2FWSHcxVXZfTHNLQTBRYUg2aWI0UDFRWERXMVJ6aG1kOWRnWGxDNEp2TDY1M0lwbnpwb2FDRDhjWkRSSDFLaVQ0Zk5tY0h3?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-05T16:30:00+00:00",
+      "domain": "DW.com",
       "language": "English",
       "sourcecountry": ""
     },
@@ -89,16 +129,6 @@
       "sourcecountry": ""
     },
     {
-      "title": "Slotkin, Peters, Moolenaar, McDonald Rivet Welcome Expansion of Midland Flood Mitigation Study - U.S. Senate (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU2s5WlZHbXhXMHBFQWVEZXRNa2w0c0d2YlM4QU01RUpId1BGZTJpaDJpSTBFWjdRTWRkaHV6MjktOF9aRlBFd3RXbW9TVU04QTVEQ1RxRllablluNFoybzJKN0QyY1VmLWpEMkVqSDJvN3h3eFFDUVBobFlyQ3A3emx3RGJEZEh6ZnV4SDFWRWZQWW1iZ0kwYTRyTGVIMXZSck5ySW05U3hmTGRFaWlPdjRNZUdxaDdqZW41ajRrVll5T0FadUFfZEJUTDNqZkk?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-04T23:31:28+00:00",
-      "domain": "U.S. Senate (.gov)",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
       "title": "Gaza's suffering deepens as heavy rains flood tent camps - PBS",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdW9tRG9SS0tLWGdfMFhKMzJmVEJBajZfTHJZUDZoMHZSUlExeklHRURyaVJ6eUJQSXlUOUhaQjg2dEc5a0ZGR29POXhYTFozMk1YZ3FEcno4bHV5NDlPQVNaOVRyOXVEZVhXbW8wbFVpbW4xZmZIbmFBVFBUYzI2eEZvcHhlRmM5VEN6OEV6dVMybG8?oc=5",
       "category": "DISASTER",
@@ -109,112 +139,72 @@
       "sourcecountry": ""
     },
     {
-      "title": "Explosion at Russian Nuclear-Research Facility Kills Five - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRnFuNklsWmprbTRlQ1NEWHAtanU3UE81ZWtKWVNfeHNaZzBfN1MzckJKenQ4eF92WC1HRXhSMFpxZG5KaHVUdjJGYXlJam9HQW9senVlX0FCYzhWRHlkS3kwbnN4MWVjc3hDNkRYamxZVy1EdTdlbHVDekdYT1BfS3hoVDVFMzVsR2tEVkFzQzhVdmduSFRlTmc4V2tBU1pj?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-04T17:43:00+00:00",
-      "domain": "WSJ",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "“A Short-Term Excursion”? The Iran War Nine Months Later. - Reveal from The Center for Investigative Reporting",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pRHVLNFVyTm42LTduUzBJVDVUWkRVTHNEclhoeEVuVGxRaWU4eFpDb2FZWEhSZzNtdXYzYmFrcG50Y0ZQcGItTlBzWUxoeWllaThtejNxY0h1a3h3ZWU2LXQwbW5aT3Mxb0k2Q0FuU2FoWUhGMlVwbkI4WVQ?oc=5",
+      "title": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration - AP News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBqZlE4X3NiczBtTGx0TzctUDZaekZsY3JOVHh3VG0wNGltNFhWMkhxSFlNeXNidkxpaV9RNmtkaFZXZGVZdjAwdGdXQ3lSblY1TEFPUGh5am9MVjh2UjMycUJtU3F1dTE5SXlvRjlxM0hsUTZ6LXh0NS10alVlc1lkd2xBNmdEdWYwalJGblY0eGlQaUpUWWVR?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-05T08:01:00+00:00",
-      "domain": "Reveal from The Center for Investigative Reporting",
+      "seen": "2026-12-05T17:48:00+00:00",
+      "domain": "AP News",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWNyQUxIU0VpSHM5V0d2dGV6Ry1ELVhGeXRiQmhhenBVNko4Q3F6bGJuNFZOVmp5OE1UUWRmcDk1dFRwZDktVDVYTTFzOEVnT2V2N1JLaGtkclFEV195LU13a3NYcldyY3NXVFNUSkoxb0pEZmFmNHpGMG1Fa2FEYURFaUdUcnFuX3NtbldLS2JEcmRCejhIS2pTWmgyeTBlLVlwX3pNei1WeDFZMmxUREEzQ0VlbG9pVFpxam1R?oc=5",
+      "title": "Earthquake rattles Southern California Saturday morning - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaGFReTVXbzNoTE4wOXlrc1hJZmc0THZURXhwc0VDOTZDLWFILXhHNzczTlhsc21hWS12dGVpU0IxZmNqZk9La2VVR1U4TDhudF96dlhrenc5NFZGTk9OdDZzLWMtcU5VOVhDX1VQV3hpSlNlNjl3NWpSSnItNXlqN2lqT1Vja0FNaTV2a2NSbjBaMmlJZGFqUloyR3A0UzZVR0NDcEFkcnB2TTJNMmt6VUtCdG9vR0Nsb3NncWNmR3gzLWhLWHc?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-05T15:40:00+00:00",
+      "domain": "New York Post",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "More than 600,000 Russian troops killed in Ukraine war, MI6 chief says in rare speech - CNN",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41cGVLV1JLaU9zdENRUVBsWHhnRDlRYnMzYTFaM1JJM29DU1NidUVva21VVHdMRmxHUlN0cUN1dlhoS3ZuUW9rZmRWT0s3NWd6eE1HdUMwejJKSHdmM0NwX3lKRi1NQWIyWGxkb3RYYkFqQQ?oc=5",
+      "category": "CONFLICT",
+      "severity": 3,
+      "seen": "2026-12-05T13:06:38+00:00",
+      "domain": "CNN",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "3.3-magnitude earthquake, aftershocks rattle the Manhattan Beach area - NBC Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY0pNaW1hWFhCZ3VQSy1UVDV3VWswU3pGVzh4YkpFZG5BTkVtMkVCazlnZVNqQThfR0dma1NpYWQyYndPejYteDFsbUw3dXBnQURHM2s0YkFjRmJGOXBVWUZaMGlYZmhyZFQ4V2V0b2M1QTdiUW9wSFNSZVlVZGVVcjAxWnFCY25KLTcxOFRJRm80RzdR0gGcAUFVX3lxTE1vTlFEd2JXTUtVNmhFSENycFpRUk1pT3dfOTJKQVBKY3FYUThOeUs4MWU5am1kQUZSeUJHNVlCdGFPYXVEci01aldWYjQ4bks2RXgxVmgteHNIUkJfWUpmR01qMFFsSnV0Z1d2RVNvSnhhNVZRWUFOS0pIVzZ4MFEyckhhbHlrY2Z5UENLaGwzSXM3NXBYeUpoak5QZA?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-05T16:57:10+00:00",
+      "domain": "NBC Los Angeles",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Blast at Russian nuclear site raises an old question: When can you trust the Kremlin? - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTkyRkJXUU5kUm5tMVBSV000M1BMdXV5WEdfSlJmcTA2UVVjZGp6V3hLYWNCMWlOZm1odmhUbWV2aVFmbXI4Ny04Z2l6VGFiUnBWSERRaFE4eFoxMHp0Ty1PcGV4bnhaVWJxSU1SMXNyU2txTEh4QUVNdGFXOTEtbV9HNURuMzFJS205T2JCUURFRHZxekNFVVR1NUhrWnFQZllPSjBIdkVUcDQ?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-05T15:27:59+00:00",
+      "domain": "NBC News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Magnitude 3.3 quake hits Manhattan Beach amid ongoing aftershocks - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbWVKLTVqLWZtZXFMbzV2R0p6QmI1eDAzQlRZODBnUGFsR2FER1RmemF2aHk0QURFaE9iTjNaNlZpNk5lRXktZklnUFAxOHRwVGg3UVRoOUFib3hmdmpHZkFyMXdPRDZKUDUyUHhqZFZ4MDVWZUIwSlVMU1dPQ3UxZWc4M3JWVUplOTBwTEptN2pFNk1GNm12d0NjVldCazFncGg4LURJQ0JVZk90RllSaldXS25LRWJjSUNaNTBHYWwwTGZWQkFEcVhWQ2RRbmd6d1BrRXR5TWpqRHBsb3BmMHJB?oc=5",
       "category": "CONFLICT",
       "severity": 1,
-      "seen": "2026-12-04T18:00:37+00:00",
-      "domain": "Reuters",
+      "seen": "2026-12-05T15:39:00+00:00",
+      "domain": "USA Today",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Russia is Still Fighting its War Against Ukraine – But it May Already Have Failed - Just Security",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QRzg1eG80YlZRSk1FdjBnWWNncEZuVGx1Rm5lbXNERWRadE9oTzJQMXNVdEkyMDh5TE9SWWxTcm1nRXkzY2hXZ1BpdTdxaWZFSmJDd2IzRlZXZFRXRW5jZ3dzWkZoUjNDRHZGbTdPMlg4Q1ByYU1GdGpDb2RJZw?oc=5",
+      "title": "At least four people killed in Russian missile attacks on Ukraine - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWZ3SVNmQUljS2lrNW13ZDl5QndySWJMTWFqdzZHRlJmLWNxbkROSnA1My1YTlVma05rYlB1dVZUcmNoWWpYd2l2M2NldXo5azlzeGpOTHh5cDJYSTk2c2doZklBZ2h5ZExUcGl6ZHRBSW8yaGZrOXJLZDJwZzUwLUNsWkE5LVFqTmEwckR2VG91dkFaV0o3Z3gxVks3eEkwR1puOE1KZFVkQ25Cc2fSAbMBQVVfeXFMTTMzWEVwRElUdlk1Z1FyWlNPQW5ncEZ0dnNnLW1ielZHLXNlZjRWY1NQMkN0dDJsRS1oSlBaYjlnZnFNU2dob21hUWNZNi1nUDc3dUV2bjA1RHRqWHV5SHRLbnBjWHpXS21hM01Td1BHUzVuLVhqMlh0OFZSZERHUjVEMjdicUhMTVhFNUZmWU5uQXBvRHF5TUZZaktJeUpKTTFTSkRCTzNGU0F6YU5CV0haUms?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-04T14:48:58+00:00",
-      "domain": "Just Security",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "5 killed in spontaneous blast at Russian nuclear facility, officials say - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUlQ4TjFqYm9JTTdSZkJFenBlR0ctWnhBZDlQbklzX0pIbGpJbmNsWHZjYzJPcDJ2dHgzdWZQTTQ3Y2NEeWpKdjE1RVM1elRhRlh1cDFkVWZSR3ZrRmU0Wml4cG5WYTFNZG5nN0V1LUdZZ2p4LWlTT2VKakwxSUVpUXgxeHFraVE2blZ2VG9BNlRrSm8?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-04T22:55:08+00:00",
-      "domain": "The Washington Post",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "More than 260 animals die at ranch in southern California amid floodwaters - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVzNSTzRaZDNsaFRyNUk5QTRmQ3ZvMW5tU0d1RXNJRnpuTnA0QWpob25ya2hkSHc0YXpyN3NXdFJUajhEQXhQbERHakZYaF9ZSGdSdFZ0TkZmc2t6ZWMtZFZIVnRDUzYwakpBelQtekNraGFBWFdMdWpiQkRkalpBMWZZNGw4STNwanRQN3daN1JheHpsT1E?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-05T02:56:00+00:00",
-      "domain": "The Guardian",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Flash flood warning issued for Maricopa and Pinal counties - KTAR News 92.3 FM",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZGVDbHVQNkdsSzI4S01oRUNtSW82ci1hOVN1YUdXTDFPSy1jRmZ6a1VyNkh1NldHenp6YW83V2RXNjRjLURlMzlBRi05ampIWmJ2OGxYLVZHNzVSV0p0TkhKXy1kU0NvUmxDamQ4cWVod09HRV8ya1VJUFhRSGgzd1UyV1p3Y0x4T3lkWkxMaGJFYnVX?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-05T01:02:19+00:00",
-      "domain": "KTAR News 92.3 FM",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes - NPR",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWFBkYnY1UUQwd21RVFE3ZW1yQ3N1NGFlT3g5VlMtczhXdW9kd2M1LXZYdXZmeEdkeElKa1hTeWFWSEIzSENzTk03RXJaWlNEZHpnbjRTMHhjdlIwOE8wNTQ5cE9kWDdHRnE5eWd2azhfeWhqZTFBdlFpOXRKZnhqMnFZVFQ5N3RROUptcTB1TkxEcVZQR3NtZ21pdU1ibld4S2tNV2M0cDcza19EbFQteGUyZTg?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-04T11:40:42+00:00",
-      "domain": "NPR",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "5 workers killed in fire at Russian nuclear weapons research center - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM3dvanJhQzhOYWZfaVpHYlg1d2gzT3FGb1RHajBBTlI2TC1qMUF0NXFSMi1uOXdqUTVOeEVodzVzQTV1WFl2VmlrdmV6M2pWNXZnX2RGa3JEQktydVhoM3ZrUUJsVENpWmJRR25iamxocVlrRE5NdDViZlZCX2lfa2xBZ0RONldFcXRzRnF3eXgxa2o1OGdVQ3c3aEllc0hEQjkwNGZjUkYyRFXSAbABQVVfeXFMTnd2SWNlYW5XZnlxU0VPTG5xV195cGQwU2Y4anFRYndINmNNRTU4azlEVzJwSXRkYXpEWlNCci13UGFNNUpkVjRqMHFpalJCcXFvTFBIR1ZIWUhzRWt0bVB4UVN3U2d3UEpNem84eEsxSHZtSk1senk3bHJtaE80dTJsVk9YcklQUmZhTzZfbU1saDVIQjhmTHJidnVKUkNIVy1aSF83c2FMU3Q3Y0ZDNGM?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-04T19:06:20+00:00",
-      "domain": "ABC News - Breaking News, Latest News and Videos",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Cyborg insects selected for earthquake rescue field trials - Phys.org",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DQXZ3ZHV3WDJLT2oybHowS0dVVk5TbHlaLWE0UGFKZnU2enpSQUJnUUNOYjhXelAyaU50WjM3T3gzNEJVYmVPQVVvb1R6eVVFdXlrVmhOd3JuMEQ2VXFtaGpZTjJkcjQyUXFOeE1GZVdhQThHMVcwNG5SN0JpZw?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-05T03:20:02+00:00",
-      "domain": "Phys.org",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Five killed in explosion at Russian nuclear centre, officials say - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tbUlROWhhVDBPNHBacmtrWTJ2ZE9wRGd2dmwydkdiUHJmbXd3S1NQWUJDWFNuN25tQnRMVHdtQ0d6dGdaajZTMld4bzBCVll6MWJzWWtPYzBpbHc?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-04T18:19:52+00:00",
-      "domain": "BBC",
+      "seen": "2026-12-05T10:50:18+00:00",
+      "domain": "Al Jazeera",
       "language": "English",
       "sourcecountry": ""
     },
@@ -229,6 +219,86 @@
       "sourcecountry": ""
     },
     {
+      "title": "Democrats see new leverage to restrict Trump’s war in Iran as a possible government shutdown looms - AP News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTEw3bjZSdjRjdmlXT2lTSzlWNm1Vd0hqT2tGWllEcW1hWFphRXhjSWxvcHEyT2VIWlVicEZXTHZrUVpHNG9SV0RKVTNxWWNlN051Tm1GZ3lzOHQ0aWpxd3FCNHpHNmtWMDhQTExua1VPYzlnei00eldBemRmWmxacWJJNWhPXzRFeU5ycVByai1BNU45NnBmbmdrYXo0SEZPdXZwaUhqNkdhdUxRSlFBVw?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-05T13:11:00+00:00",
+      "domain": "AP News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Iran’s influenza outbreak could be deadlier this winter as US siege bites - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQblhISlZMVjRWWGI0WXRpVmU3ZHVGZ2VoYWROQnkyaGVLbGdYQXNISzhyRUVvcTZmYUhjeGxkSmV2WlIyOVNPdXg5T0w5U2ZoeHNraWMxMXZ3TlBxMHB3SWo5SC0xbmpEUDVfeDAxUVdCV1kxSDJ0dEgxQXR2TGlZN2w1ZktyZXdVM3lham45OTBDV2RCUFRidnNSWGNDU1dfa053dHdvZjFLa3lLZnFodHM3SXA3TVXSAbwBQVVfeXFMTjZXS0VWVnlkWjF1aEJvRDdwN2FVcHc0MnI5VlJJb1U4a1lVeHR2TW8waTRudWVsZ0YwNTRlbWZ4X0QxMkF4b1Y4cjRsYnVfUlRCYnRnS193djNhVXdyblQ5aUh5UlNCSHRkb0ZtUjVzenVRdkp2YTlrT1k4cnEtZWczTkFIYUJVQVY3alUwdGRjU0RDMkdKUWcxd3BRT3I5V3hVREVyQzJlQjlhTDdqdjg1OHhHNDZrWi1GbGo?oc=5",
+      "category": "PANDEMIC",
+      "severity": 3,
+      "seen": "2026-12-05T13:07:14+00:00",
+      "domain": "Al Jazeera",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "‘Enough with the siege’: Gaza’s residents battle floodwaters and disease - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFFCTlU3RDdZWkt5bVFTN19jQVVHaldjV0pMWk5qR0tPMGNZb1V4ZEx6WEsxZktjNnpTdms2ZWR4UHpQVkROOE5RdHQwY05JMkg2b2ZScVVDQjZMWmdwUWRlWG8zd0ExVmh5dHB3S01KZk9hTU50MG85WUdPb205Z2xXLWV3U19CQ3lBUmlFNlJKV3FqcnFaeGJlYmNtVDgyNF9CaNIBqgFBVV95cUxQcmdVMS1ndHVnQl9nd2dqdjRZV2VtYjJuc2J3TjRSSTN6Rmh3a3ZmZ2ZTZkRpV2o2QU5VRjdiOXdZU1NGUVhHLUQ2N2o3RjdWV2lRbFpKZ1J2S0EyZFlKU2ZiM3dzZXoxd09rWEdBbkRtRGtHMEpTVmkzMnBPelU3NHE3MzVpZk84OTR4Y3hLUnNmSG5XWGVSaF9HOG9idmdzQUJZVE1TbEFkQQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-05T12:09:40+00:00",
+      "domain": "Al Jazeera",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Nuclear Power in the USA - World Nuclear Association",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdEw2eHFVOFRNQlBPTlc3dy1Lb0xRNkppdjYwRmthZjBoOVZBWFRBWWNyeS03Q25QcWh2YmZQVm1rVTF6RmpXc295TU93dUJmVkUtX2h3TU1lWVNpSFN5WXhOUzM1Z25uajNNMjJER3lpQVVBUUM1MmgxZHo1MU1wOHJNeUJBYWdqeTdYVGt4bkNSYlJZbVJGUlZB?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-03T08:00:00+00:00",
+      "domain": "World Nuclear Association",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes - NPR",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWFBkYnY1UUQwd21RVFE3ZW1yQ3N1NGFlT3g5VlMtczhXdW9kd2M1LXZYdXZmeEdkeElKa1hTeWFWSEIzSENzTk03RXJaWlNEZHpnbjRTMHhjdlIwOE8wNTQ5cE9kWDdHRnE5eWd2azhfeWhqZTFBdlFpOXRKZnhqMnFZVFQ5N3RROUptcTB1TkxEcVZQR3NtZ21pdU1ibld4S2tNV2M0cDcza19EbFQteGUyZTg?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-04T11:40:42+00:00",
+      "domain": "NPR",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "5 killed in spontaneous blast at Russian nuclear facility, officials say - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUlQ4TjFqYm9JTTdSZkJFenBlR0ctWnhBZDlQbklzX0pIbGpJbmNsWHZjYzJPcDJ2dHgzdWZQTTQ3Y2NEeWpKdjE1RVM1elRhRlh1cDFkVWZSR3ZrRmU0Wml4cG5WYTFNZG5nN0V1LUdZZ2p4LWlTT2VKakwxSUVpUXgxeHFraVE2blZ2VG9BNlRrSm8?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-04T22:55:08+00:00",
+      "domain": "The Washington Post",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Saudi Arabia says it destroyed ballistic missile launched by Iran-backed Houthis towards Riyadh region - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX3RJb2tCVlNMODVVQUZPemdsY0xPczZfcDNrNUpBSVpQNUUzYU5GbUFldlJFeDNaTlZSM0FOZTRudlFOS2hvR2s5SkJGTXdMQWxRendlRE1saDhvb296d0FhalN1b3ktS2dvS29uWUJOQTQxWVQ5Wno1UHVPSmU0OExIZVNPRFRPczBiUXkzUGliamdUUDFZMEYxV3Q3azJGS1hiOW5VckbSAa4BQVVfeXFMUE9NenRPdzhWejduUVc1MmZSQWtRaFhVelJmRmQtU01CcG1JZERQY3JFY3ljQ0pWYXJMWmlDTU43TG9WWG1vOHhMMWZvUlFaWE9SZVdjb3BPTUpPS295b1ZJTW03TDJBb1hrLUxRdXlIMGtfXzhoeXN0WHk2N1FVU205VWNvaFJwLXZvcEVDeS10ODkyZ1dSQjd5c1VFVHFjMVlLRmZTYTR6VkU5V0NB?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-05T14:09:31+00:00",
+      "domain": "CNBC",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says - AP News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWFlNMTZDUlVhU0RwS0NoVFhRaWt0VW12dXhfVk91ZHd4eE5xN2xkUFBiMU8tdFdzME4xRVkwMFp1M1E1bzM5aTBzOTJ4UHNUUW90bHM3YU52dDZ0Ympma2Rvc1l3Qk1LWjZLQUQ3UDI0MXU2b2FMa1g5M3VrTGYtOEx4TElzWUlfeFV1ak5kTGIyV0dQd280T2xROHVTUHo0MUk4MA?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-05T15:25:00+00:00",
+      "domain": "AP News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
       "title": "Ukraine war briefing: UK defence secretary backs calls for Nato help to protect Ukraine neighbours - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM0tTTldhRDg0ZVlyam9GbTdIVU5STFhqQ2J2NHFuX2RqOWtuSTNFTzdpVEZVQmx4bUVQWm5SV1JHVnRIRjNzNHNtYldhQWhxc3VnOXpMV1VDYzJvVUhqcGtFQzFZenlKS2trRG90M2FyRFFPWE02Z2RRdmJ5R2JnLW1VYXhnZTZiRGlqYWM2T1JpX25SSWV4dDlMQzRKYXROSjBmaFVmQ0c0ME5YNzhuN1V6ZlV0ZXNrUlpoZGZkRFRwM0xYcW5nVVI1VVY5Vlc3ZWhHNmpxOTRZbWs?oc=5",
       "category": "CONFLICT",
@@ -239,152 +309,22 @@
       "sourcecountry": ""
     },
     {
-      "title": "Secretary of War General Officer Announcements for December 2, 2026 - U.S. Department of War (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPajBvWEFWZm5PM0UzWUdsOXcxUEpYNHNzWS1QMmV6X0pSZjdybjN3ckxiLWt6Qktxd0YwWUpOY0lOem03UG9UWXZmdERoQU5ERnJOQk02ek1kTURBelJZWlExbHVtM21GUU1qV2w0R2lnbnVYcFJ1Q0RzNkpEeERkT1QyTGk5TGZUaTE0aGIycDA1bVJWRWl6VTZPVTdHYVgzajVKVjVJemNyZV9XYnN3Mmw1TERZeHJWaVNwU0ZYVWpjRlk?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-02T21:07:04+00:00",
-      "domain": "U.S. Department of War (.gov)",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Five dead at Russian nuclear arms research facility after ammunition explosion - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjRRZU9oOWdBVjluaUtFUjRKYWctR25lQ1R0SFp2bXVnbWhiRUNxd1Y5dlFSa05XbmxpSFZOVjNuWFp2TUludzJmQkVyY3IwSExxaWgxM2QwRUJZaGN5OUtNTDhBZmtWT0hlUWZsWmU1ZmQyR3ZkVGUwVm5ZNWhMblhnMmNlenBBRFRudW1jdUhYU05ZSEh5cEhhRWlRd09BMldxc2hjaFI3S3BveXJQZFh4NGQ0V2dDTkwtaw?oc=5",
+      "title": "Critics Call Michigan Data Center a “Trojan Horse” for Nuclear Research - Truthout",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcjNmOEV5c0pfY01IX1FMSUE5bVNjaUVlSW8ta1RtMHV3YmZXQkhYN1lkYi1yZ1Y4bU1IakljZ0JDZlVzTW01bk14dHhXaC1CSE43V0x5emZRSDh5RWdTTHRaX3oyMXVNSzdYY0paUzRLOHFrTWhNTThRU1lwODJxclczVUh6WUowUGY3WWdVVHdTcjVJWS1nYktRUDdPSC1FNHc?oc=5",
       "category": "NUCLEAR",
       "severity": 3,
-      "seen": "2026-12-04T14:59:19+00:00",
-      "domain": "Reuters",
+      "seen": "2026-12-05T14:42:42+00:00",
+      "domain": "Truthout",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWZ3SVNmQUljS2lrNW13ZDl5QndySWJMTWFqdzZHRlJmLWNxbkROSnA1My1YTlVma05rYlB1dVZUcmNoWWpYd2l2M2NldXo5azlzeGpOTHh5cDJYSTk2c2doZklBZ2h5ZExUcGl6ZHRBSW8yaGZrOXJLZDJwZzUwLUNsWkE5LVFqTmEwckR2VG91dkFaV0o3Z3gxVks3eEkwR1puOE1KZFVkQ25Cc2fSAbMBQVVfeXFMTTMzWEVwRElUdlk1Z1FyWlNPQW5ncEZ0dnNnLW1ielZHLXNlZjRWY1NQMkN0dDJsRS1oSlBaYjlnZnFNU2dob21hUWNZNi1nUDc3dUV2bjA1RHRqWHV5SHRLbnBjWHpXS21hM01Td1BHUzVuLVhqMlh0OFZSZERHUjVEMjdicUhMTVhFNUZmWU5uQXBvRHF5TUZZaktJeUpKTTFTSkRCTzNGU0F6YU5CV0haUms?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-05T07:17:20+00:00",
-      "domain": "Al Jazeera",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Fire at Russian nuclear research centre kills five, no wider risk reported - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3RTRjlyWjI5MkhxNGJENXJKWFB5VHpVQjFiVFNsM0hIaDM2NmZqMEJ4VTNOUmZpWEJYQWtsTDhTRm1uNWotSEpMR0VIVTY3ZExoV3pkOUJMdXBFZ0xKR3k3b1NCSHNKMl91NHpuT2w0Yzg0TmtYWGkzT3I0YVNVOVhEbmlFRUQ3VUVLMnBzdjBxSXdjTlFFX0xmYWU4b3NwQ3pmU0ZYdFbSAa4BQVVfeXFMTnlSRjZvOTdTaGR0UWhOSkV4WVM4VnhPSTVLUnkzNi05U1RiV3MzRnRzYVpVY2NvUU5uOFpYazdBSzdMcDhKOWNMSnp4NkoyVmR6cjlOdWNrMmh5NWFIdTBXNFhrU1pIYTRIUDU5NC1DOUhiVXRGSjk4bkQ5bDNoUXJSSHdnTVFvRmlaWXZKQnJYQmlzcUU3T0RnbUhQc2hLVG55UVk1d0dSeHFiZkdR?oc=5",
+      "title": "Launching Leningrad nuclear-powered icebreaker - Президент России",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjdm1YUzRzNmZYcTBiOXdDOURGNEpTbm9LN2FnV2RfWUtjXzRraTZlb1huUU1qaXA5MlR2Y2xKb2pScnJWVVJHeC1HMG5JQ3VGeWdfcTRFQVhiY0VW?oc=5",
       "category": "NUCLEAR",
       "severity": 3,
-      "seen": "2026-12-04T20:10:29+00:00",
-      "domain": "Al Jazeera",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Russian missile attack kills two, injures at least 11 in Kyiv, officials say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcEZ3QzkzZ1oyYUd3RExjUnJFYkk3RFR1WkR5M1IyclJRbUR2OHZRdFBTYUEyUFg0b3hTZkZfYndjTVFPbDhxZ2xvTGhDeTJud1Rmb0VnVlF1TTNZa2NESEJJQXBvODg1OHR4ZWVBeklhcnNkRUU1T0tibDNiR1hqME9wYWhIYWk4MEh0QU9IenQyR1dJT2lsMmJidzFkb3dZVi11U1ZfeE40TTlwSTAxXzhxNA?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-04T21:45:17+00:00",
-      "domain": "Reuters",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Banished in a Genocide, With Food as One of the Last Links to Home - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbXdacjRBaGNkTzVieFduNlN4MUVSQmFwR0VMYWU1RENXampsTjRmWTFsT1o2bzZFdjE5OXNzNkctV0FQNTdEVkZRdkFiYS05WVhibXhnSWY5cmlpdGFqMTRlbjVkZzAzS3dwUDlpVnRGSVoxbVVuMmpXSzVONXJlZ0lQNldvZXhC?oc=5",
-      "category": "GENOCIDE",
-      "severity": 3,
-      "seen": "2026-12-05T05:01:10+00:00",
-      "domain": "The New York Times",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "We Must Stop Funding Trump’s War in Iran - Time Magazine",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbnB6U1VBc0RQUjA2ejAyRWxpQ2c2amJjeUFjSEZtRVB6Yy1QRnUyam9sZVRFY0R5MjlJVVBLa2RuQ0d4Y0l3RmNEVzJaUUN2clJwNkp1RzVBWkJJNWdpUU1YMkdHVkI5Nmhpdlo2Wk5SUVBMQ3FmYmVvaWM2dVhwM0dIdw?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-03T23:16:05+00:00",
-      "domain": "Time Magazine",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcUw1cHVNQVRLTlRtUGtuelFvYXd1ZnNsT0FkeExXWTFCVllDUmdSa0VwY3RhRkZOejNvZUtQeUZqLXd0dkVrYi1ISVlHSF8zQ1E4RXNkM3NyLVgwZXBmWXJ0MTFJcV9zSWR0WS1IQ3c3bkJIQlQwTnVkQUV2VDU1WVhZQmp1UFhacFZ5REFmRFR6ekdiaHFkOUVZeEhfNXZHU1k3TGxRNXZtTkxCMGZpOVNjSlRFc185d3c?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-04T12:22:02+00:00",
-      "domain": "Reuters",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Sudan’s War Looms Over the Race to Lead the United Nations - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVTFxeGhXQ01mYUxtSE4tTHV5Q0lSRFNuSURSaUJPSjBGRDg3cldQR3hiNEk0LWFDbXdYQ0dIM0VIYUxSc1BnMFllUFFud2pzYmNybUJXMkN5Q2xrZkxNdkhpY2VTN3dROU56cHUwU1VDUDFka0VIcjNaS2NCWi1JZC1fTkkybVozZVZXOGRzQWt2OG8?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-05T05:01:18+00:00",
-      "domain": "The New York Times",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Deadly blast at Russian nuclear facility - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeHZGZVRyOFd1ZzNjdTF5a0IycUFTMmwtbWUtcDczUWdyazJHS24zTW1UVTBLSE5DTlBCQnkxaktQXzBGaG01OVVoc1ZxT3loTnFJODBBem5NZ1ZLZ011eXFyWjBhT1BVVlFJTGZ5b2xwcHR3bkFPam5HQTdNNklyU0cySkVsQWZKYWtOdHNraGxUbWJ0dWt1WEFkdnU?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-04T23:53:02+00:00",
-      "domain": "NBC News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "‘A flood without rain?’: A Nepal survivor on the ’tsunami’ that swept her home and livelihood away - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMlJVZkl5aFJ4bk9WV1ZGbDROYU1sNTU5aENGSmt1T2ZlX3RSSjZ0NnV3QTA1SHNGLXYzVGt4NEZ3bWZ1MzFLRk1EQVNIeGowUjlHbFc2Z0dfeGt6YUxqengyMjFRZUhKZFJzMURxR2x2bnVZOE5faXZ6THI1aTJqUTRWNElIVDFnM2tvMngxY1Q5V3UwSWc?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-05T08:00:00+00:00",
-      "domain": "The Guardian",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Second child in New York State dies from measles outbreak - WSTM",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdE5jdjkxR2JKSkF3NTNBMXQxR1BNdTVzNFkwZUZ2N19DV09tdkM3UXdIZ1pFNG9fdFB2ZzVuX1hlRnlSVmhCcU5PbkNZbzg5VkFRbWdEbnJXS2lnQUM5eXNpWjhxZndkYTViNHZGUTVTNW4tcXZjTGR0WnhBMmFjSEVDeG50aHBDRjBOU3UtRlpVano3U3c?oc=5",
-      "category": "PANDEMIC",
-      "severity": 2,
-      "seen": "2026-12-05T05:16:42+00:00",
-      "domain": "WSTM",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Floodwaters Hit ‘Like a Tsunami.’ Now Hundreds of Animals Are Dead. - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdTMyTkxXMm85OTZJb2tYLUd1QUpUZWVHTkVpMEVicDJPdkhILUVGTVRiWm9IZjNtak5wY2ZlWG1NbS02ZVEyTzYxTXNabUVIOTdyQkdlMldEUGZ4NGJfaG93bExVbFBUd0hnS0JrYmdET2ZKazNhLWRyNHc3dWJMbXBqLTU?oc=5",
-      "category": "DISASTER",
-      "severity": 3,
-      "seen": "2026-12-04T15:14:00+00:00",
-      "domain": "The New York Times",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Magnitude 3.5 earthquake near Hamilton City prompts 110 felt reports - KRCR",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZllqV1VianRHVG9tUENEQy1RMS1Bci1uYkRrYW5yLW5SdGxUclNIeTRkRHFheUQ5UWhhYmtBTXFnTkVZRnNaQ0thelg3dldxRVdfMmdUb3VYX0dHQm11YmdNbXpNcFFVcjlJUXZ5eGhKcUFEZktoYzR4ajdtcVRZNUhrMWVxMmJxelI4Yjdaa2ZEcnMtNXRSWm9wQVE3QQ?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-05T05:54:26+00:00",
-      "domain": "KRCR",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "What we know about deadly accident at Russian nuclear centre - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85RERoTUEwMkp2aFB3Y3BnbEZhTHVEQVNyb3hsSHdlc3BYRnZlOHJlTEdreUFweFJUVmViaUgxOHhEY3NPaVk5UjRpbGhTN0pUM3hKSkI3TUI?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-04T14:19:25+00:00",
-      "domain": "BBC",
+      "seen": "2026-12-05T16:52:06+00:00",
+      "domain": "Президент России",
       "language": "English",
       "sourcecountry": ""
     },
@@ -399,12 +339,72 @@
       "sourcecountry": ""
     },
     {
-      "title": "‘A Powder Keg’: New Mexico Orders Urgent Nuclear Cleanup at Los Alamos - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTEpOc1dtYVZkRGJFcGpNb0JFTi1QTWZJbHRQVXYzRUg4dElhT21pUlNqLTlteTJHZS1KXzkyVkplc3VoM0g5dnlkU3hqdDlXOUswdDRzTFBlMEh0RXF4RkZ0b1cxbFpkWF9zZVVuUUMzVVFKNGNpMVVkcTRDR3d2VEdCcHhzdG9zdS1TSXlNdll6UUIxRnJpRGNhTQ?oc=5",
+      "title": "Explosion at Russian Nuclear-Research Facility Kills Five - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRnFuNklsWmprbTRlQ1NEWHAtanU3UE81ZWtKWVNfeHNaZzBfN1MzckJKenQ4eF92WC1HRXhSMFpxZG5KaHVUdjJGYXlJam9HQW9senVlX0FCYzhWRHlkS3kwbnN4MWVjc3hDNkRYamxZVy1EdTdlbHVDekdYT1BfS3hoVDVFMzVsR2tEVkFzQzhVdmduSFRlTmc4V2tBU1pj?oc=5",
       "category": "NUCLEAR",
       "severity": 3,
-      "seen": "2026-12-04T23:27:37+00:00",
-      "domain": "The New York Times",
+      "seen": "2026-12-04T17:43:00+00:00",
+      "domain": "WSJ",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWNyQUxIU0VpSHM5V0d2dGV6Ry1ELVhGeXRiQmhhenBVNko4Q3F6bGJuNFZOVmp5OE1UUWRmcDk1dFRwZDktVDVYTTFzOEVnT2V2N1JLaGtkclFEV195LU13a3NYcldyY3NXVFNUSkoxb0pEZmFmNHpGMG1Fa2FEYURFaUdUcnFuX3NtbldLS2JEcmRCejhIS2pTWmgyeTBlLVlwX3pNei1WeDFZMmxUREEzQ0VlbG9pVFpxam1R?oc=5",
+      "category": "CONFLICT",
+      "severity": 1,
+      "seen": "2026-12-04T18:00:37+00:00",
+      "domain": "Reuters",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "The bizarre US plan to build a giant nuclear missile base within Greenland's ice sheet - BBC",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYkVLTzFfY1p6QUVHZnlBWEN4dTRiNGRldnpNb19EcXFnN0ktZm9jT2JnZG54bnEwbUZMaUN4dTdtTGQtUy0tQzNleGZuamh4cldsdWF2ZUF2Q0ZvM1pvaHVNX0x0Zk1VNnMwdEE0ZDBFYVZGOWtHUG1EMjM1bkZYcERETnhORmZmY3paczJ5Nzh1VXF6dDV5TlgxU2tDckFXVEo3OEdfSmtqOUZ4MWdNNm91OWRfQW05Wk9ITzB4TQ?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-05T10:00:00+00:00",
+      "domain": "BBC",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Magnitude 3.3 Earthquake Hits Near Manhattan Beach a Week After 5.0 Quake - GV Wire",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOTFmZno1OWZQd1RzeHlMekRuX2ppTGFNcjNzcE5jNnpBQm9iMjZObUN6cldibm9SQV9ZajVFMVRLWjNCWWs3ZVZXNFRYRU83dE5BZ0dqaWdmU1J0MG1yQ2ZiLXdCczBMdExpUTU3dFNHYm90LXNMLVQ3Z3V0WGJaV1ZNT1lOLVgzUEsyZHpCZllvWl9rNk5ZZWVvU0dQNlkwdVVmYWs5RQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-05T16:28:44+00:00",
+      "domain": "GV Wire",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Magnitude 3.3 earthquake rattles Manhattan Beach as aftershock swarm continues - FOX 11 Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOXlXaWU2RkJYUzBwakhyYXNyS3JBVlpxYW9aNWtaVl81TThrd1l2SzNBQ0VXWWZoTVRGWGpjUlowTVFUQjZvSWlMQlFicEhmeHczQjZBdUZpRlVpbFVhTXA4Wlh6ZlVmMVJteE5qeFdLelhkVnZOZi1CalhMbVhYd3kwU2l6U2NfRXBXbQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-05T16:11:57+00:00",
+      "domain": "FOX 11 Los Angeles",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "US F-16 crashes near Strait of Hormuz; Pentagon said to suspect Iran downed it with missile - The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdUtKQzJDWjEzSTJPTFdxVU9kdXhzSzZnZlFPNXdfVk1pQ0xxVFZ4cF9FNm5wbE94WmFEd3Bna2k1MnNmSEw4YW5zUVpadXZuU3lEZWwzQW1uUkJCc1VJTG90VGhNdjhVdkZRZ2xieUdSbHY0ZTFYQWNHZEN5TlpkQzM4WnB5RFRObGNLM21mejB0bEhMQjNiVjRRaTVrMnN6c0Rsc0VlMHBZb18yWWFjMXZqTlI4djhRd0E4aV930gHDAUFVX3lxTFBYNjNkM0dOb2ZDRTNxZkVTQ2dvcnczWlp0NmI4MVlWWU9nNEpQUlEya3UydmlLd3lsYlg3ejl3UUxYNjV1TktnLUhvdktrc2pCTThHQlhmMTlpWUdRM2lvbENBeXNtYlhNbm9rQWdMekg1WHF1ZXdLRlM3VkI5cVo0UnhWZThrVkJaU1RoNnN1VGFJLVZyYUItTkZ0aWtFRzRaQWxDMGx2V1NHTV83RndfUmtYZm44MldGQ0E2ZS1EVDRxbw?oc=5",
+      "category": "CONFLICT",
+      "severity": 1,
+      "seen": "2026-12-05T13:47:08+00:00",
+      "domain": "The Times of Israel",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Why Israel Matters in America’s Artificial Intelligence Competition with China - Middle East Forum",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY0lxZ2xlaloyS2J2Rzhkek11YXZ5YkRyN0NYaVV4MTBNVjMzbU5FVnp3bWpHVHBsRTg4MjVVeWNFTlhLU1NwcTh5MzV4UkVWUjNkLUZOV09xejZVNEVCWUVTY1dzTm1teXRoQVk3UDVlWHozVmxBQmtrSDN3WnkzdWpEVmgtajFUc1czTVZpbmxBel8zWURpUGVwRWZWVWotUjl5SkFBelVxS1pPbVpuTVY1b3g?oc=5",
+      "category": "AI",
+      "severity": 2,
+      "seen": "2026-12-05T15:02:57+00:00",
+      "domain": "Middle East Forum",
       "language": "English",
       "sourcecountry": ""
     }
