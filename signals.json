@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T00:06:00.113648+00:00",
+  "fetched_at": "2026-12-06T07:35:05.188946+00:00",
   "source": "Google News RSS + LRT English",
   "query": "(war OR invasion OR ceasefire OR nuclear OR missile OR \"terror attack\" OR pandemic OR outbreak OR bioweapon OR genocide OR earthquake OR tsunami OR wildfire OR flood OR \"artificial intelligence\") when:1d",
   "source_status": {
@@ -69,22 +69,42 @@
       "sourcecountry": "LT"
     },
     {
-      "title": "3.3-magnitude earthquake, aftershocks rattle the Manhattan Beach area - NBC Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY0pNaW1hWFhCZ3VQSy1UVDV3VWswU3pGVzh4YkpFZG5BTkVtMkVCazlnZVNqQThfR0dma1NpYWQyYndPejYteDFsbUw3dXBnQURHM2s0YkFjRmJGOXBVWUZaMGlYZmhyZFQ4V2V0b2M1QTdiUW9wSFNSZVlVZGVVcjAxWnFCY25KLTcxOFRJRm80RzdR0gGcAUFVX3lxTE1vTlFEd2JXTUtVNmhFSENycFpRUk1pT3dfOTJKQVBKY3FYUThOeUs4MWU5am1kQUZSeUJHNVlCdGFPYXVEci01aldWYjQ4bks2RXgxVmgteHNIUkJfWUpmR01qMFFsSnV0Z1d2RVNvSnhhNVZRWUFOS0pIVzZ4MFEyckhhbHlrY2Z5UENLaGwzSXM3NXBYeUpoak5QZA?oc=5",
-      "category": "DISASTER",
+      "title": "The Honorable Pete Hegseth, Secretary of War, Remarks to the Reagan National Defense Forum - U.S. Department of War (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcmRZY0lFOVJCV21SV2t2MTFTbk1uV3dNamJXQWlRdjk1b01HMklWVTk3aC1jT3d6OEttYkdWZ0xzYlJOTzl5Yy02NkdRZ21XSndxclNtMDhqck5kV3lqRHppOWZvNWxrdXJWT1NISk1oWWVtc2hNdFdPOHZTb2xLb1R5NTNqQWI1bVYtSTk3YVZFamc4dHpOZTNKMEtFVHpWVWZJZ1JwVklBTTRUUHJlRmZKVERYb3Q0bWlmdjZfSnhiazVhUlVQQXdTM3lQTlNtajM4?oc=5",
+      "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-05T16:57:10+00:00",
-      "domain": "NBC Los Angeles",
+      "seen": "2026-12-06T02:33:41+00:00",
+      "domain": "U.S. Department of War (.gov)",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "3.3 magnitude earthquake strikes off Manhattan Beach coast 1 week after 5.0 quake - ABC7 Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYXVsUkxfT1RTY3lkeHk2ZU1DX1RUTDNQNEhzRkp5U2oxSlNqYkYxMHd0NXMyR0hoWTltN3FSR29rYmt5TG9mY0ZDTEhKTFFyV0pfOXIzbmxlM0lUTmR2NER4M3VfRmpEYzJITmpUSzRja3lsU3F4R09BT0ZuNTA2ZGxyV3JWWldzVmQ5RHRvMm9SMXJQZjJSTHNZRTZYTkM5Nl92ejktaVLSAa4BQVVfeXFMT1BzbDJMNGM3cmJJUjh6ejY5WlVzLXpTZUppU2FpbkM1X3VGeDBlVGpMdXpSVUpvaVBVNVZ2SDllLW1SZHlQeWNWYzBIQnpjeFRXMTdzb3ZUWlVjYUdzUDBxMGU5QjREbE1qcG53Si05MmhQVFh6SFZRbTFHVVhHcWZ4djhYZmVRUDkycEJlZ0ZaMnByWjBQbmdubHhJbllsU01FNkNERm5xTVRiLWdR?oc=5",
+      "title": "Hegseth, shadowed by Iran war, tones down his trademark bravado - Politico",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY2xZZWZlVGcyRGFVTTBKQ1IzZUtPTlFqbktocVJ2U1hPN3Fqc3Npcm5JZkZCbHk4ZGxrUU9WVjdhOHFDMG1lMThPZVRtbTBHZi04cFpmOFJodXAwV3hUbklBMWNVU01rUUJhVVFMcU1RS0k3Vy1IekNBTlNCcGZsSXRDZw?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-05T22:30:00+00:00",
+      "domain": "Politico",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Russian Offensive Campaign Assessment, December 5, 2026 - Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVVjY0dvX0pyVXA0M2tIVnY4c2hNU1pnbFR2RGZnendZODc2NmZaTmVpSVYwaF9qcVByelF2T1VCWTFRc3JxeXFlYmphOHRxYVhTQW9WTEpLXzBOd25GckNRUXJReXEwQTVVbm1IcmZxWlh1N3dHNTRoclM1U1owSW13dnFIMllzRjlUdEh4bko3Z2VrVXl0YlZNZ1NoN2o4aWt0SVRoM2c3aE0?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-06T04:58:35+00:00",
+      "domain": "Institute for the Study of War",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Preliminary 3.3-magnitude earthquake recorded near Manhattan Beach - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMzZtMk12V1ZzTEhWQWdqTGg3ZVg2UGVNYlN1eDJVS3BqaFZTempGSExDbkd5dUV0aEN4Q1BzQmVWOFVqOHNaZ2YtTUVGWEZsTF9UN1J5MGVOdGpfYlZFMTZKeGlaQjVJUGZXaWNEWWVwUlFxQUNwNUF5bmk1dmhqX2ZHcEc?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-05T16:03:34+00:00",
-      "domain": "ABC7 Los Angeles",
+      "seen": "2026-12-05T15:37:51+00:00",
+      "domain": "CBS News",
       "language": "English",
       "sourcecountry": ""
     },
@@ -99,11 +119,71 @@
       "sourcecountry": ""
     },
     {
-      "title": "Assistant Secretary of War for Indo-Pacific Security Affairs John Noh to Travel to Japan - U.S. Department of War (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdURiTG5jcUNralNUUXhCUjhUSnJtWUxydzcyWmx2ZVctejRYSVg4eDBZSGprMVY0bEt6UjVOcS1sVmM0N3dsTGxGb3NFb1VLN3YyU3EyMXcyMkFTQUVNeHZzZEJtS3daWmJZS2NJN05SUWZYRktVeVB4UEZoalAxMXVTclJ4UFh0Q3Q0QmtvRlFYSEk1T3NsMDlWUTlzUWptelZWaEw2eUs1YUtZMDFCaEpGNnVSYWpYRGduSHJDWjRHeXRxMUN0MHdkZl8tY3FDNFJjVEt0M0o?oc=5",
+      "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-05T20:45:55+00:00",
+      "seen": "2026-12-06T02:08:10+00:00",
+      "domain": "Reuters",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVVRHcVhLWFJNQ1hHendDMW5uTzBzMm9lbllMQmhfWnhVdGZNTkNFUlVyMlNhZkhQTzFkTU9WeHJqdXNhRllBaUx3VjBPUDk2Q20wSExFM0xGLVRiMV81Y3RZdWlxUE5rTmVoVDI4TEdNRnVIV3lieFBxcUpRa3l5Q2w2SDY4QUJxNXFqbjk4T3VaRGF2bF95RWFaV0toaWtIRzREUWJSaXdIOGhKWVc1Z9IBtgFBVV95cUxQbHFHeTRkTjY3cXRMSUE3Q1ExT1RJR3lJV09wR19jaDJ3dngza2NSb1VEQ19xVE1FLWNpdVJnanRjMHFIQUY3RldMLVVhTDc5UHFObEdGQlpnc0VfOWJOb29XdzVvNU44Mk9mNEdCMVh5MFZucDlWM3k3Z1BmVERYbUJBT3NWdlM1V3AwYWg2WklTX1pTSGQ2SEoyZC1KRU8xb3JydUFud3NpaGNFMkNKUWNLSnhiZw?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-05T22:14:37+00:00",
+      "domain": "ABC News - Breaking News, Latest News and Videos",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Ukraine: Recent attacks by Russia could amount to war crimes, EU says - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT0l4TFFqTUxSYUZjVUpqdXlyaVBTYTQ0ZUFLaU9Ub1FtWVpvUGNWSkVEUEQ1a2ozZzNwV2QxSlJIZXhhZ0hCT2JkZ2J5Q2NQRzBLNnk5M2wyWlJLaHdJd2FWSHcxVXZfTHNLQTBRYUg2aWI0UDFRWERXMVJ6aG1kOWRnWGxDNEp2TDY1M0lwbnpwb2FDRDhjWkRSSDFLaVQ0Zk5tY0h3?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-05T17:37:04+00:00",
+      "domain": "DW.com",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Swept away in an instant: Flash-flood, mudslide deaths highlight El Niño dangers ahead - Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaVFfWENuMVVwSkZrUzI0eXJ6SHFlNTFWaVA0MjYxajE3YTRfNEI2Y3ZmZ01UdERYRTRkRkRONDA1cnRSOFU2TFVqTUtaU0VESXJHbVlDcm9DVTJMZEIwc09CMzRtcXN6ODhGajFoVkVLQ3F0QTU1RV9mWGV2dDlGMTFmMWhpTVU?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-05T11:00:00+00:00",
+      "domain": "Los Angeles Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Indiana reports state’s first measles-related death amid ongoing outbreak - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFRKUFZlQktld2tCZHVHRHdLUnNRTVpXVGdPTXM1MS12ckxkcGRYVUZrOGNaZHhJRm9FQ0RHczNXRTlEYjg5Z3NHeTFQNnBwZFBOQ0FETGFoYkI3VzBkNS1sdE1lRGRZVndqZ3o5UHpfX2FBMGlDNl9SX0JweEtPMlVrcmNBNHF0U09vcw?oc=5",
+      "category": "PANDEMIC",
+      "severity": 2,
+      "seen": "2026-12-05T18:58:00+00:00",
+      "domain": "The Guardian",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "The 17th Ebola virus disease outbreak continues to rage in the Democratic Republic of Congo - Outbreak News Today",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb202bEdRTWlQcmxNVEhIVjhIZVUtdWdJbXN3WUxlZkpWOU5oNlhzUWVneUtsOTdLTnJ4UndRNUhBU3c3RUc2ajJLZWg5aFJQQ0pLUlROa2xHOFU4QTBaeWVrMXBjY2V1Vk1NN2VpeVd3Z29admwzeTlfVXhMTnhUTEtiMW4?oc=5",
+      "category": "PANDEMIC",
+      "severity": 2,
+      "seen": "2026-12-05T23:15:31+00:00",
+      "domain": "Outbreak News Today",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "At Defense Forum, Hegseth Outlines War Department Initiatives - U.S. Department of War (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT1k1amhVMXhaVHlTUzlXRktBaUcwQm9xTExuNTlGNzJmVzByd1VjZkpaNjNxVkJvdnh6UHp2dHdFaTBrbnEtWGZ5S1hZWlpfbl9MMXFNcG5rSi1vYTQzWTB3WktyZmpKQkhfOXNLQjV2Nm5yempGWGlwMXJfOWI4WEhzRl9oQkdEWTlrSDRTby1IaGtSZ3AtUTZuaGt6Y1FiM25lWm0xeGxKMXVxcWNTNzIwc195QmV2QUY1UXdhYlU?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-06T02:07:56+00:00",
       "domain": "U.S. Department of War (.gov)",
       "language": "English",
       "sourcecountry": ""
@@ -119,132 +199,42 @@
       "sourcecountry": ""
     },
     {
-      "title": "Preliminary 3.3-magnitude earthquake recorded near Manhattan Beach - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMzZtMk12V1ZzTEhWQWdqTGg3ZVg2UGVNYlN1eDJVS3BqaFZTempGSExDbkd5dUV0aEN4Q1BzQmVWOFVqOHNaZ2YtTUVGWEZsTF9UN1J5MGVOdGpfYlZFMTZKeGlaQjVJUGZXaWNEWWVwUlFxQUNwNUF5bmk1dmhqX2ZHcEc?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-05T15:37:51+00:00",
-      "domain": "CBS News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Hegseth, shadowed by Iran war, tones down his trademark bravado - Politico",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY2xZZWZlVGcyRGFVTTBKQ1IzZUtPTlFqbktocVJ2U1hPN3Fqc3Npcm5JZkZCbHk4ZGxrUU9WVjdhOHFDMG1lMThPZVRtbTBHZi04cFpmOFJodXAwV3hUbklBMWNVU01rUUJhVVFMcU1RS0k3Vy1IekNBTlNCcGZsSXRDZw?oc=5",
+      "title": "Iran Update, December 5, 2026 - Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdjE5OFFvT2MyWWZSQndUWUpyOC1sOFB1V1JJVkZhRjV3TUpIMVhpTzF5d2hjOVBScWUzUEExV0pwbjNNUnFrSnkyZXZPQTVkeVo1M3p2MW1WSUdrWEJsVTRzVVMyUUFEZHhud2JQSXdVMWpNcG43SDhrVm9sOENFTG40cHA?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-05T22:30:00+00:00",
-      "domain": "Politico",
+      "seen": "2026-12-05T22:23:35+00:00",
+      "domain": "Institute for the Study of War",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Indiana reports state’s first measles-related death amid ongoing outbreak - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFRKUFZlQktld2tCZHVHRHdLUnNRTVpXVGdPTXM1MS12ckxkcGRYVUZrOGNaZHhJRm9FQ0RHczNXRTlEYjg5Z3NHeTFQNnBwZFBOQ0FETGFoYkI3VzBkNS1sdE1lRGRZVndqZ3o5UHpfX2FBMGlDNl9SX0JweEtPMlVrcmNBNHF0U09vcw?oc=5",
-      "category": "PANDEMIC",
+      "title": "Ukraine war briefing: UK defence secretary backs calls for Nato help to protect Ukraine neighbours - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM0tTTldhRDg0ZVlyam9GbTdIVU5STFhqQ2J2NHFuX2RqOWtuSTNFTzdpVEZVQmx4bUVQWm5SV1JHVnRIRjNzNHNtYldhQWhxc3VnOXpMV1VDYzJvVUhqcGtFQzFZenlKS2trRG90M2FyRFFPWE02Z2RRdmJ5R2JnLW1VYXhnZTZiRGlqYWM2T1JpX25SSWV4dDlMQzRKYXROSjBmaFVmQ0c0ME5YNzhuN1V6ZlV0ZXNrUlpoZGZkRFRwM0xYcW5nVVI1VVY5Vlc3ZWhHNmpxOTRZbWs?oc=5",
+      "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-05T18:58:00+00:00",
+      "seen": "2026-12-06T00:32:00+00:00",
       "domain": "The Guardian",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Ukraine: Recent attacks by Russia could amount to war crimes, EU says - DW.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT0l4TFFqTUxSYUZjVUpqdXlyaVBTYTQ0ZUFLaU9Ub1FtWVpvUGNWSkVEUEQ1a2ozZzNwV2QxSlJIZXhhZ0hCT2JkZ2J5Q2NQRzBLNnk5M2wyWlJLaHdJd2FWSHcxVXZfTHNLQTBRYUg2aWI0UDFRWERXMVJ6aG1kOWRnWGxDNEp2TDY1M0lwbnpwb2FDRDhjWkRSSDFLaVQ0Zk5tY0h3?oc=5",
+      "title": "Assistant Secretary of War for Indo-Pacific Security Affairs John Noh to Travel to Japan - U.S. Department of War (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdURiTG5jcUNralNUUXhCUjhUSnJtWUxydzcyWmx2ZVctejRYSVg4eDBZSGprMVY0bEt6UjVOcS1sVmM0N3dsTGxGb3NFb1VLN3YyU3EyMXcyMkFTQUVNeHZzZEJtS3daWmJZS2NJN05SUWZYRktVeVB4UEZoalAxMXVTclJ4UFh0Q3Q0QmtvRlFYSEk1T3NsMDlWUTlzUWptelZWaEw2eUs1YUtZMDFCaEpGNnVSYWpYRGduSHJDWjRHeXRxMUN0MHdkZl8tY3FDNFJjVEt0M0o?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-05T16:32:14+00:00",
-      "domain": "DW.com",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Magnitude 2.3 earthquake near Clovis on Friday night, USGS says - Fresno Bee",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZU2tFZDRBNWlEYVF2VXdXNzlVenlZdFVlNHFiZjhXY3E1SmpVNG15LU1CSnZaQWUxMHNKRkwtNVZEYlJpUklreXZjM3lPUVdrdE9veFduOTRtT0R3N0hDbTh2bll4TTJxZ3fSAWpBVV95cUxQR0pHbW9jQTBKUDAxZ0ZFV09JWFZPVzlKWl9PNHU5bUtvQXJQb2Y4N3Z0RUxFNXlSaktiTUVPWEt6YXhVUk5aZW1oMEd0anQ5SVQtRGo3VUdZVDhhOHpaMktiSUtHREJyX0V3?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-05T18:45:59+00:00",
-      "domain": "Fresno Bee",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Swept away in an instant: Flash-flood, mudslide deaths highlight El Niño dangers ahead - Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaVFfWENuMVVwSkZrUzI0eXJ6SHFlNTFWaVA0MjYxajE3YTRfNEI2Y3ZmZ01UdERYRTRkRkRONDA1cnRSOFU2TFVqTUtaU0VESXJHbVlDcm9DVTJMZEIwc09CMzRtcXN6ODhGajFoVkVLQ3F0QTU1RV9mWGV2dDlGMTFmMWhpTVU?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-05T11:00:00+00:00",
-      "domain": "Los Angeles Times",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Blast at Russian nuclear site raises an old question: When can you trust the Kremlin? - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTkyRkJXUU5kUm5tMVBSV000M1BMdXV5WEdfSlJmcTA2UVVjZGp6V3hLYWNCMWlOZm1odmhUbWV2aVFmbXI4Ny04Z2l6VGFiUnBWSERRaFE4eFoxMHp0Ty1PcGV4bnhaVWJxSU1SMXNyU2txTEh4QUVNdGFXOTEtbV9HNURuMzFJS205T2JCUURFRHZxekNFVVR1NUhrWnFQZllPSjBIdkVUcDQ?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-05T15:27:59+00:00",
-      "domain": "NBC News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVVRHcVhLWFJNQ1hHendDMW5uTzBzMm9lbllMQmhfWnhVdGZNTkNFUlVyMlNhZkhQTzFkTU9WeHJqdXNhRllBaUx3VjBPUDk2Q20wSExFM0xGLVRiMV81Y3RZdWlxUE5rTmVoVDI4TEdNRnVIV3lieFBxcUpRa3l5Q2w2SDY4QUJxNXFqbjk4T3VaRGF2bF95RWFaV0toaWtIRzREUWJSaXdIOGhKWVc1Z9IBtgFBVV95cUxQbHFHeTRkTjY3cXRMSUE3Q1ExT1RJR3lJV09wR19jaDJ3dngza2NSb1VEQ19xVE1FLWNpdVJnanRjMHFIQUY3RldMLVVhTDc5UHFObEdGQlpnc0VfOWJOb29XdzVvNU44Mk9mNEdCMVh5MFZucDlWM3k3Z1BmVERYbUJBT3NWdlM1V3AwYWg2WklTX1pTSGQ2SEoyZC1KRU8xb3JydUFud3NpaGNFMkNKUWNLSnhiZw?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-05T21:17:43+00:00",
-      "domain": "ABC News - Breaking News, Latest News and Videos",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Two earthquakes hit near Manhattan Beach within two hours - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbWVKLTVqLWZtZXFMbzV2R0p6QmI1eDAzQlRZODBnUGFsR2FER1RmemF2aHk0QURFaE9iTjNaNlZpNk5lRXktZklnUFAxOHRwVGg3UVRoOUFib3hmdmpHZkFyMXdPRDZKUDUyUHhqZFZ4MDVWZUIwSlVMU1dPQ3UxZWc4M3JWVUplOTBwTEptN2pFNk1GNm12d0NjVldCazFncGg4LURJQ0JVZk90RllSaldXS25LRWJjSUNaNTBHYWwwTGZWQkFEcVhWQ2RRbmd6d1BrRXR5TWpqRHBsb3BmMHJB?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-05T18:08:00+00:00",
-      "domain": "USA Today",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration - AP News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBqZlE4X3NiczBtTGx0TzctUDZaekZsY3JOVHh3VG0wNGltNFhWMkhxSFlNeXNidkxpaV9RNmtkaFZXZGVZdjAwdGdXQ3lSblY1TEFPUGh5am9MVjh2UjMycUJtU3F1dTE5SXlvRjlxM0hsUTZ6LXh0NS10alVlc1lkd2xBNmdEdWYwalJGblY0eGlQaUpUWWVR?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-05T19:22:00+00:00",
-      "domain": "AP News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Earthquake rattles Southern California Saturday morning - New York Post",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaGFReTVXbzNoTE4wOXlrc1hJZmc0THZURXhwc0VDOTZDLWFILXhHNzczTlhsc21hWS12dGVpU0IxZmNqZk9La2VVR1U4TDhudF96dlhrenc5NFZGTk9OdDZzLWMtcU5VOVhDX1VQV3hpSlNlNjl3NWpSSnItNXlqN2lqT1Vja0FNaTV2a2NSbjBaMmlJZGFqUloyR3A0UzZVR0NDcEFkcnB2TTJNMmt6VUtCdG9vR0Nsb3NncWNmR3gzLWhLWHc?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-05T15:40:00+00:00",
-      "domain": "New York Post",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUJnUVFXQzBoZGMyOHNxc2d1akVnV05RZnRQcGxKelZhT2tWdTYxQndUaXRkVDlTMUNKdnVUUGJFRFVVU0JkdnFlOFhfVkI3V19lRktWSHlhSTJfS1daX1M2QkI1NXo1VWp3RzRobUVJWVVHaGJGdVlPRmFJSlZZbEdPT25nUEdF?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-05T03:11:56+00:00",
-      "domain": "The New York Times",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Trump Highlights Military Successes During Defense Forum - U.S. Department of War (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTE5Yb09qQTg5WFJSRXR2SUJzRVM5NkFiaG5FWjVLMGgzb0tlbXRvQ0VmbUw1U24tYWhxU1EwWDNPWWxMSFFqbjVQLU4yNGgyVHZNUm5uQ0lEQ2NRZmh4amt5NDdJdGJTWkIyOFdaRmhqMlVDWU4yTU9RNkdaZ2szMFlzdzhMbUlBb1ExcXhhOU5MME5SZFNWYjRBenBVZTVpM2x6SVVWVUw2MVo4eVhJRURqLUgyV1NoLUU0?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-05T04:43:39+00:00",
+      "seen": "2026-12-05T20:45:55+00:00",
       "domain": "U.S. Department of War (.gov)",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN0I5dlppM2F5dkxCSi1BWkc2eE1INzFPTVk0a1NsdWhUNnktQk42aEgxU05VSUk2ZlZaU2NmVHdyZUo0dFdTUkRBZ2w3SWQyZUdpRFdmMWluRWR6eVBnMGFvVkRfOWx3dHBFSjNYVmI1NTFzV0k4WFIxRWNXRTFQSXZTd1o0Q3o4dXFCTWVMU2dYSzRodDJnUmdFMHltRmhpUlVjODdRdExadTNpblQ3eNIBtgFBVV95cUxPdVpvSGRUVEI0YnRQbXdJOGFMNHcyNmJlMjQwbGphRkdlbzdjQkhlcnRIaTdwTkRxNTJ2U3JoR2hNVzkybTNyLS01VE5LQ1hXYmFuWlBKeDBGUmhnZmJ1Y2pGUE9LSXk1QUdGOFhma0Z3bUdDcXlkRmQxc21KYzhxMUdzbTBLVFJ5TVFoS1p3dlI0NUl3Zjd1MmpiSzFnNW10LS0wNWZ2ZXdER3R4T2Z2X1pDYUdFdw?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-05T15:33:38+00:00",
+      "domain": "Al Jazeera",
       "language": "English",
       "sourcecountry": ""
     },
@@ -259,42 +249,52 @@
       "sourcecountry": ""
     },
     {
-      "title": "Heavy rainfall expected Sunday, Flood Watch issued - WHAS11",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQZWRQQjYyYXpZUzhsRzltX2tvQ0Z4MzFQLUh5NDNoQnloOGZ1S0d4Z1hxUW52aFg2TnZzX1JPeTZUQk9iMVVyLU9jZ2czbUlCbm5xSVMyRnFXV1g2cm1UMjcwUTlqUW02X09QUzR0Y2ZoRjlTSnBfa2IxR3B0LVZTM3RfVUVMazBvcDNYaUhQbDlMZnpkVHZOSUlQVjVvNWdHNWNlVGZGRTJScW5DTTV5RldwSXNoQ01JbkZpblVJd2E5NEJobnh6MkVHdi1LZTJ1TGlZQ190ZUh3U1cwWUNzRTZBOTVMWDN5OHFRWHVPNXI3Ri1ZX0JRX0V4MWgyaG9IOFdkbHpDQlNBZw?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-05T21:52:00+00:00",
-      "domain": "WHAS11",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Doha Forum 2026: Iran says US failed to achieve its war aims - Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbTJjOTdyc2c3WFlTUHVBU1VQX2N5OWdZN3o2U2NhaURadUVnNWpCOUZuY3pSTjBtS1pNeWhGTTJhTU82MGF1R3h1d3NGNUVNNEhEMU02RnpOMUxXYkdqaFA4cUN5ZE9id3JCWWhEMjBOcHdQZW5sLW1GbzRwQUJGTDU1dnFUN0tXMEp6MlFwdVQ2WkFRVzNhcjItbUlYZ2JXUlZ6ajV0ZmQxejVQRTg5QVdZV0pSYUsxQ3c?oc=5",
+      "title": "Trump Highlights Military Successes During Defense Forum - U.S. Department of War (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTE5Yb09qQTg5WFJSRXR2SUJzRVM5NkFiaG5FWjVLMGgzb0tlbXRvQ0VmbUw1U24tYWhxU1EwWDNPWWxMSFFqbjVQLU4yNGgyVHZNUm5uQ0lEQ2NRZmh4amt5NDdJdGJTWkIyOFdaRmhqMlVDWU4yTU9RNkdaZ2szMFlzdzhMbUlBb1ExcXhhOU5MME5SZFNWYjRBenBVZTVpM2x6SVVWVUw2MVo4eVhJRURqLUgyV1NoLUU0?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-05T17:55:21+00:00",
-      "domain": "Euronews.com",
+      "seen": "2026-12-05T04:43:39+00:00",
+      "domain": "U.S. Department of War (.gov)",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "The 17th Ebola virus disease outbreak continues to rage in the Democratic Republic of Congo - Outbreak News Today",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb202bEdRTWlQcmxNVEhIVjhIZVUtdWdJbXN3WUxlZkpWOU5oNlhzUWVneUtsOTdLTnJ4UndRNUhBU3c3RUc2ajJLZWg5aFJQQ0pLUlROa2xHOFU4QTBaeWVrMXBjY2V1Vk1NN2VpeVd3Z29admwzeTlfVXhMTnhUTEtiMW4?oc=5",
-      "category": "PANDEMIC",
-      "severity": 2,
-      "seen": "2026-12-05T23:15:31+00:00",
-      "domain": "Outbreak News Today",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "U.N. weapons conference, warning of AI use, urges nuclear nations to ensure human control - Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTzJ5SjlqQzBPU3ByWGdnamtUX2ZSRk1UOENVaGdxZm1SSy1PaW5rRTJjQUpPbGQ1SHpnVkxuOWF2VW1pbmZoT1FWc1JJNzBWdkpLRkF0bW5lY2FRQmxhbE1hV0k0ZWpRRHkzeFJEM1hFTHZleTZkSkF3MGhHOEdoRVdlbExCRTlHd3E1c1o0SmJCN0w1YVZ0S09zb2RoOTB3VF91SS0zc2xKWkozVkQ3Q2l4YmZWOE9ObnJkZ3pUWFJKd3R4NHlvbVNxbFJJQ19QaGdleldrVQ?oc=5",
+      "title": "Blast at Russian nuclear site raises an old question: When can you trust the Kremlin? - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTkyRkJXUU5kUm5tMVBSV000M1BMdXV5WEdfSlJmcTA2UVVjZGp6V3hLYWNCMWlOZm1odmhUbWV2aVFmbXI4Ny04Z2l6VGFiUnBWSERRaFE4eFoxMHp0Ty1PcGV4bnhaVWJxSU1SMXNyU2txTEh4QUVNdGFXOTEtbV9HNURuMzFJS205T2JCUURFRHZxekNFVVR1NUhrWnFQZllPSjBIdkVUcDQ?oc=5",
       "category": "NUCLEAR",
       "severity": 3,
-      "seen": "2026-12-05T22:10:56+00:00",
-      "domain": "Los Angeles Times",
+      "seen": "2026-12-05T15:27:59+00:00",
+      "domain": "NBC News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Weather Alert Sunday: Severe storms with damaging wind, tornadoes and flooding risk - WTVC",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcEVpMkVtUzI4YWREdml4T0VBc2J6QnNkZTJzTGRXa1VoSUJxWWwzTmtnYVBKZVpTeGVuZWNxQzVOSjl3LWphZVJvTVBnTmtUUldFRWNXWU9SaGtQd3F3eDE3bFY3X1JOam15WG9aNTJVSTU5RXFHdm5hVGt0bnNDMUY4UllaYllwZjhoOG9TVDNpc2pjNm9JWmRqLVNmTHBlWW5tTjRBQUsyb2xwRGZGLV9kRk10dUFhY2xDdVo2X1hucFV5RjZCWm9LUnpSenVmQ3RtNTRaZHFHbm5mYlh1RjJB?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-06T03:55:48+00:00",
+      "domain": "WTVC",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Flash floods injure at least five, displace dozens in Portugal’s Azores - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYWMyVEJXQXZwaXg0V1BFbWhTMmZEeXZrclNoUGxQSlBqMFNJbXMtTXBSX3l5Ujl4V3pwRDk5S1NaemxmTHFqRE5nZUZMZnk2SHVxME51N3J4OXNibnZjbURfakVNaWY4VmZhUU4yZnQ4UzZ4bzkwT3RJUENaU19PV3h6YnU2UkZCUXN5MTd0c3lvWElzeVZ1UFdyemRFbmptdlg3Y2lxSUpiUzFXa1Jj0gG0AUFVX3lxTE5qcUVsMTJUZW0tX2p2YUplZVZVd3JMa29xRXdmNEhvVkZmeS1mUklhLUMzT2Z3eVhEMzRweG5LZEFxSjJfdUhuN1NST1NUdHR0WmQwRFYzTFVjZW5pdzNjbi04dGlUc3M4NWVnSy1KNkJ6QzRLcVhiSzFOc0dtaTBsQzZkMU9mcFRYTHZMbmlPdElsbUFmZXhKNTFGdDA4SnY0cUI3d1FtOVdaQjdtbTNLR1BjNQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-06T03:42:59+00:00",
+      "domain": "Al Jazeera",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war? - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOal9vMTNKa3pEUHBDQkdGcUdIQXNYb0oyYkJ4MWpmeDhtbHl4NS1feExjOFd4ZGRlQ0FZek5TdWtXS2s4RGRMdjN3czBDclh4dzJfY3l0YVFzZVZ1OE8ydlQwWGVaME1PY1hfb1RGVWtjQmNHc0JrV19FbzlGaFFGWlJMUUtISVBmUVNCU09PNkhOMjJGdEdLanRMZzhaS21OTE1lZWJQdlZKV3NiMEHSAbMBQVVfeXFMTzl5WHpyX3dCYVROTHdlU0FIMi1WUVNwSlBkaWJhcWc2RDd2VlZJS2FuTjNzdGVxaVJ1eHZCbUdHZlBwUHlIVXhqOGs5WjhEaUxIa3ZwdFFDSU84OWFaLUhQMnBJc0Q0eXlEUmtQbHcxZ3pJRmN4S0VKN0ZkeTJKSmN6MlNnd082ZVROdWgtSXhKaWNibE1uX2psakRQWjZTQWhNc3FGaU1WMjBsb3ZWVkZPU3c?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-05T22:18:40+00:00",
+      "domain": "Al Jazeera",
       "language": "English",
       "sourcecountry": ""
     },
@@ -309,62 +309,52 @@
       "sourcecountry": ""
     },
     {
-      "title": "More than 600,000 Russian troops killed in Ukraine war, MI6 chief says in rare speech - CNN",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41cGVLV1JLaU9zdENRUVBsWHhnRDlRYnMzYTFaM1JJM29DU1NidUVva21VVHdMRmxHUlN0cUN1dlhoS3ZuUW9rZmRWT0s3NWd6eE1HdUMwejJKSHdmM0NwX3lKRi1NQWIyWGxkb3RYYkFqQQ?oc=5",
-      "category": "CONFLICT",
-      "severity": 3,
-      "seen": "2026-12-05T13:06:38+00:00",
-      "domain": "CNN",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Manhattan Beach earthquakes: 3.3 and 2.8 aftershocks hit South Bay - FOX 11 Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOXlXaWU2RkJYUzBwakhyYXNyS3JBVlpxYW9aNWtaVl81TThrd1l2SzNBQ0VXWWZoTVRGWGpjUlowTVFUQjZvSWlMQlFicEhmeHczQjZBdUZpRlVpbFVhTXA4Wlh6ZlVmMVJteE5qeFdLelhkVnZOZi1CalhMbVhYd3kwU2l6U2NfRXBXbQ?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-05T16:11:57+00:00",
-      "domain": "FOX 11 Los Angeles",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "The bizarre US plan to build a giant nuclear missile base within Greenland's ice sheet - BBC",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYkVLTzFfY1p6QUVHZnlBWEN4dTRiNGRldnpNb19EcXFnN0ktZm9jT2JnZG54bnEwbUZMaUN4dTdtTGQtUy0tQzNleGZuamh4cldsdWF2ZUF2Q0ZvM1pvaHVNX0x0Zk1VNnMwdEE0ZDBFYVZGOWtHUG1EMjM1bkZYcERETnhORmZmY3paczJ5Nzh1VXF6dDV5TlgxU2tDckFXVEo3OEdfSmtqOUZ4MWdNNm91OWRfQW05Wk9ITzB4TQ?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-05T10:00:00+00:00",
-      "domain": "BBC",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Update: 3.3 magnitude earthquake rattles near Manhattan Beach, CA on Dec. 5 - Sacramento Bee",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10TzFCX0VlQWcxVGxiSjZDQnRQN1BWRG9PYTFleXVfWExWTi1mVTk4NlcyN21ySXhPRFJiRlhqeEw3VEJ1YnRkU2c4c3ZXR05zQi1UblFIVkZlQlhSeTNIWnI3bE9xaTk1RWktME5uUzF6NTBXR1ZPTmg1TjU?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-05T19:06:06+00:00",
-      "domain": "Sacramento Bee",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Update: Seismic activity on Dec. 5 - 2.8 magnitude earthquake near Manhattan Beach, CA recorded - Sacramento Bee",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hY2ZYc0pPVHVEalNJMjRoRkJqQy0tT3dpNU5yTEJUMjlWaW1xRHl3bUt3b1dDMWxOV2JCUklTOUw2Q0N3R0pSU0FBZkFERzlmUC1Mb3UwZTZTd3N4R3RmaHBsX3A0dERIZXl6MXJObElfeE03eWtJVVF3QVc?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-05T19:02:06+00:00",
-      "domain": "Sacramento Bee",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
       "title": "Launching Leningrad nuclear-powered icebreaker - Президент России",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjdm1YUzRzNmZYcTBiOXdDOURGNEpTbm9LN2FnV2RfWUtjXzRraTZlb1huUU1qaXA5MlR2Y2xKb2pScnJWVVJHeC1HMG5JQ3VGeWdfcTRFQVhiY0VW?oc=5",
       "category": "NUCLEAR",
       "severity": 3,
       "seen": "2026-12-05T20:45:03+00:00",
       "domain": "Президент России",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth - Science Daily",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BZHBmNVp4VmtCS01ZUTlTNlF2WEJIOTYzYnNYUHY5SW9BNGFramE1NkV6c1VGdzFGNnEtZXR5aHJQU2NKaTdkRVlNcm5jRVBscFBFdVE4OHJET0Q0Rmc3aDJXbjRfZHRrN3ZJTDd5SQ?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-05T21:30:41+00:00",
+      "domain": "Science Daily",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration - AP News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBqZlE4X3NiczBtTGx0TzctUDZaekZsY3JOVHh3VG0wNGltNFhWMkhxSFlNeXNidkxpaV9RNmtkaFZXZGVZdjAwdGdXQ3lSblY1TEFPUGh5am9MVjh2UjMycUJtU3F1dTE5SXlvRjlxM0hsUTZ6LXh0NS10alVlc1lkd2xBNmdEdWYwalJGblY0eGlQaUpUWWVR?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-05T19:22:00+00:00",
+      "domain": "AP News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "In Poland, the Ukraine War Feels Closer Than Ever Before - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaVVPcnZoaXUxY0VtT20xeWJseU9TTzFIWWlHd085c1gxa3RwQktUd0U2b0hKTzFLSVVCbzBGOWFUX05vM3N0NEQ4NnNTN0lrM1l6eXpZT0lmZHU0R1QtY3o0Y1dzcl9kTzN0T01sWUp6ZU5xeGJHdS1IbWlTZVFhS09rRFMteERjQ21JbHpiNmFfZVlUMkYzdVZQVFBjUQ?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-06T01:31:01+00:00",
+      "domain": "WSJ",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Breaking: New wildfire reported in Los Angeles County on Dec. 5 - Sacramento Bee",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5d2ZJaVFyVXNUQmhJVFFyU1BFc016YjVmMVhXeG5jMXM1YlV2bjMtTllXckFNRm9ldktOTFc1Xy1keE03cnB6Q2JMUUVuSmVrQk01ZmoyVnJWdzRKNWpwTnBtOFlnRXozWndIeS1VT2k5TV9n?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-06T01:39:08+00:00",
+      "domain": "Sacramento Bee",
       "language": "English",
       "sourcecountry": ""
     },
@@ -379,32 +369,42 @@
       "sourcecountry": ""
     },
     {
-      "title": "Ongoing Measles Transmission in the United States: Guidance on Prevention, Case Identification, and Reporting - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wbGo3cFJsRm0yWXhqMFU5UHlEWFdtdHBfUnNxaThEZmp5V1JjOGppelFFZHFJU0dNLTVaZnFoMm1ubTR5SWZHb0F1RDdmOWRKazN5aUVsaksyQ0RMUXc?oc=5",
-      "category": "CONFLICT",
-      "severity": 1,
-      "seen": "2026-12-05T04:00:08+00:00",
-      "domain": "Centers for Disease Control and Prevention | CDC (.gov)",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Iran’s influenza outbreak could be deadlier this winter as US siege bites - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQblhISlZMVjRWWGI0WXRpVmU3ZHVGZ2VoYWROQnkyaGVLbGdYQXNISzhyRUVvcTZmYUhjeGxkSmV2WlIyOVNPdXg5T0w5U2ZoeHNraWMxMXZ3TlBxMHB3SWo5SC0xbmpEUDVfeDAxUVdCV1kxSDJ0dEgxQXR2TGlZN2w1ZktyZXdVM3lham45OTBDV2RCUFRidnNSWGNDU1dfa053dHdvZjFLa3lLZnFodHM3SXA3TVXSAbwBQVVfeXFMTjZXS0VWVnlkWjF1aEJvRDdwN2FVcHc0MnI5VlJJb1U4a1lVeHR2TW8waTRudWVsZ0YwNTRlbWZ4X0QxMkF4b1Y4cjRsYnVfUlRCYnRnS193djNhVXdyblQ5aUh5UlNCSHRkb0ZtUjVzenVRdkp2YTlrT1k4cnEtZWczTkFIYUJVQVY3alUwdGRjU0RDMkdKUWcxd3BRT3I5V3hVREVyQzJlQjlhTDdqdjg1OHhHNDZrWi1GbGo?oc=5",
-      "category": "PANDEMIC",
-      "severity": 3,
-      "seen": "2026-12-05T13:07:14+00:00",
-      "domain": "Al Jazeera",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Sudan’s War Looms Over the Race to Lead the United Nations - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVTFxeGhXQ01mYUxtSE4tTHV5Q0lSRFNuSURSaUJPSjBGRDg3cldQR3hiNEk0LWFDbXdYQ0dIM0VIYUxSc1BnMFllUFFud2pzYmNybUJXMkN5Q2xrZkxNdkhpY2VTN3dROU56cHUwU1VDUDFka0VIcjNaS2NCWi1JZC1fTkkybVozZVZXOGRzQWt2OG8?oc=5",
+      "title": "Rev. Colin Kelly III To Present Talk On First World War II American Air Hero Capt. Colin Purdue Kelly At Dec. 6 MOWW Meeting - Los Alamos Reporter",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPT1IyYld6clVKYnVaQUZ3OVZpOFpCeWxZTURzNS1JZElLbm9PNkhMZDBXbzdMU1ZlMEtrN25hVDExdjUyeHE0ZEhvMVRKVV9fZ1E3Tm9UWk1QQ0xLempzUlU2YWtQNEJuZlUxT0hlZmFpYUFZcnVxbm1ZaXNYUmNQa2l0V1E1TmNiSXVnNUJYUEt6UUhwYTYtc0JDdldNLUpDcWNJNVNnV1FxbnBFMTUtY09JTU1SYzVaSXdwbkNZTVBNanJXZVVXZllEZ1BsX0pOQVpnNU1FTl9kQzlIb2JhUlRja3pCT0lSZUhvWHdfY3NBRXpWMXc?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-05T05:01:19+00:00",
+      "seen": "2026-12-06T04:59:20+00:00",
+      "domain": "Los Alamos Reporter",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "December 2026 Flooding - National Park Service (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QQ0dST1c2OVNsRTVKdlphOHFfVDltS3gzZ2dFSVRFTHhkbE9qQ3hfZVR2R21WV2JHZUhMei10dUZRcTItdnF1VW5VZXNsbGFqVXRmWU1wZWc2dm5ZWV9EamphWVZwdzVUYm00dFlPTQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-03T19:45:41+00:00",
+      "domain": "National Park Service (.gov)",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUJnUVFXQzBoZGMyOHNxc2d1akVnV05RZnRQcGxKelZhT2tWdTYxQndUaXRkVDlTMUNKdnVUUGJFRFVVU0JkdnFlOFhfVkI3V19lRktWSHlhSTJfS1daX1M2QkI1NXo1VWp3RzRobUVJWVVHaGJGdVlPRmFJSlZZbEdPT25nUEdF?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-05T03:11:56+00:00",
       "domain": "The New York Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Manhattan Beach earthquakes: 3.3 and 2.8 aftershocks hit South Bay - FOX 11 Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOXlXaWU2RkJYUzBwakhyYXNyS3JBVlpxYW9aNWtaVl81TThrd1l2SzNBQ0VXWWZoTVRGWGpjUlowTVFUQjZvSWlMQlFicEhmeHczQjZBdUZpRlVpbFVhTXA4Wlh6ZlVmMVJteE5qeFdLelhkVnZOZi1CalhMbVhYd3kwU2l6U2NfRXBXbQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-05T16:11:57+00:00",
+      "domain": "FOX 11 Los Angeles",
       "language": "English",
       "sourcecountry": ""
     }
