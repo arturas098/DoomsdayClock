@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T21:00:13.400309+00:00",
+  "fetched_at": "2026-12-10T09:39:01.960165+00:00",
   "source": "Google News RSS + LRT English",
   "query": "(war OR invasion OR ceasefire OR nuclear OR missile OR \"terror attack\" OR pandemic OR outbreak OR bioweapon OR genocide OR earthquake OR tsunami OR wildfire OR flood OR \"artificial intelligence\") when:1d",
   "source_status": {
@@ -8,6 +8,16 @@
     "errors": []
   },
   "items": [
+    {
+      "title": "Baltics and Poland urge NATO to shoot down missiles over Ukraine. Would it work?",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3139159/baltics-and-poland-urge-nato-to-shoot-down-missiles-over-ukraine-would-it-work",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": null,
+      "domain": "LRT English",
+      "language": "English",
+      "sourcecountry": "LT"
+    },
     {
       "title": "EC approves €1.06 billion payment to Lithuania under defence financing scheme",
       "url": "https://www.lrt.lt/en/news-in-english/19/3139360/ec-approves-eur1-06-billion-payment-to-lithuania-under-defence-financing-scheme",
@@ -59,32 +69,102 @@
       "sourcecountry": "LT"
     },
     {
-      "title": "Lithuania ends military assistance to border guards along Kaliningrad frontier",
-      "url": "https://www.lrt.lt/en/news-in-english/19/3138131/lithuania-ends-military-assistance-to-border-guards-along-kaliningrad-frontier",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": null,
-      "domain": "LRT English",
-      "language": "English",
-      "sourcecountry": "LT"
-    },
-    {
-      "title": "Colma earthquake: Magnitude 3.6 earthquake hits off coast south of San Francisco, USGS says - ABC7 Bay Area",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeTNVV2F4N1E4MmYzeDZKTVVnbXRJbG91OGYyQl9GLWJTR3pFNnB5VDU2a1N1UVNkQVQwV2xEV0dXa2Y4Szd3TnJ3RjhKVWN3ME1QcW1Ed0xUaldlUlZoNEpMT1lLaXh0YzZEYWkwNFJKeFM1cEMybDh4QjZpRFBUalFaQmM5Z1pNbk9HSmRSSWpmd2JVcGQwV0x0WkZMUXlvU1RVQkIxR2ZYbVduNGhv0gG0AUFVX3lxTFB0dExibTZKRkdhQ3FGOF93LXBhbjNkMGRLb2NUeEIwTlM3Ui1FcExMZ2hwU0t2SlQ3N29hQnFyNzBKYWgzanZyMDgxOEZwcnU4ZkNpZHRhVzc0djlvaWdlVVhYa1V1Um02ZnhvQjlxRk1TLUUwbXhVcTFqaWZSXzhlZm1zMmI0QWJGdmtvQ3lyUUJZNjNZMTVkTThxR2tDZTJoY3dSQzRXZ1ExdUlpRmxDclJpcA?oc=5",
+      "title": "Map: 3.4-Magnitude Earthquake Shakes the San Francisco Bay Area - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ2Q1RTIzX2c0VjA4NnNqeWRjOVQ0MndZREZKYkRVckRMNi01Q0s5MjcyRi1WNmFScUJORWhjQlRHWFF0c2ktb2ZUTlN2XzQ3YzJ1M3Zoak9mSWRRN3M4eHU5dE1DWXVJTDR5aW9qT3VvSjNPZlF6QUk0ZnlxeF9leGRBbDNFNE45RTFOQ01LdTM?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-09T16:25:07+00:00",
-      "domain": "ABC7 Bay Area",
+      "seen": "2026-12-10T08:49:21+00:00",
+      "domain": "The New York Times",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Preliminary 3.6-magnitude earthquake strikes Colma - NBC Bay Area",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON3hIdWsyblZlSDVJUHo2bUFTUlo5RzJrcTRjMy1sd1NsRVJTRzJoWmNjM0FxaG8tVlBwTnY3OF9RQ2VKeEpoanhPTDJ0dWRMNUpiZGhSdjlvc0pEaGktR2Y0dE55N2NYajZWQ3J0TlVLdWZ1VmlTX3NOeHllRXg0SEt5cXloVlR6NzdJUXNRYnJnUdIBmgFBVV95cUxNNzVmSFV6b29tRXJYVTUzdmtvUUdZalA4VnRMdThMaEN6bmZvZnRpckhNWUhFX2wxS1ZVemdLNnM4Vkg5WVd1LWtHSzFCZGpQa1dFakRoMkQ2Y1RVN0U3dGRycUxvLUVvVDJ6VVNEMjBCSHdGVDVKckNkbGFNUmM4bTE0cnBmLU9ZZXk4NkRjd2tHU1N5WVRsSG9R?oc=5",
+      "title": "Magnitude 3.8 earthquake rattles Ludlow area in San Bernardino County - NBC Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeGlrNU9sUEFPaVVSb3gtTzY2dDVaVFlVT1pfUWdhOHR1dVczZzlzMzFkUmpDVnd4VTJwWlFSOW1sS2FNRHdFUWhXUzZqdXlMTzBOWFExNmFtelFoOElrTzVSRk9MWFFUdG8tUE0tUGttRzJtcWlseHNWRWhJdkJ6b0JlU0x6YlhGbzllNW53NEt2UGloRms5OGlYQ3RlR2N6bGJPNFJnaUNOSmJFUmlNa0FZbmtrSUFKd3hhQjNkZmYyOWfSAcsBQVVfeXFMUEtTLXB3cjFqRVBQZ1NaTVJVT2hSbVhNZEhSRnFVU0FFcjlldHZHc1V6WEphUzg0NkU3N2Vicm1KMW1jbzF2aHFCNnNiQWljeHU0TVlyTFZyOTVVdlpuQXF6XzZ3MGQ0NHRoakJCNUNmRExMLVQwSEtyUzR5M2tkRjRPYWJtUzgtSE9hdWRKbXVkbzFDaERRcTBGVUREUFduMW1aczJJNzNoR1dSb3Z0VDBTaS1HQWZaWmxUa3R3cVlJaWhzcTBQdklVeXc?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-09T16:15:01+00:00",
-      "domain": "NBC Bay Area",
+      "seen": "2026-12-10T03:56:53+00:00",
+      "domain": "NBC Los Angeles",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zYnM3WDBNei1QcUVhc3g1QUlPOVFZcmc1UGxEN0hadFVTQlFBbWUzSkdNanpHVHpkSWczZG95T1YtS1gwX3hmZTRHZlc4VFZfaHpxUU5Yc3d3SGxraFkzYU5fbU9IQ3BqMUtpV21n0gFzQVVfeXFMT05jTE9TT1JmcTc0SWxOWEI5X05EajNVRXNDTUlTWEM1cGRteGQ0VU5xRWZSSWdqOEc1YUVmMW1DQ2FDbU41S2tCTC1hU0x5REJweVVRS09HbGFFZHJpMmEwUE5UaTB5Yk1OWTdTU05ZMGtWMA?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-10T03:21:00+00:00",
+      "domain": "CNBC",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Is this really normal? More than 230 aftershocks hit L.A. area after South Bay quake - Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSkNKWnU3dDVjUHZMSUtfRmtDSGdUaUxYdnBpdDhvaERlYVV3T0ZURVRMcnRhMXZqLWM3TnE4TmlIdC1ON1FISmtDcm83LTVqcGFybUNOWUVwMjJudFVLNEpfMzFMcjhjZ0N4VFljYWwxM29vXy1HSW1POU1kTzBJU3I0SFlQNFl0M1JTUmMzV2RubTR2OWtTTzRUaVUxbHhxN1dyandQM0lRU1EydUpyS2FhYmM1TVdEZ205dmN6alE2Zw?oc=5",
+      "category": "CONFLICT",
+      "severity": 1,
+      "seen": "2026-12-09T23:03:00+00:00",
+      "domain": "Los Angeles Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Putin faces Russian public as questions mount over the Ukraine war - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1N3NXRvSnd2WTFZMlR2VUlCTWtwMGFoYnNxbTdCNEZWZndjQkJSTUttNXI4bXluR2VRN09iX1JSYXhMU3lnSXFmSnFXeG4ySF9YYnVFallRS3JOZVhBdUh4OTZRODV1YzdlcmxNTk1EZVJZQTJpMVpKS3pJOHAzYy03bTc0SkZSQVdpeUZnSUoybVEteEVGd3FJVEhaWnVFYklKbEV6TU4xVWY0VWc?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-10T07:00:00+00:00",
+      "domain": "NBC News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Japan's military buildup reaches an island paradise where war ghosts linger - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUXd5ZnNWWUM2OVVra1hCMGtZOE5CT2lZczZWa1pvSlJhU2ZfSENBZ1pvMEVOTmpwWjRsbUhMUzVQaWRQZ0hxMHNqRmJ0dkJtZXBlZVc4bWxaMVVta3Foc3FvRzd1YWZTc1BOSGRHUDVFdFVaaE1STUdGSkZxeGR4N19jVkQwcVA4bVlSeVZfeWJOOGpxUU56S3NsakxzNU5wTnhtM3lDX0gwSC1UN1lIXzMzaERXSkk?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-10T05:29:24+00:00",
+      "domain": "Reuters",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Russian Offensive Campaign Assessment, December 9, 2026 - Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb1dLY0J0WXdlM0x3eUZzTFQ4Y3QyM04yWEd4T2FyWHFLaFZZcVBzTUhnb1dsNHBhTXd4LWF1M3FQTVNlRzVGR3hGdnNJZkhDT19LQ0NzM1F5MmVESzZQdUxZZ29KY25PX2xfTTZGVFNoeG1aRGNZX19IX3FsaGZPMUtWR210REdFeFcyMWNlTWh0d3hIQTZ3SElWLWtXdWVyak01UW5XMWQ5Qk0?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-10T02:21:03+00:00",
+      "domain": "Institute for the Study of War",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "California’s Latino Neighborhoods Face Disproportionate El Niño Flood Risks - Latino Policy & Politics Institute",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ld1FYLXlXUjhXS3VaWDRqbDFiOTM5ckh2TjFtaXJPcnh3MDcxZG1xbG1ZemotUzA2Z01CTHhGVndreG83Tkx2UnRxb3FZRm84X0xta01RVTRtS3pWVU1qZHRqeHlfLUJ5cE9iTU1XeWdWUzA?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-10T08:00:54+00:00",
+      "domain": "Latino Policy & Politics Institute",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Congress rejects Trump’s Department of War name change - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUEx0dmF0VWRPWWIxTU9ndkFhTy1qVTJ1VEZaWk9WbWlTTDZuNHFYQnJJUFktcUFIN3c5S2Y1NTdaeEZuNDFmWldtd1Q5ZVV3bTUycU5nVTZuck1EZ1N2Mld1a0JMR052RVZkVmxvSVJUVlNyT1ZSZ05TT0QtSzUtc1JiaXZKN3JVd19MalNjNzNraGUtSzU3adIBngFBVV95cUxQVWtSaUFYYU8ycld3emVGYnhzODJwQXlWUDlLY2FjSlV6cnpVRVpYMUVmTk5FeDBMdWV6THlJMFVDNXRNa1VicjhabExjR2hkLTU3cFZSRmJxUnJwU1oxT1NmbU5uNzdOd3dRc3NBVzh4bDhndGNxc3EzNFhBUFBDZnJLNER1djVqb09JWC15UFN3RkUtN2lVTDh5UjVoUQ?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-10T02:37:31+00:00",
+      "domain": "ABC News - Breaking News, Latest News and Videos",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Contracts for Dec. 9, 2026 - U.S. Department of War (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMmd0ajJ0b3JxRGJRR3JsVzVTbkEyaHQwMmlldEk1MmtpdjR1UFlfSEw2cUN3M0hKUXpUZHpqYUhxU0dSbTVxT0FJdE0zS2VUY1QtQ0kxZWlXaG1ZT2tlekhyYXJFVXdDMm1lTm5NakN1SWpncC0wNjh4RDFDcmEycFNlYnNSc1VlU0poUHlR?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-09T22:17:28+00:00",
+      "domain": "U.S. Department of War (.gov)",
       "language": "English",
       "sourcecountry": ""
     },
@@ -99,12 +179,12 @@
       "sourcecountry": ""
     },
     {
-      "title": "Map: 3.6-Magnitude Earthquake Shakes the San Francisco Bay Area - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ2Q1RTIzX2c0VjA4NnNqeWRjOVQ0MndZREZKYkRVckRMNi01Q0s5MjcyRi1WNmFScUJORWhjQlRHWFF0c2ktb2ZUTlN2XzQ3YzJ1M3Zoak9mSWRRN3M4eHU5dE1DWXVJTDR5aW9qT3VvSjNPZlF6QUk0ZnlxeF9leGRBbDNFNE45RTFOQ01LdTM?oc=5",
+      "title": "Magnitude 3.6 earthquake shakes S.F. Bay Area - San Francisco Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV0hWN2l6N3M2WHZoUF9SZmdpSGZxYkZpQ3dDVjlHaFA2QXV3SF9oLTIyMi1yMklHV201RU04SzRQUHFrREw3SmNPN0pURXBXZDc1WUx3dmgtVUNOVGg3OFR1anh4Nk5Kb2FPMmVzNFFiODRITEhyNEtkQmxucGhQd0RpYk95M0QxbTFFbTk4b3hkcWxiRmpHc3NZMEU3ZlZYeFVqSlcxaDJ3VUstcUtr?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-09T17:30:53+00:00",
-      "domain": "The New York Times",
+      "seen": "2026-12-09T16:32:43+00:00",
+      "domain": "San Francisco Chronicle",
       "language": "English",
       "sourcecountry": ""
     },
@@ -119,62 +199,12 @@
       "sourcecountry": ""
     },
     {
-      "title": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQnBFSDc5QUZCZnV3U2pQcEp6VEhqc3JiV2xvUFdGcDExNmtvV01qZzlPSHdzQ283SEJIRHFDeXJ4WDlkVldUbnFhZVB2bUh1eFd2dWRSNlVTdVVGbHNUaWdjaG5odlA5MGRfQWF5V1NtV0xPbmlpNWpXR3lraFM3bXNXMWZ1dVF4cWFsOFFzV2pHZHQtcTBxVFhzUmNZTzVjYzNYaTQ2NlFEVGo1eXgxZXM0SWw2YUxEMTVfV3NmTERvZGFwV0Vn?oc=5",
+      "title": "Three Good Reasons Why the War in Iran Might End Soon - Slate",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeGRFNW9pbnFoUG9fRWk0MDltTkxGc1NleHd0eFF2cjhpT0tDRDJjaXNHaEFkSXJFbFUxOS1vN3pZN2xQZmVGcUdpU0xnckhoMGYtMF9vNnVzbEk0WXBrOTAwN3RsTGQ0c0lTem02bjZsQUtQbk1mQzhXVHBRdUMtbkt1N3VGWmlpM1FQaVBVVDU4QQ?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-09T20:57:50+00:00",
-      "domain": "The Washington Post",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Texas A&M System Demonstrates Autonomous wildfire-fighting Technology for more than 200 firefighters and partners - Texas A&M University System",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTndqdUxXV1hhU0JEZURWQUs5bmdsTXlzOVNGYXBYQjVRZUtvaXg0bk1YeUdtZDY1TFYwREtxYmZsa0JmejRkckl3eC1tOUVLbHJScTdmcEJydzVPR0dKWUcxR2c3Y01ObDNQY2ZNV2lmVlM0MllTUmc1b2VibGN3YWVRUllteU5uV1FxOXJHTTl3V0FPYnpRVzl6blZaOEdvNmFCRlZhSmw3WHBNSjliazhmZkNqWXhPdVQxckVlNXJQMjVRT3I3eWZpM2FtU0w0alNsbE03R2FhQVhMRnp2YQ?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-09T20:06:43+00:00",
-      "domain": "Texas A&M University System",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "There’s Still No Endgame for the War in Iran - The New Yorker",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR25qOU9oMlQ2RG5kVGNxT1hzbXpwTXd6eDhqbXZ2RTI4M2YtWUtkSm55RHM1N1B1Yk9RWExQQlVXalJOUXFMYzJ6VUxRUzQ1VHFBbnpWOWxjRHdlY3BWaU13Umo2R0RoUkpCR1ZndTVCZ09seDVlU0daMVBDbEdUUzVrQkZGUVh0QmhYcVJSM0c?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-09T11:00:00+00:00",
-      "domain": "The New Yorker",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "3.6M earthquake rocks Colma - KTVU",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12LTJtSnRmeExEbEVUVUVHQ1UxTU5Pc3VpcFRnZHJHWkZBbk1zaGZkLTA1c1pUMGhkTjRwYTU0anRwbXZSUEdpZVZ0dEg4a3NuSnpacWpJbGhkV1dxS3RaMlhfaw?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-09T16:10:56+00:00",
-      "domain": "KTVU",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-09T17:46:01+00:00",
-      "domain": "Reuters",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Magnitude 3.6 earthquake shakes S.F. Bay Area - San Francisco Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV0hWN2l6N3M2WHZoUF9SZmdpSGZxYkZpQ3dDVjlHaFA2QXV3SF9oLTIyMi1yMklHV201RU04SzRQUHFrREw3SmNPN0pURXBXZDc1WUx3dmgtVUNOVGg3OFR1anh4Nk5Kb2FPMmVzNFFiODRITEhyNEtkQmxucGhQd0RpYk95M0QxbTFFbTk4b3hkcWxiRmpHc3NZMEU3ZlZYeFVqSlcxaDJ3VUstcUtr?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-09T16:32:43+00:00",
-      "domain": "San Francisco Chronicle",
+      "seen": "2026-12-09T22:14:00+00:00",
+      "domain": "Slate",
       "language": "English",
       "sourcecountry": ""
     },
@@ -189,112 +219,112 @@
       "sourcecountry": ""
     },
     {
-      "title": "Bay Area shaken by magnitude 3.6 earthquake centered near Colma - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX094NzJYeFhFcmdwQUdCWFpMY3VVY0ZwZzUzSElFVTJUUDFaMk9rd2hVYkFOLXFiLVQzMjB3Njh6cmYwZzVWckdoSzlZMTROUEIyeUZ5Rnp1UDBGNDAxX2dxWkxUZWFPTWh5RXR6MTVNTDR0STVLQ3N1enRrVW9ySXYzNmFTU3JfU2c?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-09T16:23:00+00:00",
-      "domain": "CBS News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Wildfire smoke and heat waves: A more common double whammy - Michigan Engineering News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQanZTa1hNUElXYnA5VEhsNFJ5MlVveUpDbVRtT3JGcjRlc01zLV9rMFI4RjV3MUdncFgwemV1VGk5blBFZEJoRkpEOTg4VTc4dVJUOURBa25Jb2VNLUVLb3hXdXlJWHN3MjdzUVBxUnVNVGh4Y29QQ1hHNC10Vk9qcEFpRGxHT1dMZzhCTlhXMURHRzhTYnZlRWRwUQ?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-09T17:33:54+00:00",
-      "domain": "Michigan Engineering News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Russian Offensive Campaign Assessment, December 8, 2026 - Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR1o1RFVRSXVIUlJaTkdleWhkSHhmWUlIMmRWbVZXUERZV3hmYTI5SXB5MVBjTDR6S1VveG5CaEhOQW5CSnFoX1pJZEx1eDNFMWgzLXdsNVZTZFdJT0EtTEF1eXJ0WFMxQmRWeGNlUl9QZHBqZWl0eGptT0NiTWVXeGZaMEpEQU9mLXRJYWV0NlRoTkVKLU5ZdEYwYS1vY18xYUE5UjFlU2FYenc?oc=5",
+      "title": "The U.S.’s Economic War Is Driving a Medical Care Crisis in Iran - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNXzBFY2JXU2ZQYngtNW41ek9fZEgtZVM3VFdtNDIwaUxjMk1ENmVTWUloX0hURUN0SUhrYUlralhzYm9wVDhsOVJiMzNQaktTRFdOeWo0S2pFMzFNT3pES0RqMDVZT1hkV3hwWHplMFB6bkMtZ0ZpUlJkbmkyb2haM3dIcV9aMEl6VUhMT0lZaw?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-09T04:22:36+00:00",
-      "domain": "Institute for the Study of War",
+      "seen": "2026-12-10T05:01:10+00:00",
+      "domain": "The New York Times",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "U.S. Pacific Command Statement on DPRK Missile Launches - PACOM (.mil)",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYzlYQUhOZHF5S002WDQzemV1Y0gwZnR3c0RldFEtVlNqZnZQQTFYX1lQMjhnWWEwbXlkQjdLQmd1UGpubmJyNzNhYTdtRDJtNlVkOExGb0ZHcWJhbDlGYll6U25fVEdITnA1Y1dDZElJc2p2T1VneFhLZ1FsSjNBOV9SVFljRlhUQWlHb1FXcV9JR1FFZy1Ya2J1WlFhb1BJdERkZUpuV0ZJWFFQYV8weFk5cWYxV3ZP?oc=5",
+      "title": "US Democrats vowed to end the Iran war. Is now their time? - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS1ZaakVnWGZ1TEdIbjZTaGx1d08yaUo3WDg2WUhhbThnUVNXNG9yOHRwLWx4RjFneHRIY0VMSHIzT1VmV3pEMmFtRXFPUnU3VHN3STFWWk11SlBQSGlrSkRqbGgzc25ybXNROFV0RkJpVGhJY3NCSldZM1lITEE5X0hod2lxZlZqUXRNellzWVdDX2l2TU9oOUZNc3NXM0s2NWUyRG91bFc?oc=5",
       "category": "CONFLICT",
-      "severity": 1,
-      "seen": "2026-12-09T17:48:29+00:00",
-      "domain": "PACOM (.mil)",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "OSU research explores how wildfire smoke affects hops - Oregon Public Broadcasting - OPB",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZmZNRXljM3lnUGxFNHdxMnFIeEJDZjIxLVY1eFJMVDNxVVRLUTVyU21ncUJBbmU2VjV2ekFDNlJJeXBVWkVDb0cwOVZoWjZ2UlFIaTllYkhzVnJaTzMwY1JkbWJ5eXhBZG1VcHFaMVJWRV9PdlNubkczSEdoZW1RUGNkOEpnb0R1WFNXd0wtYjFrZElRdXg5SFlMaDYtME0?oc=5",
-      "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-09T14:11:15+00:00",
-      "domain": "Oregon Public Broadcasting - OPB",
+      "seen": "2026-12-10T00:55:32+00:00",
+      "domain": "Reuters",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Congress, America Can’t Afford for Wildfire Be Your Unfinished Business - Federation of American Scientists",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xbkpIQTByUmlTQXB6ZkpZczIxbWlkVndYeHQ4QVh1NUxNTzhNeFpoWGdoMjFZUU1vX0JvbFhMOUpZRThtZ2hodUVlbUNMY0JtVkM0a00yU0V5bmotRXpOeFN5VQ?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-09T17:28:52+00:00",
-      "domain": "Federation of American Scientists",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Is this really normal? More than 230 aftershocks hit L.A. area after South Bay quake - Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSkNKWnU3dDVjUHZMSUtfRmtDSGdUaUxYdnBpdDhvaERlYVV3T0ZURVRMcnRhMXZqLWM3TnE4TmlIdC1ON1FISmtDcm83LTVqcGFybUNOWUVwMjJudFVLNEpfMzFMcjhjZ0N4VFljYWwxM29vXy1HSW1POU1kTzBJU3I0SFlQNFl0M1JTUmMzV2RubTR2OWtTTzRUaVUxbHhxN1dyandQM0lRU1EydUpyS2FhYmM1TVdEZ205dmN6alE2Zw?oc=5",
+      "title": "Is World War III Closer Than We Think? - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JM1hMdE8yVGxJdnNVTXlVeWlMVTF0ZVppLVF5S09MaHMzaHhiVGlBNFFvaFhUWkFFZWJmaU9RUkh4Uk5RcHI0dXhNa0FJNjR5OXRSaUN3NWVKaWswVHpGb3FmNkU3YTFjbjZBOEh4LVhaSEtpR2xLMFdFWC10elU?oc=5",
       "category": "CONFLICT",
-      "severity": 1,
-      "seen": "2026-12-09T00:26:00+00:00",
-      "domain": "Los Angeles Times",
+      "severity": 2,
+      "seen": "2026-12-09T20:56:23+00:00",
+      "domain": "The New York Times",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Senate zeroes in on deal to prevent shutdown, limit Iran war - The Hill",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMTJtM211NkxHSXByNkk5X3NNQ0tTYUU4UzUxay0tQmhCX0IxLTFUdWdBV0VXZWJrN3J5SnpSbXhnTWtHMy1vQXF6RjUyTmVTX09mdHBBYUJ0YVJBTzZremNTQUhwaFdMbUVDM2NzQl9lamNmdG1JUEluOERkcGN0OGF4eUtkalnSAYwBQVVfeXFMTW5FaTlRajNMS3VON1VyQlR6OWJUYS1SS2ZMNlltejB5aGNUa29oamo2MjQydF9pNW9uTkpDOTlyRHRocElmQ3B0MnBJQTlXNmVzUEkzVnZacjJ6ZzdiWnNWNkdxRFYyYUlOblVPLXZxZkxmcnNRSDNyOTNGOFZMTzVwYXNaSmd6T2F6alo?oc=5",
+      "title": "Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ibmg1YXpaS01aTFdCM21Dd1NUcjNhU0UyMkRaSnhidFk5WG1iWmlrWWFuU1dSSFE1eVZZUUp0YW9kMjUyc3ZudlBUbXloWkluay04aWFOZkNlZFJSZGJUSWxiY0E0d1R6QUQxa0VTOGNKLUU?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-09T23:04:01+00:00",
+      "domain": "The New York Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "News Wrap: Russian strikes target Ukrainian facilities producing drones and missile fuel - PBS",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVk9CSVhhZFlEWEZpSmR4b2JJMkJ4MkZ1REVsSGNDelhveDVkLWlhOHkwMjJPMDV0WktkZDNoREQyajVsdjNtbklWaUlPX0hDTnFkOVgtdEd3RjFveUFYT05mWElnR3hnOThQdHJSVUNOdDZKRjJGWVBUeHNvZ2ZianZVWmtPXzIzeHFob24xVGVDODEzbUY0YmxzY29uZUtZUVBaSEg5NW9hQ0R4aWU0NDJ3RzgzN0RHNXNDR1ln?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-09T23:45:04+00:00",
+      "domain": "PBS",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "The 2026 War on the Rocks Holiday Reading List - War on the Rocks",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Zc2M4YktTMzNUQm5obEQ5STBhSEE1aXRPeXZfS3Vpd0w3Z0NEWVczRDMzMjYzSHdxLURSN2Z4SmVENFh6cHZPcE9XM2RDekRrZkpzWWtPTm1kMjZuZ0xScUhiVEQzbW1XVzllSXRqVlNlRkRZd1FnMHhQVW9OZw?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-10T08:35:46+00:00",
+      "domain": "War on the Rocks",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "How Putin’s war is wrecking Russia - The Economist",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNakxYUlZRUnQwZnJmWFhtQWt6N2VLNkdHVU8wZ0FVc2JDSE1CR3JySjBLNEZ2dkdnQ1ExcXlkRTh5aE1DSEdlMGVlTnQ3T29kOTJEb3I5WWYzSzVQSFo3Q3pwclpIY0M0N3JicUlOcnFLUTdpZ25WY2Zrb1NHLS02cUxqTVY?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-10T09:16:51+00:00",
+      "domain": "The Economist",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "AI attacks hit at least 17 states' unemployment systems and 7 take portals offline, AP source says - ABC7 Bay Area",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOanNuTWpMM2RLUE1hUGpxSFZvU0MyYnFvY082UE5zS3lBcVRjQ0V2QUdLTFI5YUFRSVdFX1A0VmdNc2hISjBYVERFWm04dXBZdG5XYzUwQWdvU080WERrTGloeUZONWNScl85MUVPd0thbFhZdnE5ZmFhWTBNQ3k5RzBaRTJNNGNsZ0ZBeWNCTkhJMlFGcmk0dmpaVFNfWUU3YVcxTXN3R3BJX1RaT2lDenJBMWRzcW9PQ0NQalNoV182Y2FGRkhMSzdWWlVqeGR4Nl9YdUpaVjVEby1jeHFB?oc=5",
+      "category": "AI",
+      "severity": 2,
+      "seen": "2026-12-10T05:01:04+00:00",
+      "domain": "ABC7 Bay Area",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "There’s Still No Endgame for the War in Iran - The New Yorker",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR25qOU9oMlQ2RG5kVGNxT1hzbXpwTXd6eDhqbXZ2RTI4M2YtWUtkSm55RHM1N1B1Yk9RWExQQlVXalJOUXFMYzJ6VUxRUzQ1VHFBbnpWOWxjRHdlY3BWaU13Umo2R0RoUkpCR1ZndTVCZ09seDVlU0daMVBDbEdUUzVrQkZGUVh0QmhYcVJSM0c?oc=5",
       "category": "CONFLICT",
       "severity": 2,
       "seen": "2026-12-09T11:00:00+00:00",
-      "domain": "The Hill",
+      "domain": "The New Yorker",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "North Korea fires multiple short-range ballistic missiles - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWlNpS2NFLThZVlJxTFRTb2NWQUtqdUtkZjRrZTFVUGpOYjZPeXd1UDYwbnlKWDd0SEtHYzUyclVKM2pyT3hKcjZnUVBTYWlKOFNDd05TVVVfYjZhbUZPVVl4MjRQUUxtaU10U0FXTFVmWFBxb2ZFVDJsRUJWMUY5Vk9jWlpOZTg1OFYxOEkwSFg2XzZwdk9raGM2LTNLZWvSAaQBQVVfeXFMT0pUOHdseTc1Rk1HaFViWGFKWEtpeU5MbWRvWTM0Tk5rekVvUlNYUndQd3BrNzM0VjJ0QTNQTWl4QlhDdkNKcm92eXh3cDdlbGk2Y0JRS2RGcFVYYmlUZHpSWXZ3MHBFQldjYjRRM2U3elZzQVRJY3NDQ0FFcGQ4TjJ4VUN5aFYxUWJYdklmaXZTZGVWR2t0NWRlZVlJbjFCajk2WEo?oc=5",
+      "title": "Inside one company’s plans to mass-produce nuclear power - NPR",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMGxHS2dqSDNMaGJMalhQeFNVdk5wRzhKMHNfWjhBVWhwVFBRMnRRYXFIeWU4T05pZ0JGZTUySjI2dVdXVTJiOVE1c0trLV81cl9RUllQdWtIU1JVREZoc3FhR2VtMWc2RVhvWWdmLWhMZ0Vpdk5zVEJvTmRROU5sakNLWXJMUGlzbDR6Z3hWSmt0OVBiT2hSY2Uzdw?oc=5",
       "category": "NUCLEAR",
       "severity": 3,
-      "seen": "2026-12-09T10:26:45+00:00",
-      "domain": "Al Jazeera",
+      "seen": "2026-12-08T10:00:00+00:00",
+      "domain": "NPR",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "North Korea test-fires more ballistic missiles ahead of Trump-Xi summit in Florida - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSjBiWlpoNW1qeVVMeFlsUWxiUlk4WElyb3h0bzZkTHJPMFZJcm54aDF5TDRWU2FWUlpnb184a0tHT3JreTN6OUh3NXliaXZCYjNvYk04UjdWdmVQc0V3X0dZaWFjRERsTlgyeVFGdG5adUE4LVJWZWNxNFhRNHlZMHhoU0VoOE4xdHZiVlA2M1BIbGxSSHc?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-09T13:52:40+00:00",
-      "domain": "CBS News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "European Commission reveals rapid-action trade war tools including ‘kill switch’ - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWkZ6cDlaM2tZTkJ4S3RTeWRpdE5idUgybExnUzlRU1lmTUZybC13eGhyQnZpeVpOa1c5OEl0TEp0UlhtaVQ1U1ZVZzBFc0tpRWF1U3hDUTZaaFJ0M19xeEJYS0Jva19jbk00SHJjV2EtbUJrUDVwWEg3UG5WMENiY0tva2xHZ3c0dENsaEZqaXRmZE9BSnJRbkhrWFh2Mk1XZkl3M0w2anR4YjY3OXlUQUJqZGR1VWVUNXFIZ01Tc0hZcHdCTXc?oc=5",
+      "title": "Behind World War II’s Big Code-Breaking Secret, Hidden Polish Hands - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUUw3SUEybEJXUnlmRlQzd0JmUHpPbVRZTVZxTk1YWjZtSU9Hc3ZVVmlkQ3RmOUw4YUNSMkhPUlhlcjl2NFJHQlh5VWNzX3FqejJOdjZ2d2sxdkJFdXNfQ0ZrV3hqOVJCWFBPR1NYd2FLNXM3VHhZeHB6b1N0WUxaYk9sOHFKREhITEZLazJkeXJZZXM?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-09T20:27:00+00:00",
-      "domain": "The Guardian",
+      "seen": "2026-12-10T05:01:06+00:00",
+      "domain": "The New York Times",
       "language": "English",
       "sourcecountry": ""
     },
@@ -309,102 +339,72 @@
       "sourcecountry": ""
     },
     {
-      "title": "Russia says it is planning to storm Ukraine’s Zaporizhzhia, a key target in Putin’s war - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2tCdFJMN3F1S3RpY2hBeXlJZ1NuQWZlZUNreTRrTHRkUndZbHpsNzIyaGI4RXVXLVNYNFdMd0N6Nm1YaGYwTVlueDRTTEM3U290ZjZNUVQ3TUNxMHZST3M0XzhMVllJYjJ2aHdKbEJ6REpfY1FyaVZaYk1MckV1LUtkam42QUdsSXdOVktOa25YRWlmaFhOX0dOckZpMjFjWmczVTlhZzJ5Z0dxd3U0UUo3bEw?oc=5",
+      "title": "European Commission reveals rapid-action trade war tools including ‘kill switch’ - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWkZ6cDlaM2tZTkJ4S3RTeWRpdE5idUgybExnUzlRU1lmTUZybC13eGhyQnZpeVpOa1c5OEl0TEp0UlhtaVQ1U1ZVZzBFc0tpRWF1U3hDUTZaaFJ0M19xeEJYS0Jva19jbk00SHJjV2EtbUJrUDVwWEg3UG5WMENiY0tva2xHZ3c0dENsaEZqaXRmZE9BSnJRbkhrWFh2Mk1XZkl3M0w2anR4YjY3OXlUQUJqZGR1VWVUNXFIZ01Tc0hZcHdCTXc?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-09T14:45:56+00:00",
-      "domain": "NBC News",
+      "seen": "2026-12-10T02:30:00+00:00",
+      "domain": "The Guardian",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Senate Rejects Bid to Block Nuclear Deal With Saudi Arabia - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbjBBcE9TaDh6d0hyTnpSZ3RYTlE0R3huVkZWc3BZdnV4NWcwUWVsZWZJZGsxYnBPWFI2eEs5cFhaVkZiUVk0WG5MQ1Bjd2t4WTI4RFBUenZJT25BMnI0N1BlYjlMZTFVUVdWaFFQMzBhNnN6WFVaSnI2RGZ4RzBUZDJ6WFRzaUFwZlhMaA?oc=5",
+      "title": "US, South Korea eye bigger Seoul role in ‘nuclear deterrence of North Korea’ - NK News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY1ZreUUzQWhjOWZ4bkdNaTRZT2tPSTk1T1FtQzVOcFo1SDQxaUtBamw2UC01QlJKZnZUQkpja3loLUdIYXFZbEZhNFkxN25hdnQ2TWdaQVIyUzNfMUM5N0lFMzA5OHZuaFhFS0FrRjBMaUtUSjBTcVgtVng0SWhCNF9vTzJuMTItN0d6WHJ4SkNvR0lacjNuV0U0SEpuOGkwMEpMRms2SkI?oc=5",
       "category": "NUCLEAR",
       "severity": 3,
-      "seen": "2026-12-08T23:47:22+00:00",
-      "domain": "The New York Times",
+      "seen": "2026-12-10T06:59:10+00:00",
+      "domain": "NK News",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Congress rejects Trump’s misguided ‘Department of War’ rebranding - MS NOW",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcWFNbVdCLWp1akVtUUd3cVRwekVVand6QzRYMU1oSTFGT0dkTllic25EWVA0RnZFTGJMenIwWDlZMlRxS01ZNFVhQ21uTWx0UWUwcnhqMGNDa1lheFMtWV9nc2o0ekljNG8zY3I4YzlaMTZwMGhZSFZLU1hmSGh3V2R4NVJ2akdLcHdua2NEZjZVQzV0SXZPNzR6Rzhadw?oc=5",
+      "title": "Rubio: Ukraine war is far from end - The Arkansas Democrat-Gazette",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY0o5NjZKdVU1UUdRb0JsRzJwZ2NNOG9QcFFSdkRkemhreUo1S0VlNGxja2JaMVROSGlwcjZ2eFBQbzBFVzJxdDhkZFJ3RW5hcU5uSnR6UlJsMnZxM2VhUXk0MG04ZWdPYWhoNVhDWU92Q1UteUtfMnRUZXJDQkJ4SXpzN2haSTMxNFE?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-09T14:45:44+00:00",
-      "domain": "MS NOW",
+      "seen": "2026-12-10T09:23:00+00:00",
+      "domain": "The Arkansas Democrat-Gazette",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "3.6-magnitude earthquake hits south of San Francisco, USGS says - KCRA",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYzdFTk9MVUs3bklLSGw3dkNUWHlQYnVSbGdYRHZvS0RkMkJSTGI3enlwa0ZiUzZ6V2dxd2tMSURValU3LWJyQU9oMThkVmNjWXpLQmxtQlpuazVEQXY5X0pRTG9oVGx1VmgyN2pleDV6WjhlNVlZeXhySUlWb29DdmRjRk9iZ3R4dkNIMTRQaw?oc=5",
+      "title": "The 1,000-Year Flood Fallacy - Roger Pielke Jr. | Substack",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE16VlkzQmZwZlM5M2VYX2Z6ZjVleUlXWnplU1JWblBuNHdjeUpVcE0tVVBqYVRBSVpVY2ZFczBqUXVoUlZjWHdqckNSY1A1Q3N5b1dlRmFJMmNER2ZpcF9lSWMyS01LTzM0U1Ayc29BcXlMZw?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-09T17:54:03+00:00",
-      "domain": "KCRA",
+      "seen": "2026-12-09T22:06:34+00:00",
+      "domain": "Roger Pielke Jr. | Substack",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Trump doesn’t want Ukraine to win the war, Zelensky says - CNN",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWDE0UzE4UTZueWxqbVB2akRLQjhDYnFFNnlMSm1ObFZuSHpsLUthRGJ0UE04aHZxM3ZCNlBSMGJXZTU3Q3VjVTZvNVd2Q29FODVzUC1vd3d3TTI0ZjdTQ2I0NXQySFlNU0otcjZuVzFkUXBGbVFOQldFR3NSY2RpQVdzZ200NVZ5RGc?oc=5",
+      "title": "Who pays when someone starts a destructive wildfire? - High Country News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNzZYc2RkZ21oTDNGdVl0MXZmcTFOX2l2OUx3ZlhRU0xjV21wRnFYdkItdXpVQmUzZVJIa3owOHRycTNjMjBidFlYRndCQUZHbk8ya2xydUVrNS1GczdBMmkzaElGNzBNNmpnUnRiM2ozRV82ZFNGVVhZekNXdWpUN2pTZVk4UzZL?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-09T23:14:52+00:00",
+      "domain": "High Country News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Rubio Warns Ukraine War May Drag On, Defends Trump's Russia Strategy - Radio Free Europe/Radio Liberty",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNTRxbUJJREZXUXpzM2dFQ1hFRU5MbldYYzlhUHZJMW9MUnIxQUo5MHREblg0eGhwUzRGNnpGR0k1aTh1WFhSY3ZPOE9iRlJKQkVEcFFuSy1pMXU1ai1FMk1hVkNNVDlWSGd4UEJuNGRjeW8wenhNd25jemFDQlNRTlg0WdIBhgFBVV95cUxPOHhTUDRET2luMkk0eUZVS3FodkZ1YVFXUUdaMnc3MDk4SUNKTnVKRmk4aHVXTWNEWjdJdEtMZThYYWwwUU5FdHJBNG9hYzdDcERVMDFYSFBCQ0J3WnAwQ2NkQmpLRlEzMGtUcUNGS3VDMUNzelVzY2VLV0RaNDVCNFNKcTk3UQ?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-09T08:48:53+00:00",
-      "domain": "CNN",
+      "seen": "2026-12-09T22:59:13+00:00",
+      "domain": "Radio Free Europe/Radio Liberty",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Cowboy Cagers Set for Border War at Colorado State on Friday - University of Wyoming Athletics",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWnZMeTdhaE9lSmpaQ3pIdkVpWDRuaEFJeFpER0FIR0hNc1JTSHNCc3p3dVRWN1NwODc1LWxjcE0yNkl6Y09mUlZtdXNwcXp6SWFqTXZwbkk3MkxEUExYazZmRllhM2k3amFtclJUbkZnYXVmTkJsNTBxZkwzT0tyWVlFMEFFMUptV1lxWk9oMGh5R3R4azJJTi1DVFZ2d2RqZUY0eUNQTmRHOUtyWEE?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-09T17:48:34+00:00",
-      "domain": "University of Wyoming Athletics",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Magnitude 3.6 earthquake shakes Bay Area - The Mercury News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdFg0RDZwWlcwbGxKbkNrSDg2LXhhSm1qc2xrMTluSkM2OWJ0dmJVNms0dV9ONHdoS1FULWQyLXNtMGNhOFRZTGQ2UUduRzRJLXNLOFh4VkMycDN0UXYzdWFkWEk2SVpWY2prdUVPSDFobWpvRUJFVUp3TlNuQW9KODFTV3BmcWZrUDR6V0tVUWI3Y1F5aHNHYw?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-09T16:25:49+00:00",
-      "domain": "The Mercury News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "NRT Global Flood Products - NASA Earthdata (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlM4aGtsUXJCX3hBTkpPeTVKUEJfaHpkdC1STU9LQlpNQXoxb2podWxEN2MwMnhnN2ZRM1ZCUkhoSHBUcjdObFlEX2hOWEduZlMzc1B5U1dyQWExSk1pNWtobjM0c3J3azA0M1duVkZ6Vm00aUk4U2luYlI1djYxMEJIaGNfTnotWEllNF9LSWxtREcxX2FGVFdmX0E0WGpE?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-07T08:00:00+00:00",
-      "domain": "NASA Earthdata (.gov)",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "France starts work on ground-launched deep-strike ballistic missile for 2035 - Defense News",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUVdJM29iM2VieEVpbW82MHl3WG5qUTlJaXBqYnU0SzJXUC0teHhHNnNXMHI0Y2lleXI5aWZXUlQ3bkNDd3EwZkZ3Q0N3T25ZUDM3QVlqcGZ6QWhNdVY0cTZQZEZnZ3JFbWZmTldGQzRJRmkxWGNsVlFEYVJ1bGtyajRGbDRKRmQ0TndnOXIwaFZyS1NLRXpCTUlqU2haWkFHdUJJTzJmZDlaSEliVlFtWE9oc3B0ekNPU0tvMkVSOVh6dFFiRmRnelJn?oc=5",
+      "title": "At atomic bomb's birthplace, pilgrims witness New Mexico's push for nuclear cleanup - National Catholic Reporter",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdjdOSi10TlNYbDM5eWhIVFowaVhEM1RORXdfbk1ZcjZuN0k5dGxvOFhmeUFwMkJNRnVkcVgwaTZiNjZ2QVk5ZzhQUEJ6SEFjbHdPM1AwLUoyTURYQV94Z2xJNERqX0xXbUNwdktFeEh0TXpDTkVXNXZ4Q2VGYUFzZTJXekN0N1h0bFlOay03OHc0WGpQajFZWTNYSk9ibEhrT1BUZW5OTQ?oc=5",
       "category": "NUCLEAR",
       "severity": 3,
-      "seen": "2026-12-09T16:28:15+00:00",
-      "domain": "Defense News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Qualification testing advances NEA fuel melting project - American Nuclear Society -- ANS",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdUVCU0dvWFBUNVBCcU1GT2s2enEwMTJYV1o3YlRCV1cyNEVfc0pKQm1fXzRtV3BtYXFGUU04SlVwejJGeUpvUExfZjRZNjNNU2tPNmtNVzFybUMtOXZQV0xIUmNZN1lRRlVLa0JmNnFCQ2NaRUgxdFkyZDNqbVRPNWZ2TWdVNVpJaW9ESjZGQ2FPRktPNVlmUW1n?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-09T18:36:17+00:00",
-      "domain": "American Nuclear Society -- ANS",
+      "seen": "2026-12-10T09:06:28+00:00",
+      "domain": "National Catholic Reporter",
       "language": "English",
       "sourcecountry": ""
     }
