@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T17:44:59.307031+00:00",
+  "fetched_at": "2026-12-14T07:55:08.871102+00:00",
   "source": "Google News RSS + LRT English",
   "query": "(war OR invasion OR ceasefire OR nuclear OR missile OR \"terror attack\" OR pandemic OR outbreak OR bioweapon OR genocide OR earthquake OR tsunami OR wildfire OR flood OR \"artificial intelligence\") when:1d",
   "source_status": {
@@ -69,32 +69,102 @@
       "sourcecountry": "LT"
     },
     {
-      "title": "3.4-magnitude earthquake shakes the Inland Empire - KTLA",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNk1iVWVtTDY5LVpRb1BaNjhLbEtpdDBaWjdIRU9OS2Rmb3NvLUoyU0ZGNkhuVl9MR3Q0UDFiMjlNS1JnSDFWRVgwVk5JVlN4Z2JzdHE5OVVuZ3ZRWTNoZ0pBbXNDMEhXVURENDZfOUlGYmNEWGRMX1g4X25FVnk2X3RQc3NEeE9BM0x0edIBkgFBVV95cUxPSEh2Z1pYN19VQ3RkaXNxM0p5eE56T2pSNzdBUzhGZlc4MHFzRkpteG9SQS01anluTkRxZHhJbVFPQ2x4UE1HUTUyNmV2eV9iZmNGMUJJS1FJSmFlaDlIb1pseWliZ1hZejFteUx6NnhVUjZ4MXZrQkYtM29VY3JWMFM5QWFZT3Z4Q3RvZWlsMDQ1UQ?oc=5",
+      "title": "Earthquake in northwest China kills at least 61, damages thousands of houses - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-13T04:48:39+00:00",
-      "domain": "KTLA",
+      "seen": "2026-12-14T05:34:19+00:00",
+      "domain": "Reuters",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Preliminary 3.4-magnitude earthquake strikes near Cabazon, USGS says - ABC7 Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWWhQQWZxZXlPWkVqaVBsenlBTHBJZDduNy1Kc2dVY01YWmhfVDV6Wk1MdmVxZ2tEbWlJZXNKSTE5eV82cUV0dFcyajkzeEM3dmlIekdRS0p3RHJhVk9wZXBLRHQ5eEozUXJoemZKc2JpRkFDNFEyQTlIR1Bzb1lDWEZCNXJ1cTlJU0t6SDNnRlFpeFFaeVBNVkRqaEQ0WlNidWtpMWxB0gGrAUFVX3lxTE5kdUpnclZzcV9JSWZQNWNkbmVGeUh1YUZQXzZFbDM2SnZFM2VjUmN2XzhKZUhYclBSSVdPQTZTUVlKY0pnaGFDb05LZHJBNHVMQW5na21MeUllRUJkUWhCMUhoWE9HUFlWQ0gzNldkdlZqclp3Z0lmWmdrWGVITGdsZ2pKdlgyOWxGOHNWcEp2V3BBYThuYTBFb2UyTkZMcWYxZjdzZG5XcjMxSQ?oc=5",
+      "title": "China: 61 dead in earthquake in Gansu, state media report - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00YjhhZzNsMVg4eTdZMGVhandvVzItOXJkeGRlYTJsX3Bpc1JlU3JVZW5ZZy1VeDFOempZLUt5cEZnVXB0RnkxM2RRemhZV1J6SlQ3NXJKUlh4ajA?oc=5",
       "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-13T04:54:37+00:00",
-      "domain": "ABC7 Los Angeles",
+      "severity": 3,
+      "seen": "2026-12-14T05:33:36+00:00",
+      "domain": "BBC",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzRHJjRTBCcXVBRW9DanRSUWVsTFFacm9UN2cxQ2tkOUEzX0lWTTh6bTNHczhOdkpVcG9wWkthNHdvdVJhTWRJNjRNQzFGWXEyNjBLaEhsQWVsSzdQT2VhRDZKZTB4eFpIOWluUXhzRjhNTmVBamdZS3RR0gF_QVVfeXFMT1JkcmdiRkN0R01lVWEtV0FlTVB4T01wZlBKWmJlNGpGQnMwSklHSVZiWXB5WHhLSS14bnhrUlFEb0YxVXdabk9lc2RpandEa3kySzNwenhscVJUT2FaQjM3MzFmb1lZdGFtY0NYT2szanN4WGpZRjNfVTdtVG9QSQ?oc=5",
-      "category": "CONFLICT",
+      "title": "Earthquake in northwest China kills at least 61 - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVU82QmNqX1FVeDg1VDIwdlZHUEhCbmRtTmtMVzlFV1dqM2NBRHlKcWhJdXhKWGc1bFZHdmRzT05leTNvd2FlNXpsYmFIcmtRbWJrZVVjcEZyMU5ITjJjQ0dsbDBnb19PdzFWa0g5azU5eVI1QmQ5ZHRtZmdiQlpQeVAzTXZscThXelBvZUhYWFREb1nSAZgBQVVfeXFMUFlTMmNnWUxocnFON0Q1RTNxaU9YRXBHV0ZRbDExSlJIcXdDUTlUeUN5YTVoQ0sxRGpCY09PNUMybUN4QlI4OEdmSjFHd2p0Z3pHdklBLTF5MDI4QWUxdUZ2RGxRQzg0bGtoYk9SZEVBM0xjN21UakZ1MV9tMEdIYzhVTVBiU0lQYjdNUkdldTN0ZjZpQ0dpX2g?oc=5",
+      "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-13T06:00:01+00:00",
-      "domain": "CNBC",
+      "seen": "2026-12-14T06:11:15+00:00",
+      "domain": "Al Jazeera",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Map: 5.4-Magnitude Earthquake Shakes China - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMHlwSHA2RngzaXNnajBrMXUzQ2Ywc2pHbml1WVZJa3BjNjE3ZGcxbFFMbkJ0WTIwT08tRkRXbnN4WFpGSnlDWVZua1lpNDVWaF8xQlgzeVgyOERHVDVTUWtPcVFFTlVoaTJuZ1h4SEp1R2U4eF95VVhWQm1fZkJjZmV2bHMtY0pZaG5MaHc4VHJ2Zw?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-14T03:13:01+00:00",
+      "domain": "The New York Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Major earthquake in northwestern China kills at least 61 people, injures 116 - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uNXlCZzY5UXVYdVg0YjdzMm1JZDhubzRZNE5rbG5mYy1uMU81RHJkY3JZUy1BMFhFb1o4dW1FVWlMWFpEcHJBRjNFOHJaOTU3T1VEQlFlUk5rVWpDeTNMUVplSGUyUkYxZ1Bn?oc=5",
+      "category": "DISASTER",
+      "severity": 3,
+      "seen": "2026-12-14T02:49:00+00:00",
+      "domain": "CBS News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Strong earthquake in China kills at least 61 and injures over 100 - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNk5Ca3BXbk16aktIZGtmZU5Qb0dNazFGamc0N1U3UkJNY0RZMy0xNnlHZUI2dmJadHUtVTYtTE1DUWhEVmdKSTM4MllTS1pMWHpWZG0zTWFCYU51amR4bTFFZjc1MVptbjYzSF82dWVmTE5QXzRlTk41enYzdHhSRVRheWFfTmd2WHV4Xw?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-14T02:49:00+00:00",
+      "domain": "NBC News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdmROYjVGLVp5NDg4QVhBTXVNeE42a0xDVjREVlJMSExvTlhmOHRzZTJZSC0tZno2SUpIUXRoVUR5cHJfUDZ2dVlzVXUxbzV1U29sQW15ZEt5N0ZaWXFDS3NPQlJRMUNKOHFSUWZNQmpVOVFBT1VLUUtGdmRyMWtUWFhLT0E2ODA0cHhfaGxlUVltelgxTzFiZV9ZN1NxOW5OQ2VfNktTdGF0LUpSUlAxLUptcnBCYUF0Y3J4UW1qTTk5OERWbElhQ1R5VQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-14T04:56:00+00:00",
+      "domain": "The Guardian",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Scores killed by earthquake in China, dozens trapped in freezing conditions - CNN",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV2R6aFNkaW0tRk92ZlFnWlRraEthZmp3Umt5OVRhRFJTRDVDelZvYWNEQjk2c29yMDdaYnhvQXpPRHdVVkZhNVJGUG4yOU5fc3dDOEZTV2JvSlN5VG5OaDdvZnYyUEh6NDJvbWM1TldIZkR0Um80UHh6cktrcy1fX3NR?oc=5",
+      "category": "DISASTER",
+      "severity": 3,
+      "seen": "2026-12-14T05:29:49+00:00",
+      "domain": "CNN",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Strong earthquake in China kills dozens, injures more than 100, state media reports - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVnVYRjJoZEl4eXFWRXppYzlKZlBEV0toTFZ5UzRTRVRfT1JDNWVKbmkxNXY3YVZTb2pPV3RrVThEdUtiSDgyQ011bFVoWk9iRFNialBvaVhQVHptT0FoWm9PUXpMR19odnRYcjVJSm1hSG1YYldFSkJjSkRHU1JxYTJpVVdoaFFlc2tWTndvUkM4a09Bd2FIOWFmRTVWaV9mU0HSAacBQVVfeXFMUGR1RXNmeXdMdkRWTHFvSjMyejY0Wkk5bE5QNnA3bUZSTVBpR2MtdUdCaUNaVDd1SXhld0JleVZ4MnNJcWRtams2b0JodWZSSEhuMk9LNllBazJDR2VyakNZTE5fbTFlUHp3Wnp3V1JnYWI3Z1JyVEN6c0o0OExwb1hqakFzdTFNY00xbEpPcC1oekp0T3lsT1J3OTlac3NuckJHOC1ueTQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-14T03:48:22+00:00",
+      "domain": "ABC News - Breaking News, Latest News and Videos",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Recent LA earthquake should serve as a reminder to prepare, experts say - Daily Bruin",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMzRXTnRMTi0yX0x6SDd2RDY3UGhTTmY0b3Z6QzdNNXIzTlp1dFR4SE11emwydW1EYS00Q19nc0JWR2Z0Y2k0dDdtaTIwOFl1bDVDYlg1VVJTVjBmcXJUMXZKWVlpR2V6YXJYLU5WNE1JTjNVWXVpN003VmhCRm82b3NLN19ieW5ITFhyS0pqbFY1UWhrSnJEd0VPNGR1MTN4X2FuY19fVQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-14T06:13:00+00:00",
+      "domain": "Daily Bruin",
       "language": "English",
       "sourcecountry": ""
     },
@@ -109,22 +179,112 @@
       "sourcecountry": ""
     },
     {
-      "title": "Russian Offensive Campaign Assessment, December 12, 2026 - Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRFNfSFh1QllHRnIxUVloaTZmUTRoTUNkc1NUQmJxN29HSDNkUG5QVFRDM0NNZHUwbjRRTHRCTEF3c0RnOS1ESEpFQ05IQWdobXRIQ3FJbEo1R0ljeEh2dkdWWkNUN2pYSXNUbzJvcUpmVDJwc0JLalNjc01zWHJQeEdESUZIUHpfOGt5ZS1TbzJNcU8xWHBZZ20tRkFwU0RVMW5WdTVIZ1pncWxN?oc=5",
-      "category": "CONFLICT",
+      "title": "Strong earthquake in northwest China kills at least 61 as rescuers search in freezing temperatures - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9TYWhnLU5JSF9KVXZFY3c4VTJNUm1qY3M4b19tRnNrcThDQlI2ZHZ5NmFEM3Vid3hEaTNJdkFMcXB5a1NpdmRLbjR0Y3NheGIzLVV4TnBwdDIxM25lNldFdWw0Y3NjVG1mLTZtZ2djSXJDd085OTN4MHFzS3FOeXZOd1o3WGRxQlE?oc=5",
+      "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-13T00:14:51+00:00",
-      "domain": "Institute for the Study of War",
+      "seen": "2026-12-14T06:58:00+00:00",
+      "domain": "AP News",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Restoring Britain’s lost rainforests could slash flood peaks by 40% - Science Daily",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUOEtabVozTG9qTEZJUTZmX2pUWE1ZZGhwVlN1TExOZl9TVFhDOWxlSFZGWFc3dkk0SnlmV2FmcTcxVHZYRy12d0JLZ2U5WEM4UVQwRkxtZm1lX1Q1dmdNb3pkclA4TDBhbXhTa3UzOA?oc=5",
+      "title": "Xi urges ‘every effort’ to save earthquake victims as death toll rises to 39 - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZEl6cjBQU0lMNjhQNkxkZ2I3SmJMU25xdUpQVDRaVWh6QTZuX2tINm96OHc3bnluY2EwR0RKTmt1MWt0SnNILVNlYUoySGhtX3BiQ1JGcFowUThQVVlHcm4xQ3JZZ2lSN1EwbldDUUIxb2wtS3dGMFhrLTNTa29ISWxfd1R3SDlzZFBRaFgxSWhxNG9iZmVZdjdNU2FsQTVWVS1naGszSFl3SHFDYTBKSVdWa0UtV0x2eHYxNVJIWmo4amhkVVVxM9IByAFBVV95cUxPdWZMekxzRWtHVks0TXpuWjFsNnVuZUtKbTM2NmtLWC1vTEt1WTltdjJ5YzJtem9DX3d0eWREbmdkUVM2SnhjY3BUY1JqNGtjOFhyVUpSSDM0U2lqcXpzWS1sd09pa3hZc1VINi1pTlhVbTU1YkFRblFfaXlfWmNrdFZ1Q0QtN0dDQy11TE9DTERRb3EzcWVPUy1xcVA1RWRlczA1cUJHN3Fod192Njd2TEFfSUtwWmN5WFE1YmY5QXY0eTBwbmh4Zw?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-13T12:00:23+00:00",
-      "domain": "Science Daily",
+      "seen": "2026-12-14T01:21:59+00:00",
+      "domain": "South China Morning Post",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Trump and China at Odds Over Nuclear Arms Control Ahead of G20 - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeVcxWWNabDdXY3B2M2Q3U09YTGctamxsQmZhR0xSWmpnV1VBWmU1NkIzQ3VkRFY5bkEtbTNNNWVHc18xeG5Kblo0aFF6dlR0MnJDR0Uyeko2amJSVVM5YU50SVI4YndDZGtzM29tcHV2UkNnWVFJQkttTXMyLURmS3lnODduRkdRci1r?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-14T00:44:36+00:00",
+      "domain": "The New York Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTGxwZTJSbTRkLV8tVHFfdXBYZ2xuRDlfdl9EWm5XbjZQV2VObnJKay1GaThvcWh5T3dsUUd5WU5rVmtueU9yVjBwWGJMVlZyLXlySnBEeWNjeHY0Si1sSVZ4YklBQUVzTFRMQnR3eFRRbzdlQUdRRjl6QVczbHM4VUU5cDVGaFF1Q0tKc3hZTkhBTGxub21hREppMDB1dXpnTHRwX1NaN3hQMW5lMU00N1l5NV91RWYyRWVPNVNCQXc1ZVVpSlMtajJQYVRYUnRXLXJqNmFORjZOQXM?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-14T04:19:00+00:00",
+      "domain": "The Guardian",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Death tolls rises after earthquake hits northwest China - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ2FSTDcwX3J0OGNpWlNrdDd0MGNuLUttTnAzc0w0cDNIb1BhY1VtM2JEVjdpZ0diRG5vWFZZZnZiTmlLT1BrTHAyNk5sU2Q4MURSUl9GTm1ZdDhTVC1odkhzOTYzNDlDemZRN1RjT3hySDRWRllwaHVDdFhobkVFbVFmaTNrSXFvWEhFTmY1X2tEN1Z2a1U4SWowQ3BPRUlkOW9ESTRzWTBzUGvSAbABQVVfeXFMT0IzZGlvRzFaQWhoRF85bTE4MWlnVnJ1bWFjT3FIRkM4SXJNUUFWNUFOblJIZ2Qtd1h3M1RIcGMzOWZyS01Ud1ZnMklPYUpwalo2S3RTTVg2MFFZOWlqY3RhVHJMNWJBQnBZRGhVV29BbzJfUFpIanRYN1kwVmFpb1RCMy1NZ2VKdmFRY1JoVU9uTjU3bkpqREJxU0dIc09RS3hwc1JwNVQ4YlVsWm9OU28?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-14T05:17:55+00:00",
+      "domain": "Al Jazeera",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Earthquake Kills Dozens in Northwest China - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtUVRGTkxmNUctUk1LNnAwVWgtY0cxVFpDdzdXLTdiNkZsR2NVeFk3WlFGSGxVRHlSUk9kRlpDQ09NUm00Z3dkYmllLVRQYXV4Zm1EcU5mVUNIcE8xT3B4Zk90RjVaVm50WEw4QUpjc3RDRmttTE50WHI3SU42QQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-14T06:25:06+00:00",
+      "domain": "The New York Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Moment 5.8 earthquake hits China's north-west - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNY1VtS2l6VUdWeXRxN2d3UmNwRHZhVlREdk1IN0FfYkdWT2pfZlhCTldjenQzT2xaQTYwb3U5YTlsNDlEVUxCdWQxU2xnVDRPcmlYQ3ZNRkM?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-14T05:32:17+00:00",
+      "domain": "BBC",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb2Y0RlZVdGhkaVltNFdhTHJPZl9LWE0zQVBGeW4yM1ltZ251R1dJTnZoX1pLM0tUdFRZNmIwZ21ZczU1OEhCd1otbmFxTkQ1dTB5Y05yZE1oSUkxQW5DRkUzVGc2NlVvYjNrbFpWS2xLWS1EenU5TmJNbUJNenlsdzkwX2XSAYoBQVVfeXFMUF9ERUhIUkdVNUdud3BPMWRVUzZ4Qms3YUhlUlFxZWJjQk5YamlNWi0talpmeWs0aTJOWUJVaUV0TWdPTnlZbzdWcG51Y1RFcHl1X0tOVnNBM0t0Vm5aMVprcHlSTVJfUVpyTGY0Y1A2cUxidzJYOEExQ1FJenJObm91RVJGYnc0djRn?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-13T23:00:01+00:00",
+      "domain": "CNBC",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Ukraine war briefing: Zelenskyy warns G20 leaders against welcoming Putin back into the fold - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU1ZIZU0yNjFSRnpoU2JvcGdDcHRYV19vVHVhOEdYTlkzT0xvZi1fTHpxLUNFcGlRMHREdTUtSndsQmFLRUFHc3UzRWNvZnZWckJGMzZZU2RxV01xLVE3eWYzbGJkYno5LUtSYm5xME1MVFRueGtkVV9RaV9neHZ0RkhQYmdldXIxSXhQV0JrWnVzR3JqbjJ5SmhHaXJTajl4THhkVWdSM1p6WG5sODFYSXVNLWRnM1U4bkktMmRQR2xDYmNzUmpoUjJkVnJwQ3JCOGpF?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-14T00:41:00+00:00",
+      "domain": "The Guardian",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Dozens killed as strong earthquake jolts northwest China - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94eXFQNW1KN2ptZ05zT1ZmMVNZb1V3aGxnM0pYMXRjSUlmQS1JNDRzZGFZYjNpS1ppNDItWlhMV3pMTGtVX3lhblV5cEJ1N2tZT21Sb1pLQmVFV2pydlFYdW9zRlhFczhFcFgzVHVJVEoydFNSYW9jVXV2RG_SAXxBVV95cUxOSjFURnpIVTktZ1hrY0xEYVY1ZzN0MEUwWThtd0JuTUJsRFBxSUpnclhKZGZRekdWTUNmUEhXOENfb1JkNTVPWmg2dVlOUWR5Q3B4TlRWNWdDTEVySDVWQWZSMV8zV1h0eXZubktZeVdhMm1UUlE0RVRBUUVR?oc=5",
+      "category": "DISASTER",
+      "severity": 3,
+      "seen": "2026-12-14T06:34:09+00:00",
+      "domain": "DW.com",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital - NPR",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZEUweGpoM0cxWGphUmthNVhDTk9jemFoTmRaZWpNQ0xnSmY3d1NNNVk1blRYUHVobmY2emlPWnM0Nm9TVU5LUlB0QkdENWdtRjllOEhzc3V5TGtsYUwzUFh5b09lMnJ5dHBoNl9zdDBGcko2ZDdHdnhXYTB6VUNUTmNIak8xVS1Jd3RhNTNhdHVESGVJbFN6SjZkU1gwYmpIUU90RGRJMVcxQjJJWmRkMmNSYTE0ZWJMN25oalVRMmM?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-13T22:01:47+00:00",
+      "domain": "NPR",
       "language": "English",
       "sourcecountry": ""
     },
@@ -139,142 +299,72 @@
       "sourcecountry": ""
     },
     {
-      "title": "Ebola Outbreak Passes 13,000 Cases as DRC Deaths Near 6500 - Contagion Live",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb0pDNzdJZXhGMDJUM0pLQWcwdXRpR3huRGpfYmRZYzhpeUszTHVpOHdDVHNVM2xxTUxCYlkwQUduaVRMcXAyN2ZMV3lYVF8wUUtVb3FZSFptZkdUMnZnQmxaSVVxX01VbnFGdElQVXJvaXdVemVfYW5FTnRjQlNoMlc5QVpsOW04WVFJU0pJSkk3WER5R0dJ?oc=5",
-      "category": "PANDEMIC",
-      "severity": 2,
-      "seen": "2026-12-13T12:36:03+00:00",
-      "domain": "Contagion Live",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Math war erupts as OpenAI undercuts Anthropic proof claims - Scientific American",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1pMNGpQVnE5OC1qczNCeG9CWjl5cVg5emVzb2p3cFFRT0xrODNTNnZEZEd5QlBkNXhmTUo3UFhzT2lzOFZrNHA2dkxLaTM0UjB2YXN1RDBtNlh6dU41TEhSLTY1ZjlNNkdna0toYzMtMGhlYnREWUhodnJoN0ZFVXBoS082TTR4dkpVa3d3SmNHeTN3bWpUSWQ5RjQweE1OOEk5OA?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-13T00:20:00+00:00",
-      "domain": "Scientific American",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUpoeV9CaHFMbV9TUFJCM0V6T0c1QnJNUXZTSDA0elpJWUVqbFNINXk4czB4dDZLcmVBZ0NpYmdMc2t6U2l2bFRWYm1PSVgzaG5lSWVWMlZ6bEcteFhCOVh3bXphdnpPaS1LSHluMTV4QTB6MmFYdzZxNUEzbmNPY2tkRHY0Wk1SLU14bWtxMkJiN2paVjhYV3U3MzJ2bjVGUGlNN1RSSnluUTk4OFR0TkNZUXQ4Mi00SC1jR1piVkQtTUtzQmxEc2dmQWllZWp0LWVrMEtHS0NSZnVBbXc?oc=5",
-      "category": "CEASEFIRE",
-      "severity": 1,
-      "seen": "2026-12-13T04:19:00+00:00",
-      "domain": "The Guardian",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-13T15:43:53+00:00",
-      "domain": "Reuters",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "‘Dunesday’ Is Coming and Movie Theaters Are Preparing for an Invasion - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM3lGd2o0MVhzMGJwX1Vka2JOdVVKSDU5aUZaUmtwQTR0MDlab0pCZXpPTnZMdDBvdlRFdTI2cFRPUUxia1hjZDU1bHNtbzU1M0FSX184S2dYNXFUTE9aSVVZVzlYcWV1c3pYSHhCdFVvZktjcWZBYWZFT1E1S0Z5b0kteEpUYjVNVnBaSzlYR3RwR19xTE4yVndLMDQxYS04eE1MQWpCRjk?oc=5",
-      "category": "WAR",
-      "severity": 3,
-      "seen": "2026-12-13T10:30:00+00:00",
-      "domain": "WSJ",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Russia Now Has Sarmat Missile System on Combat Duty, Putin Says - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYjhGMUhSaWFJU216YzQtU01EcXNjSGlSS1RjNG9VXzJPamVVSVZlb2NPb0JHRHF1RWZDTDJnSGdqWDFpZHczdW04a3dLRHZtaFRRMXpiRDFsemZPRktVV053RzhXRDdiVHZVVG42LUNhZXpiNVVSRFN5aXJram00RUtwVUp5TXBVRXJOa1Nyc2VDOUdlSWM4SWY4M0RramFUNlBKYlpNckdZVTdrOXJQRlZGdw?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-13T11:50:54+00:00",
-      "domain": "Bloomberg",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "2.2 magnitude earthquake registered near Hayward, CA on Dec. 13 - Sacramento Bee",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04eGxwRmg3a01qWlFDLW5UQWU4TXN2ZlBHTUFHNFRjeU51WlVMYVRjTzg1MlI1RzBBUW4wd1Izc2I2SHRDZFc5LTVyX3lYU2NtbkJiT3FzQWRsV0diUzFycmw3Ym1CMkJzUTdnS1BsTjZTMENZZFZDeFhFa2s?oc=5",
+      "title": "Update: Dec. 13 - 2.0 magnitude earthquake registered near Desert Hot Springs, CA - Sacramento Bee",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfS2pCeUVCQXVZSGFNYmNMWC1kLTB3LTl3bUZtb3VxaFdUb3R5Y21GWjhtQnpWOHZJM2ZSNGFjSnU3NHJjLWRNZk5XanEzT1VSZ2hIYTBObFdZT2ZiTXFrdEVZYU9ub0RpV1UwLUU5WW1LUlNVdWdrU09pR0Y?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-13T11:05:06+00:00",
+      "seen": "2026-12-14T06:20:05+00:00",
       "domain": "Sacramento Bee",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Florida's dengue outbreak is waning, but experts worry whether it's become endemic there - PBS",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVjJWYWNRVHRWUVhhSUg2ZGtxVTBNQUF2U1dFSlZsUEhvbU5WRDBDLUFWaXltNU1KYzRQbGd3Tk5LZ3lzMHVkaFJob1R6NmRhTjE2a29xa1laVjMwOEVlY05aT0Z4MmlJYjNwZWtqSV9Fbnh0RlVvMmVId2ktLTZZZGlYblFyem43SDREOGk5YVYtbHZaQWF6VHYtd3hFYWVKNktWbXozc0NGNHV6eU9rUXRIYzBqMjUxY0h2R1FR?oc=5",
-      "category": "PANDEMIC",
-      "severity": 2,
-      "seen": "2026-12-11T22:13:33+00:00",
-      "domain": "PBS",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "FP-9: The Curious Case of Ukraine's Missing Kremlincracker Missile - Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMFlSQ0ZId1o2T21lYU5XODhnel9iamtNMkdEUW15RFZtWlQ1LThmdllCMEZOc2VfRFRxMjRFSzByaEFLWC1ETkxrejF4QlZVdjdVNko3SjM2Q3pKOWtsVkI2Umhvc25lenRaVzZSZ2F2MEtvNnRjVFJVaEdfNFdQUl9oTnpmdEpSWEp6dWFxZ2daOEN5OWdfWkp3?oc=5",
+      "title": "Russian Offensive Campaign Assessment, December 13, 2026 - Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTzd1ZFN4a1lSbWxSUlFnN1BvbklnRkN2VVlGTkt1ZVBtaGdyQkRURmhsdnVId1huQW1oRldqeTNRSXZRSUlzSXRrZVVJZTVoZl93Zk5SUk51Y0Vqek51LTdreWxCTW5FYjJDMHkxdXBQalNUYkZ1RnJHMHdhV2dadWFSVnRFU2VKNnl2QjJzLS1GQTNrMWRmcFFEOGdhWUp2b282cVM4eXRZb21Z?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-13T10:00:00+00:00",
-      "domain": "Newsweek",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Trump confident Putin will 'stop' escalating Ukraine war - Euronews",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTDlvSUhqRmVzWXItN2tGYXdCRXFaa0FQWnljczZwalk2QXNtWFRvc3hmOHluelZyUTNxdmRCX1NTenltMERRUEozNzFjTDRTcEdSNjAwQ0FvWmVYUk1QSE5xTGNJTTdTYzhiSlNPZUp3ZGRWb3Z5X0k3bFFsUjkxV0VrcnZleGx3ZUZPVTNqS3pIRXU0?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-13T09:04:24+00:00",
-      "domain": "Euronews",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Iran Update, December 12, 2026 - Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMENkMGk3bVRzWExsZkJyUHJvRkRUX3JhUkdyVkFPeE1uVDR3Z0hNQk5WNE82NzB0dkFobUR2a1lsMU1ERE9xSFctV2s2Ukx6OHBWVERyVFdlUU9kLU9vSjd2VEY2VlBrVU9DWGVXd0daanhncGxsbk00Qzc0WTdMaUJWbDQxZw?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-12T21:29:35+00:00",
+      "seen": "2026-12-14T00:28:21+00:00",
       "domain": "Institute for the Study of War",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Breaking: New wildfire reported in Los Angeles County on Dec. 13 - Sacramento Bee",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtajNSOFhScThHR0k2VXZjWlpGVDh1V01MYXRpakUzb1cwcER5NDJiVW1RVzNldF80NFE5bm5jdDJmMHM3NFk4X1RQUHNHM0YwOGJ0TFpraFpZcXB2T2tfYlNuZHZmNE55NzZib21yZENDNlJv?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-13T14:02:04+00:00",
-      "domain": "Sacramento Bee",
+      "title": "Is Korea the Next Big Nuclear Vendor? Six Questions We’re Asking - Energy for Growth Hub",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nUGxqTVVZTGE0dk5UdWFfaFpESjR3M1RSVTkxTWFHVzBIWmZEV05KWDlXWkpxd1EtQUVxYk80TlhzZHlTWm1abmY4TjNHZEFwRmdoUmlMTjVJaFBsU3lhYUlENkRETWlNbjNnZGFIUnBQT2QwcDJIaXZHd2JVQQ?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-14T07:05:43+00:00",
+      "domain": "Energy for Growth Hub",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Tracking Flood Threat: Heavy storms race across Louisiana, more rain in the weather forecast Sunday - WDSU",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa18zVlluU3JNT2tBQ243Z3VETFIxLTRfWjlhdkhVUDNUV29xMl8yVVVwZUlyd3JzcFpfT2llbXNkTzVGck92cHZDNWF5M1Z2eHVrRWJjWjVUaU1Da0N0TmRMVnczS2NuT2M4UDFvWjB5cmNoYXlreWtmN1hVbHF3U1ZUdEFSTUFwRWhRLWVCS1o5THdET0ZZUGRzOTl6QQ?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-13T01:44:00+00:00",
-      "domain": "WDSU",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTGxwZTJSbTRkLV8tVHFfdXBYZ2xuRDlfdl9EWm5XbjZQV2VObnJKay1GaThvcWh5T3dsUUd5WU5rVmtueU9yVjBwWGJMVlZyLXlySnBEeWNjeHY0Si1sSVZ4YklBQUVzTFRMQnR3eFRRbzdlQUdRRjl6QVczbHM4VUU5cDVGaFF1Q0tKc3hZTkhBTGxub21hREppMDB1dXpnTHRwX1NaN3hQMW5lMU00N1l5NV91RWYyRWVPNVNCQXc1ZVVpSlMtajJQYVRYUnRXLXJqNmFORjZOQXM?oc=5",
+      "title": "Small States, New Strategic Roles: How Drone War in Ukraine Is Redefining the Baltic States’ Role in NATO - Small Wars Journal",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vYlQ1WmhUYlhOb2dOMVRnTVdUQndXNEFLdVBrNDJHMU5OWWpaaGZaYjNTRW96clZlN2ZDWWo2NHNkREpUcG10YTl1bk1QeUJOLXUxWVl3ZDJIQVNIM202SElkSXFMMzJlYmRZSld6VUVhcTZxOURwbA?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-13T03:30:00+00:00",
-      "domain": "The Guardian",
+      "seen": "2026-12-14T06:20:46+00:00",
+      "domain": "Small Wars Journal",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Preliminary 3.4-magnitude earthquake strikes near Cabazon, USGS says - ABC7 Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWWhQQWZxZXlPWkVqaVBsenlBTHBJZDduNy1Kc2dVY01YWmhfVDV6Wk1MdmVxZ2tEbWlJZXNKSTE5eV82cUV0dFcyajkzeEM3dmlIekdRS0p3RHJhVk9wZXBLRHQ5eEozUXJoemZKc2JpRkFDNFEyQTlIR1Bzb1lDWEZCNXJ1cTlJU0t6SDNnRlFpeFFaeVBNVkRqaEQ0WlNidWtpMWxB0gGrAUFVX3lxTE5kdUpnclZzcV9JSWZQNWNkbmVGeUh1YUZQXzZFbDM2SnZFM2VjUmN2XzhKZUhYclBSSVdPQTZTUVlKY0pnaGFDb05LZHJBNHVMQW5na21MeUllRUJkUWhCMUhoWE9HUFlWQ0gzNldkdlZqclp3Z0lmWmdrWGVITGdsZ2pKdlgyOWxGOHNWcEp2V3BBYThuYTBFb2UyTkZMcWYxZjdzZG5XcjMxSQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-13T04:54:37+00:00",
+      "domain": "ABC7 Los Angeles",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "USGS Earthquake Shaking Yellow Alert: M 5.4, 73 km ENE of Dingxi, China - Origin Time: 2026-12-13 21:13:20 UTC (Mon 05:13:20 local) - ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNENKYUdjbXdBd3BLT3dpMUc5OUFPbTZzSUZuZkxheVd5cXBLSkRRZEtjX0xvZmFsenp2Q0Rtc0tfbXRWSU9KVWJhakpQV0FMbnp1ckZYODNHdEV6VnhNb1FuekdKNW9SMHo0MmNMUE1hZzRvY1pzZW83QWFZYTBIMHBFQ1ROV2k0X1pMMW9laEV5eWxUR01YRVBlSGlCeE5IUlVsYkMxN1RtQjQxNVZFbU53QWpDbV9ka2FmNHJMandpUmFwTXJFdURXaUJ3RlBGc1prcHk5aEhLcGIzRmM2bk1aM3E?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-14T06:31:02+00:00",
+      "domain": "ReliefWeb",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Scores dead as powerful earthquake strikes north-western China - France 24",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQjRHLU9fb3RxYkN3UVhXcVBlWXJ1VnpwZmdSd29GdTB0YTJyNXBEejd1WGxTb2xWVFdYdUY5R3hYQkVicEpHY2JqZ3BMTkk4QktGMFpCUXZ0aTdhQk1KVDFoY2o3bVdDMzF5MUZ3dmg5Z0d3VWhjU2V1Vmt4OVltRmw5M1lBX3QyUlR0M2trenhzelVuaUpleHhVN3JxZw?oc=5",
+      "category": "DISASTER",
+      "severity": 3,
+      "seen": "2026-12-14T03:08:33+00:00",
+      "domain": "France 24",
       "language": "English",
       "sourcecountry": ""
     },
@@ -289,102 +379,22 @@
       "sourcecountry": ""
     },
     {
-      "title": "How Mexico’s 20-year-old war on drugs has made cartels stronger - Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWXFIVXJXbDA5cEsxU3laajFhSkJsYWNVaUY2SjlpZEV0OWZfQXdvY1k1cHZxUU5ZRHo4dThvRUJtb2RWTTRDR0txSkNfdUVBbkxsWEU4Sl85TFUwUEdzTGx5WEZ2NkNRcTdmbFZxb0dnejhkNTdpMmtENGNBM1FEbFAyMmhhQlhX?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-13T11:00:00+00:00",
-      "domain": "Los Angeles Times",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Secretary of War Pete Hegseth Travels to the Army vs Navy Game - U.S. Department of War (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMFBlUDVFdGt0dWFzSEw5LWU0aHR3elhLYi1jeFJ1a1BqeHNQeXhNMlhiaGVMTVhJclNUQUI1TU01cHJ5U3NPN3FsTWhxRC1xNDhidjY0bmxyQUNieGExSld5SWoydHRDVnF1ODE3VlFZUXNLN3FoTVhhbHFhXzVnQXN3d0NLUzUtTi1JWmxnOHZFbnY2alRQX1dXbE16UWVmOTNUZ0tFZm5Ka0hXcnBac3h2Y2NvYmVFb0k4X0JRRUdiQQ?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-11T23:02:54+00:00",
-      "domain": "U.S. Department of War (.gov)",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Orlando weather: Heavy rain, severe storms move in tonight as flood watch takes effect - FOX 35 Orlando",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdWUzZC1KMmxEYlpEN2ZpODlSZ2hVeEZmZDd5SzM2ZnE1MHRmYlNkMWZsR0VESzh5eWdCc3Nremx1UmtrN2lIRkJhb1g5al9EeE1NLVpIbExvT0U1cmFoRzZWOHpmSjdLMHZlaThnYVAwVmZ2RFBGenE4WTBjUVVRTHlPZVZfV3laN0sxZ0FLQVdOcTdfUW5VSFRzYi1neUt4MGM2WUhBWF9nSmZ0aE01UXo1cThMd9IBuwFBVV95cUxPRkV0SkJoeWIwZzItaFFNbl9vc2otczk2QXg4eDRERmFfUGdLNXpYQWRWQ3hLXzE0cmQwdFVrLXUtNzkwTVBrY05JNmNtN3RKazd2aWZ3bUFmM2ozLUhNeFhiV2dMZVhxUjNNODF3cUZyMXlYNmNINmdpaTRjSkRvWDhsUDJIdkxjWXdIVUVUTUw0akVRMmpFQXZJblNsQW43M1hadVhmSWtyc2doSDhIazZtYjVXTU9QeUJz?oc=5",
+      "title": "At least 61 dead and over 100 injured after earthquake hits China - Sky News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDk2UVZzMXpZcFNhalFETXBVMXpuaWJOallRNFRVQWgzaWh5UXNSUUFsZmJBSzBEMEtISzNNMEZJX014NnBIWmtCdldJUnR0MjJHZ3lKNE0xWVZiWFhjY1JVb1lQSWRUajh3QnNkd3E0Tk9YbGtsODkzWUxQTEZyLXN3TTVJVVFiSlduT01iQXVrNXpTMUsweXRRWjRjVTVxNnc?oc=5",
       "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-13T14:26:11+00:00",
-      "domain": "FOX 35 Orlando",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Department of War Publishes Ninth Release of Unidentified Anomalous Phenomena Files on WAR.GOV/UFO - U.S. Department of War (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOTlMSG9mUzl2aDRZbnNFeVFUbU5DcGxlZ2J2YmI5QWdNdW5RUEZ0TERmY3NNQ3hzd2xBbjVnMXE4Z0xlOU9tZVl4ZXpOMjUtaW1zcERFZm5odF9hdVdoZy1UMTVmQXJ3MWhybUR5RUJLdnhLWGNpNlFDamFyQjRTU3RQVUJNVWtFMkdrNnN3MUxBY2xrTHF5bE5xaWZJRUp0VlFTcmQ5bWxVNWNodmVNekprOGxXZ0N5X2lHSHVYdEs0RGRHdHpKRDBfZDl2eW5JdkJnUw?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-11T13:27:59+00:00",
-      "domain": "U.S. Department of War (.gov)",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "The Maginot Trap of Nuclear AI - ChinaTalk",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hTFZjNG1hZUhNTnBfM2NxY1NpcUJ1YkdUdzRTaElEN2RQQ0xzQnFSM3NGNng2c3VpaVpzRk51ald3NUhaZU5POVVTT2hKelZXOU5GQmlsY0ZlUXVRMS1kdnZLLVplN3RXVHZpbA?oc=5",
-      "category": "NUCLEAR",
       "severity": 3,
-      "seen": "2026-12-13T11:48:28+00:00",
-      "domain": "ChinaTalk",
+      "seen": "2026-12-14T05:37:09+00:00",
+      "domain": "Sky News",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "NRT Global Flood Products - NASA Earthdata (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlM4aGtsUXJCX3hBTkpPeTVKUEJfaHpkdC1STU9LQlpNQXoxb2podWxEN2MwMnhnN2ZRM1ZCUkhoSHBUcjdObFlEX2hOWEduZlMzc1B5U1dyQWExSk1pNWtobjM0c3J3azA0M1duVkZ6Vm00aUk4U2luYlI1djYxMEJIaGNfTnotWEllNF9LSWxtREcxX2FGVFdmX0E0WGpE?oc=5",
+      "title": "China: Rescuers respond after deadly earthquake - FOX5 Vegas",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeldERERfXzI0a0VRX2VYemY3ZUMzTHlORm1paWxiU2ZmdldyZXA3MmlzMWxHWGQxRE9RTkJYbExnakJ1bnhaSWhlOXBpaWtlTFY4ZUZQNzlXMHg1MGdyN0xMalJudXd1eEE2WlQzSU5icnpSZEFleDh2QlRhdnZfVlBvOFRTZnVsSlF4em9vSk9SVk90?oc=5",
       "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-09T08:00:00+00:00",
-      "domain": "NASA Earthdata (.gov)",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Flood Watch issued for the Wilmington area. See rain, wind forecast - Durham Herald Sun",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1teDNFMVpmRGh2d1doTFFZOXBkeW1lQTdoZkxXUE1xS1lYTGR5akJ5aGdhb2NlN0szRDhBR0daY1djUzlRQjlMc3I0ck51YlU1ZzllSzd2eXhPUllsNl9WZHFaNWtoMTZJaDZqbTh3MG9HRkpQWUhHbWhwYWR4UQ?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-13T16:35:00+00:00",
-      "domain": "Durham Herald Sun",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "M3.7 earthquake strikes north of Anchorage, Alaska, one of the nation’s most seismically active states - FOX Weather",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRkk0c1FjSHlodFBPOTVtZDR5bHZjSTJZZDN5WExTU1RsYmRaNW1JdFF6cmdCSG9OWkF4TF82RDVrNjRCUVJKaXdYbmkzX2dtRmlYSDc5RHBJZFZWXzlDdjZfeXd5OTNkbHQzQS0tc2lKakxfVFpwN21yaVowRnQyYUN0bnRraE5aeUNtM29LbFg1NVVLNGNUNXlIZU1fajJYU2JYcVZPNjBhRS1JUVZRVjhFWGtLQdIBuwFBVV95cUxPWWMwN0pocjRfc3QwT1JQbC02RzlWMGhLYndLbF9hbjk2dDBzLWlEUVRGQkw3bzF5NkVVNGxCclFwRm94WGVSc0VuMGQxUTVqZlVZUW1wT1UtUGwtQVpmZHM0TzBNNVN5aWYtWXlGMF85b05CTEs3ZFlGUlNOZG15OTVTQkVxTFctUXFGek0wU2x0aWxTSXB3N2VXVG0wbWlEZVBqTW1POFFCR0ZtSVRKQWZ6WTNWS0ZLV25V?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-12T15:43:00+00:00",
-      "domain": "FOX Weather",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa2dMMmNTcTAwNXlSQUNVaU9Kdk9ZQl85d3NSWGF0dEdNSnUwSzV2eTh0c2RlcXVwcDR1ZEFFNjd5SU5ZQ3lTWnQ2VUVzczUzX3A2a1lvNzh6NTVuMGgtTVR2MVA5S0hyalhTUGNxeHNrYk91WlJwS2RmbEl1Y19zN0FFMUZkVzFPbHVVMVJzdkhCVzk3dG80TFREZ0QtZXVDc2FIVWxRc0dYc3d6MVpBWFlNVjRfYzVrWnRmSWtHZlgwUGJm?oc=5",
-      "category": "NUCLEAR",
       "severity": 3,
-      "seen": "2026-12-12T16:44:31+00:00",
-      "domain": "Reuters",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks - France 24",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQzFZQ0RmTGNlTTRHTWQzaEVYcGl2a0ZCZW5RcWdKeHVvdjFuMDhmbTF4MjNxbVdrdDRoYm01YUVRZVVGTXNfQ29oZDFaTDdKVUpicDFfdER2S2kxRkoxUFZCdWxDNm1vOVNQNFViRVZPVHp5UWhNNGVHcW1NVzFfcWk2MnIzYXFLYkRNbjFNUk1ZSVRDai1COW5QNlRMc201SHVSR0lwMjFhMTdlVkxlUHIzY1dMRk1jYjY1SjRiWFF3VlJ5YkFpLUs2WDcteUVCZHc?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-12T20:45:50+00:00",
-      "domain": "France 24",
+      "seen": "2026-12-14T06:16:00+00:00",
+      "domain": "FOX5 Vegas",
       "language": "English",
       "sourcecountry": ""
     },
@@ -395,16 +405,6 @@
       "severity": 1,
       "seen": "2026-12-11T08:00:00+00:00",
       "domain": "Centers for Disease Control and Prevention | CDC (.gov)",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "North Korea warns Japan's missile deployments will become targets for its strategic weapons - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeG1KZWNZd3hVMUV4Rkd0cTQ2bFdVV0xMNmFwbFNucC1NZldGaERYbmFfRDNnVHZCYjh3ZlJFWVV5dm80RndldEs3Um5neGpuQlJVMkFfVmxvWllFZWlFMGp6anV3M1E3SVBwMjB6MWhxWkhqUmhwWlBNc3dIZjRHSGloNVhXWFVsYVYyTDVKb0lsSGpkMzhtNHhxaDJybm1kdVVMYUthcGY3R3Nfc0ZYTkNTQjZUTHFUZDRBd1NUWmRybnUxVXdaeVN2SHpKaW0tSVEyWTlfcHY?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-12T21:33:32+00:00",
-      "domain": "Reuters",
       "language": "English",
       "sourcecountry": ""
     }
