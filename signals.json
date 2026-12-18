@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-18T00:41:08.825243+00:00",
+  "fetched_at": "2026-12-18T06:36:24.038186+00:00",
   "source": "Google News RSS + LRT English",
   "query": "(war OR invasion OR ceasefire OR nuclear OR missile OR \"terror attack\" OR pandemic OR outbreak OR bioweapon OR genocide OR earthquake OR tsunami OR wildfire OR flood OR \"artificial intelligence\") when:1d",
   "source_status": {
     "google_news_items": 35,
-    "lrt_english_items": 10,
+    "lrt_english_items": 8,
     "errors": []
   },
   "items": [
@@ -69,11 +69,21 @@
       "sourcecountry": "LT"
     },
     {
-      "title": "New Director Seeks to Build Upon War Media Agency's Information Advantage - U.S. Department of War (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVUtMWUlvYXVDWGtnY3pta1FOdC1Nc0x5Z0Q5bnhHbmF4dDQ0bHVzRk1oMmx5akoxbThtcjh2NmlFRlA3SHA5MW1mV2Z2SnV3VWFLZGpXd1RNb3lXYlVOdGZMbDdxLUpDMVd4cTBsMjZKLU1WTF9xeThHbGxZSEc3eGY3SVY3VW11eTRLWHNOS0pXa1gzMU1mWjRQNkcyU3Iwc2xOQ3JPREhaOExxZGRGLWE3d3FWYUdPR0xiNlhSakE2dV9QN1hnQ0EwWmlCOWgx?oc=5",
+      "title": "The Return of the Economics of War - Intereconomics | Review of European Economic Policy",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1NWZFd6eExIV1hfWmhqUDgxYlAwNHVreGEwME51MTR1QjFhS1VzcE4tbmUtYU9fckUtNUY2LWlMRXJMbmZqOU1fMjJ1WEcwclNGc3JTMnJzNm9oWkhxcnJYM1VhWU5mTTBvcFlIVGwzSVdSRXVvY3M1Q2F3U3RhM21ObVF1RFoxMkpaSHRXNHdkanlnelRzdG9WLWtucmNHRklpUVBZZFI?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-17T19:07:24+00:00",
+      "seen": "2026-12-18T05:05:07+00:00",
+      "domain": "Intereconomics | Review of European Economic Policy",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Contracts for Dec. 17, 2026 - U.S. Department of War (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSE1ZS0R5MDVWX2IzNlJzT0RMaklLbXcwSzYybUZQa3FTOHJkRC1hOWFCZkF2ZXg5YXhkMU5iS3QyZHdVT0piY0NOeUJRcS12SC1MVGJJczlQZ1o0MmZ5UUFLVFRHYjhudWNsZDh2X1Q3LTFXUXVWMGdxLVhBYUR4T0ZmZ0huMFFhME5PbjlqSQ?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-17T22:33:13+00:00",
       "domain": "U.S. Department of War (.gov)",
       "language": "English",
       "sourcecountry": ""
@@ -99,62 +109,12 @@
       "sourcecountry": ""
     },
     {
-      "title": "CDC ends its probe into Salmonella outbreak linked to raw oysters - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSGNMMmE5dzliQmU1b0YycE56ek1BeTF1MWdIbkh5akZFc1h4aVdVVWFQWnF4YWtFWjFTZmVBOFFGMEEtQXFSZVJOTmtmR2NrT1J4and6MjVMMlh6NXlxN3pEbXE5M2MzeDkzRU5vcFBxNWZiRW5CS3N6LWk3eUFOX21CMjVWMHBmQkRWb29NZm9tbTZPaDUyZzlPNA?oc=5",
-      "category": "PANDEMIC",
+      "title": "Ukraine war briefing: Russia to roll out more AI on battlefield, Putin says - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXhscHoyV2kxNXVNSzFWN25zc1VMeFpVVHZWMGFBQmxBLVBUb1Q4WHB6aTFuZWxDbTBYUm5ZbGlUUEhuRWU2NFpYVzc5cXhkRkZ6RGItclpNd3lMeHFQN2xmQmJBZE1paWdPQlJ4ZEY3amQyUllTcWVfUzBMcUEzVTFpcTM3VWMtd2hhZjlIaEV0b2Q3UXQ3dkFsZGt1Z29zMEJWcnVwdUxqR2V0YVpVcA?oc=5",
+      "category": "AI",
       "severity": 2,
-      "seen": "2026-12-17T21:51:00+00:00",
-      "domain": "CIDRAP",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "U.S. Space Force Portfolio Acquisition Executives for Missile Warning and Tracking (MWT) and Space Based Sensing and Targeting (SBST) Host Joint Space-Based Infrared Workshop – Space Development Agency - Space Development Agency (SDA) (.mil)",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOQnQzYnYtN2E4ejdONS1aNFhDWkdrODVXUFFPNEpMN1Q1eHNLRHR1bTVHWHFvWkxfM0xFR0o5eDkzbEcxN18xemk3MGdqc1RRYklxQUh3NjZXSk5kUXczT0RWbVNoUGVpMGQ1VC16bDlyQml1a2U2MjdDZjdpbE9tQ3pVS0tmNnYyVEJLRVdCSjczVGVja3N0N2wtYV9CQ3JVcUpRQVNRWU1PRUtleGxFVTFKY3NfU3hEaHR4dHJZeTNLYVR2MHdMTGx3c1ZlYjJRbWl3V2NmY2xnTHcyelRwUmF5YmMzNHBMMnRDci00cEk5MnFJbHR3ZklmVmhOd1dtLUdpUGpIWFVId0E5ZkRWOFRLVUNPWTJGbUE?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-17T20:46:12+00:00",
-      "domain": "Space Development Agency (SDA) (.mil)",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Constellation is Rewriting the Playbook for Nuclear Power Operations with AI - Constellation Energy",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPb0NzckoyYXJ6Q2x6em9yREx4emcydGFfNkFLckVzdkx3ajd6SnRxTTY5RVJJM3FyRnNoVy13YzBxNk5ad3JRZC1KejRwTDMtSVotaWFCVDdvUkN4QlZ5WkU4UWhlOTZGRDlkZ3M2Z0gtTWc2QnpMbGQ4TTBBRFpxQ2hIWU1oUzlEWGdQNm80bWFfV1o1OUY5NjhRMDk1WWZWWHFETXpyYmJqTFpadDdfWW9mdVp3bnBzSGxYQ0FwWllHSDVkN2hLVWxB?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-17T13:00:00+00:00",
-      "domain": "Constellation Energy",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Kevin Cronin of REO Speedwagon, The War And Treaty highlight Sunday's gameday entertainment - Raiders.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWG9wX18zbUYyM01pSXh5dXdKZ3BtRkhKbmdQWVQxdmdJdmpzZlRMZndGNU80cUljZnQ1R3AzbVRweDAxd0lFbGZLalluQ3JpNWUzNHVHdVZUWGpFVEI1Zkc5RVdZdzN5d212Y1NPanpVU0F5YXdjeEJhUG1KdWNZSjNUcVF3NHNTM0pNSHdVX3FtSjF0N3hWNWZCenViRjA2ejBpT2s1NVNfQWJaeHdkOXFsUTBvZFRKcFM0?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-17T20:16:36+00:00",
-      "domain": "Raiders.com",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "An Even Bigger War in the Horn of Africa - Foreign Affairs",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81V3E4amtfVkNOOUl6eXJCX3VqMFpoMm9JYzJZZ3B0T1Jka3V5TWhZeEFSWFNpeE1pN0VGUU43QXZtSE8zTXg4WGpLUXFYVXFBU1JVSnpaVWJRWi1VMWh2NEVhS0xNYnZNWFBRYzF5LUk0V0k?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-17T09:00:01+00:00",
-      "domain": "Foreign Affairs",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "How should Europeans respond to Russia’s shadow war in Europe? - Brookings",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYjJ1ZGwxWVhYaDRHbjNzRGh3NVNjbXNwTWdKY3FESktFa2tidHdjcW5LV2xSZXFYUjRKVmxieGdlRmlETjVIZHJueUJ2bGJjaEdiVy1aVXhycUxWRGM1TFJTQ2ZHLTNKZVdORmhTeHN2dTVkNEh4Snh1R1VXNUVCd2g4WVBrc2JSNjB2N05nQ2JxV0s2VmdpZUY5OVY?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-17T18:14:44+00:00",
-      "domain": "Brookings",
+      "seen": "2026-12-18T00:49:00+00:00",
+      "domain": "The Guardian",
       "language": "English",
       "sourcecountry": ""
     },
@@ -179,12 +139,12 @@
       "sourcecountry": ""
     },
     {
-      "title": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGE5aVp0RGdLZXpOTmdXSE1yWTlzVnFYY3RLOVZkUWVxSU81T1NWWE4xZjQzdEUxVTRWUkRLMk9XUjlRSlpYWEg1ZkpsRktVQVBLMGY1Tk5jZUN1Z0h2cUd6cDNZdlQ2cEtMd1U2T2FrWGVNWmNMZ05MdExCVHFvMTdPSHBQMGt4MVE4Wmg5dzVzc3l4Z3FEc1BxOER5a3JHWHFZWHpWSlc0TXBPTHFQMnFaQ3ZqRVZueVNnRnpxVVJnTHh5aVE?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-17T17:25:18+00:00",
-      "domain": "Reuters",
+      "title": "Opinion | Ukraine Is Our War, Like It or Not - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Idnc0cVZoS25BSmxIMC1ITm44UUlvTTY3ZXowbEVzLThfRWo5dXc2cFMyNEdjeVd0ZGNkaWFKMGJIb0tvdDdzQlJ6THhHSmp6V3E3N1M0YjZpeXluWWg2b09uR2g5OGlnUlVNc1BTWXhPYlVnR0g4X25B?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-17T21:44:00+00:00",
+      "domain": "WSJ",
       "language": "English",
       "sourcecountry": ""
     },
@@ -199,72 +159,22 @@
       "sourcecountry": ""
     },
     {
-      "title": "Trump’s Iran War Has Been a Record Payday For Weapons Manufacturers - Mother Jones",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTE0tdTZRTnNVdTdnNjZ2MEFKXzB3WGFUOGtmUjFtTTdfZk1heWZqTE9USmNBbUhjcG9jWjJZT0RvUEQ3SFNTQTVTYUFUVVdXQXNPX2dlSGZBWFNDYmh4YUxBN3BTcUQ5ZWJBNWJycnUwcjg4V21YZTdCckxzajhRYjNWdHRaSnNaV19OWERiSWZBOUdXTU9aTVJFQlhrVVlqUzFJTnlMTmYtX180TWIzRlcyS0cwM3pD?oc=5",
+      "title": "U.S. Space Force Portfolio Acquisition Executives for Missile Warning and Tracking (MWT) and Space Based Sensing and Targeting (SBST) Host Joint Space-Based Infrared Workshop – Space Development Agency - Space Development Agency (SDA) (.mil)",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOQnQzYnYtN2E4ejdONS1aNFhDWkdrODVXUFFPNEpMN1Q1eHNLRHR1bTVHWHFvWkxfM0xFR0o5eDkzbEcxN18xemk3MGdqc1RRYklxQUh3NjZXSk5kUXczT0RWbVNoUGVpMGQ1VC16bDlyQml1a2U2MjdDZjdpbE9tQ3pVS0tmNnYyVEJLRVdCSjczVGVja3N0N2wtYV9CQ3JVcUpRQVNRWU1PRUtleGxFVTFKY3NfU3hEaHR4dHJZeTNLYVR2MHdMTGx3c1ZlYjJRbWl3V2NmY2xnTHcyelRwUmF5YmMzNHBMMnRDci00cEk5MnFJbHR3ZklmVmhOd1dtLUdpUGpIWFVId0E5ZkRWOFRLVUNPWTJGbUE?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-17T13:37:30+00:00",
-      "domain": "Mother Jones",
+      "seen": "2026-12-17T20:46:12+00:00",
+      "domain": "Space Development Agency (SDA) (.mil)",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "More than 400 incidents this year alone confirm: Russia is at war with Europe - Atlantic Council",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT2t0RmdzNlp3WVpTQlJBNFdodVdMQWlNUzNUVV9udHJjRDZIVWRxTExEcUw4WVdXc1I3TjJodUQ2czd2ekxvdks4Nl93Qm5iX1d3a0NnbXo3NlNwRDdPZkhZM3BlRmNDekYzQ0lLMnJnc1FmM0F2RXNia3FsaXRUQ184Xy1JRmRMampjYnZfamV3Vk9sWGs0T1h0OE5vcGRpakhzX3FsZ2RKMm80bFlXcndKcVUyUTB0OEZiQw?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-17T22:50:37+00:00",
-      "domain": "Atlantic Council",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWElvMGZoVzQ3V2w3d1Y2WUVFc0t0dDZPNGRhUkc5VC1DYXlSaFBUX05kUjhQUnRhNVJEMGNSYm1LNkxYRVE1N3ViamhmOXo5REhrQmZEM2NBcklSZkczZUpQbGlVVkhoYlFqR01hakF5bEFaekRzV1Q2R0NNQzZITkR6ejdxV3BESV93alNpemNud2hoU3laOWdNejJnZGtfeXFKNmVWX0dSVjjSAbABQVVfeXFMT2FOaWt4clZWV05IY3hhNHQ2SEVUQlFhbFhOYldMU3k3MXptZ0M0R3BIVVZQM3lwVURyZk9lbkRIUGdWakt2YmtCWXVZY2J4N2J4UEF0UEt1NTdwSTZRUEpRM1JrcHRIbUh3S0lIUVhpWUxUYktzdmlYVWlvZ3k1a0xsQ3VtbzlwYmhqRFpoeHU1enhnTlIxbDRGQTB2NVgySjVGNHo4cTk5cDJsTUZEWDI?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-17T20:37:08+00:00",
-      "domain": "Al Jazeera",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Contracts for Dec. 17, 2026 - U.S. Department of War (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSE1ZS0R5MDVWX2IzNlJzT0RMaklLbXcwSzYybUZQa3FTOHJkRC1hOWFCZkF2ZXg5YXhkMU5iS3QyZHdVT0piY0NOeUJRcS12SC1MVGJJczlQZ1o0MmZ5UUFLVFRHYjhudWNsZDh2X1Q3LTFXUXVWMGdxLVhBYUR4T0ZmZ0huMFFhME5PbjlqSQ?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-17T22:33:13+00:00",
-      "domain": "U.S. Department of War (.gov)",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "How can the United States and Europe manage Russia’s shadow war? - Brookings",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLW1sZnZjOXliS3JOa3gyUGlNM3A0QXYtcDNGcTg5ZjN0NGs0UUVLRlBMTlBxTUx5eFhiTTE0VGVHZGFOQy1fNF9YbU45WU5HSjNLS3RINHFmcUh0aVdJZDF4cE45YVA0bnpuMnRaN003M0JRVEtjXzJzeldTckFTWk01VXZkYU80QUlqZmt1eGstWEVtSENLVTREWDJSWUE?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-17T18:14:44+00:00",
-      "domain": "Brookings",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Iran attacks most tankers in single day since start of war - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0hVd0YzNm91WW93Y3FrNFp5RFZ0LWdZQWkzazBxTFVoOHh6eWRnanAwSGRFanI4NlFpQkRQQzd4NTR6UjdqWjA1TGJSSXIwTHFyWlFPT2dVWExSc0ItblF5MUJTYjFKTHZsZHA4a0x1YUp1RnFJRjBMa3k2MzZGVUVKZ2NERUFvSnlVWlpaeDJBcWpHVzRCaGg5czJDMkU1WkHSAacBQVVfeXFMTi1GVktTS3NJY0hER1lLZm9SMXdqMGtGOFRPQnQ1MkpYeTF5RUZEUEFNeE9EMW85YjFKcEctVmRaZkxneTRpQ3REWkhUNFdNdnJwSWo0eUFXZzk3STdIN24tMlVHcVBrdzFmN2h4TU11MWp2TkZiRXdDcWZJMnlVaFVQZ29jTG84TGNMalFlMmlxdDFkMzhISHV3VFFGdjJkQi1sRXFSTkE?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-17T19:48:29+00:00",
-      "domain": "Al Jazeera",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Tehran seeks to end state of ‘neither war nor peace' with US: Iranian president - Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd1Z0US1jYlJ2a1VVUzlDbHo1bHRiZ1lIU2tBMG1acUJIQnNSbUluYkM4N2Q5WGNaTUE0NEZVUFk2T3kwS0k3NHRSSjhsMlZVcWd6M3hrNDc2TW9hYzIzY19uTnlHSXRpdm9FakVfOTFYanFpU3gzZDhMS3pUOWZXVl9TMExNaGVPOTJaRkpabTdOQm03OG1fUWc2WnJxVTVNSHdqUGZpV0U5a2o5bGxNd1FGd2pNV3d1QV9OSHo0bF94UQ?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-17T17:16:59+00:00",
-      "domain": "Anadolu Ajansı",
+      "title": "Constellation is Rewriting the Playbook for Nuclear Power Operations with AI - Constellation Energy",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPb0NzckoyYXJ6Q2x6em9yREx4emcydGFfNkFLckVzdkx3ajd6SnRxTTY5RVJJM3FyRnNoVy13YzBxNk5ad3JRZC1KejRwTDMtSVotaWFCVDdvUkN4QlZ5WkU4UWhlOTZGRDlkZ3M2Z0gtTWc2QnpMbGQ4TTBBRFpxQ2hIWU1oUzlEWGdQNm80bWFfV1o1OUY5NjhRMDk1WWZWWHFETXpyYmJqTFpadDdfWW9mdVp3bnBzSGxYQ0FwWllHSDVkN2hLVWxB?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-17T13:00:00+00:00",
+      "domain": "Constellation Energy",
       "language": "English",
       "sourcecountry": ""
     },
@@ -279,12 +189,32 @@
       "sourcecountry": ""
     },
     {
-      "title": "The Ripple Effect: Five Flood Protection Projects Making Waves in 2026 - City of Virginia Beach (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOU1QbU5aVnVOcXZFTEFlSmtUTHdRTGVERWxCTXhXNVpvRWFKUGhHZEFqT1hxamMtcjE1S3ZrTjRKR0lEYUxGallocXUtc2Z0S3pMWlp5ZEZ6ZnZXbGNOMTZKRjdGY0xILVZvaU8walh5WjI3dkhFSDlxX1YydHpKSFRQbV9FOC0wa1JqT0ppbXE2TXl4M05WdEp3Ylh0QkUyaWo3dDdXV181TXhs?oc=5",
-      "category": "DISASTER",
+      "title": "Kevin Cronin of REO Speedwagon, The War And Treaty highlight Sunday's gameday entertainment - Raiders.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWG9wX18zbUYyM01pSXh5dXdKZ3BtRkhKbmdQWVQxdmdJdmpzZlRMZndGNU80cUljZnQ1R3AzbVRweDAxd0lFbGZLalluQ3JpNWUzNHVHdVZUWGpFVEI1Zkc5RVdZdzN5d212Y1NPanpVU0F5YXdjeEJhUG1KdWNZSjNUcVF3NHNTM0pNSHdVX3FtSjF0N3hWNWZCenViRjA2ejBpT2s1NVNfQWJaeHdkOXFsUTBvZFRKcFM0?oc=5",
+      "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-17T19:42:58+00:00",
-      "domain": "City of Virginia Beach (.gov)",
+      "seen": "2026-12-17T20:16:36+00:00",
+      "domain": "Raiders.com",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "How should Europeans respond to Russia’s shadow war in Europe? - Brookings",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYjJ1ZGwxWVhYaDRHbjNzRGh3NVNjbXNwTWdKY3FESktFa2tidHdjcW5LV2xSZXFYUjRKVmxieGdlRmlETjVIZHJueUJ2bGJjaEdiVy1aVXhycUxWRGM1TFJTQ2ZHLTNKZVdORmhTeHN2dTVkNEh4Snh1R1VXNUVCd2g4WVBrc2JSNjB2N05nQ2JxV0s2VmdpZUY5OVY?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-17T18:14:44+00:00",
+      "domain": "Brookings",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "More than 400 incidents this year alone confirm: Russia is at war with Europe - Atlantic Council",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT2t0RmdzNlp3WVpTQlJBNFdodVdMQWlNUzNUVV9udHJjRDZIVWRxTExEcUw4WVdXc1I3TjJodUQ2czd2ekxvdks4Nl93Qm5iX1d3a0NnbXo3NlNwRDdPZkhZM3BlRmNDekYzQ0lLMnJnc1FmM0F2RXNia3FsaXRUQ184Xy1JRmRMampjYnZfamV3Vk9sWGs0T1h0OE5vcGRpakhzX3FsZ2RKMm80bFlXcndKcVUyUTB0OEZiQw?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-17T22:50:37+00:00",
+      "domain": "Atlantic Council",
       "language": "English",
       "sourcecountry": ""
     },
@@ -299,12 +229,172 @@
       "sourcecountry": ""
     },
     {
-      "title": "Iran War Pushed Global Coal Use to a Record High - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQnBreDROS1ZJbkh3T2Q4ZGVFV0hHb2NsV1dsZEZEQUtXc2l2UHRyeTRWODVjZ0JUWXlQdDNmQWxidm5OdUUydUYyQkxZbDVOZkk1UzJFSV9yblR6Z3FoR2VBRkVoVVdoNV91T2N2cElsVDRqcmhvVlpfS0xfN2pBa21oNUdKdkYtU1ZjMjg3aTIydw?oc=5",
+      "title": "Romania says it foiled multiple Russian-linked sabotage attempts - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX1ljVU1sU0xtUUg4Y2dQa0x4XzhMZUhnVERMbkhpWS1WVWtMVHNDVkZ1N0oyZktvS2NxRjRTcFNvb0V1RU80LS1QaUlRbE56YkhTUzlpRFdNTDlHU253YXhtWXo1ZmNBeVlwcDhyRWk3eFcxQ2xyb08yNDRZODA5Wk01RkJOMVJvMnV4NG1COVZVRUpPSFY4NHBld1ZQcFlYdHFFUkppRmZIUdIBrwFBVV95cUxOQlZuUjdmOUdxMWFuWUhJdXdOclQzcHVPeWlndlNwZExvUFhWMmRvdk55TzhESktlYkNhZDI1UGZBWUFTXzMyN3d2QXJlaUxGSHNPVFFCS3ZNZUJ1cnZ0YUxQTEhuWDNFV1FLY2psVENqNzlrUWs3UDJTQTNybFhFYW1xTU1lbTZWN3A2WVllOEJnejY0Rl8yVHBKTDlnbDVya0tBOTNOSE5ZVzRFZjRJ?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-17T06:00:06+00:00",
+      "seen": "2026-12-18T03:45:11+00:00",
+      "domain": "Al Jazeera",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWElvMGZoVzQ3V2w3d1Y2WUVFc0t0dDZPNGRhUkc5VC1DYXlSaFBUX05kUjhQUnRhNVJEMGNSYm1LNkxYRVE1N3ViamhmOXo5REhrQmZEM2NBcklSZkczZUpQbGlVVkhoYlFqR01hakF5bEFaekRzV1Q2R0NNQzZITkR6ejdxV3BESV93alNpemNud2hoU3laOWdNejJnZGtfeXFKNmVWX0dSVjjSAbABQVVfeXFMT2FOaWt4clZWV05IY3hhNHQ2SEVUQlFhbFhOYldMU3k3MXptZ0M0R3BIVVZQM3lwVURyZk9lbkRIUGdWakt2YmtCWXVZY2J4N2J4UEF0UEt1NTdwSTZRUEpRM1JrcHRIbUh3S0lIUVhpWUxUYktzdmlYVWlvZ3k1a0xsQ3VtbzlwYmhqRFpoeHU1enhnTlIxbDRGQTB2NVgySjVGNHo4cTk5cDJsTUZEWDI?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-17T20:37:08+00:00",
+      "domain": "Al Jazeera",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Iran attacks most tankers in single day since start of war - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0hVd0YzNm91WW93Y3FrNFp5RFZ0LWdZQWkzazBxTFVoOHh6eWRnanAwSGRFanI4NlFpQkRQQzd4NTR6UjdqWjA1TGJSSXIwTHFyWlFPT2dVWExSc0ItblF5MUJTYjFKTHZsZHA4a0x1YUp1RnFJRjBMa3k2MzZGVUVKZ2NERUFvSnlVWlpaeDJBcWpHVzRCaGg5czJDMkU1WkHSAacBQVVfeXFMTi1GVktTS3NJY0hER1lLZm9SMXdqMGtGOFRPQnQ1MkpYeTF5RUZEUEFNeE9EMW85YjFKcEctVmRaZkxneTRpQ3REWkhUNFdNdnJwSWo0eUFXZzk3STdIN24tMlVHcVBrdzFmN2h4TU11MWp2TkZiRXdDcWZJMnlVaFVQZ29jTG84TGNMalFlMmlxdDFkMzhISHV3VFFGdjJkQi1sRXFSTkE?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-17T19:48:29+00:00",
+      "domain": "Al Jazeera",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRTAtNDJVeUdya2s2N2k3RHRLLS1IcU1IQzV5YTNTSHZaRHhObGlfaUIxV2t3dUtvWXozTHBtT0VMN1JSTFFidG9YbXdsMVd5X2FSbV9ScmlmSFNJcDZOWF9JYlc2cXZYMTl0RGdGR0pjWnR1TXltSGJCenBzdWxjNDd2SXdQWG41Tmc?oc=5",
+      "category": "PANDEMIC",
+      "severity": 3,
+      "seen": "2026-12-17T21:42:04+00:00",
       "domain": "The New York Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGE5aVp0RGdLZXpOTmdXSE1yWTlzVnFYY3RLOVZkUWVxSU81T1NWWE4xZjQzdEUxVTRWUkRLMk9XUjlRSlpYWEg1ZkpsRktVQVBLMGY1Tk5jZUN1Z0h2cUd6cDNZdlQ2cEtMd1U2T2FrWGVNWmNMZ05MdExCVHFvMTdPSHBQMGt4MVE4Wmg5dzVzc3l4Z3FEc1BxOER5a3JHWHFZWHpWSlc0TXBPTHFQMnFaQ3ZqRVZueVNnRnpxVVJnTHh5aVE?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-17T17:25:18+00:00",
+      "domain": "Reuters",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "An Even Bigger War in the Horn of Africa - Foreign Affairs",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81V3E4amtfVkNOOUl6eXJCX3VqMFpoMm9JYzJZZ3B0T1Jka3V5TWhZeEFSWFNpeE1pN0VGUU43QXZtSE8zTXg4WGpLUXFYVXFBU1JVSnpaVWJRWi1VMWh2NEVhS0xNYnZNWFBRYzF5LUk0V0k?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-17T09:00:01+00:00",
+      "domain": "Foreign Affairs",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Jus Post Bellum: Lessons from the 2003 Invasion of Iraq and de-Ba’athification - Small Wars Journal",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oaUZ5Q3hHUU9QNTZpdXlqNUJkTW9BSEFGTGJlNjVRLWJpM01OWWlfMXhDemJoc252WnEtc2JoNzhFcDdmcUp2ZXBVcjdwTjZzeHU3S2ZpaWRPOGMxbEZWQ01hMFhKTEE?oc=5",
+      "category": "WAR",
+      "severity": 3,
+      "seen": "2026-12-18T06:17:37+00:00",
+      "domain": "Small Wars Journal",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Department of War's Office of Strategic Capital Signs Conditional Loan Commitment of up to - U.S. Department of War (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUlk0MGRQUDRSOWt5NjV6ZkVKTm9QTHVmZ1Jwc1BtRC1ubXF3aFFRamQ3ZUNwNUxaNnR3UVZnTkZvQ2xJSThfVmVpdmRZQ1ExWWdoVmFVam5TdWNSQ1ExQUswelBUeVhBLVlYbWl0dkZVMzgyeE00ekxqSEhRVkdzLUdBQ2M3RHU0MG1FSUQ3aGVEQWxLekVyUFZrRTlSSmx0WWJvZUdXQmtqODhJZlBGREt6cnA4TjNSOEZPU3loWEI2TENZSmhSV2J6elBSa0Q3bGN0TQ?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-16T21:11:31+00:00",
+      "domain": "U.S. Department of War (.gov)",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Inflated bills, shoddy work: How predatory contractors scam flood victims - Cascadia Daily News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT0NRMVJsY3NJRVBMWW80ak1RT0JGeWhBT0ZQdkxqYnp1a2V6S2F4SVQ1SnRDb0xJWTNyYWZ1cW9FUGotOUJBakdLVHd2NE1tZndVQU1NS2kza2N6ZE1WNzFoYzdHeWtYRzhldnRuYnhCSHdXNVRrMnFMbVRjSkRvNGlWRmszZzE2YUthR1N0dFdrU0ZEUjdCb1dUS3RzbnJXbE1UM05OY1d5eDVhRHpyT1BtU2U?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-18T05:06:26+00:00",
+      "domain": "Cascadia Daily News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "3 people linked to Hollywood Hills home invasion robberies arrested - NBC Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTEJtbU1XcHB0M3R4TTFfNUlmcHhWcXBZeWZETHJZWktBeEM2bGdsWkcwUDJVc3RXdmRVUnF3QmYteFVjT2t0YTUzNXY4YllDdzhSMnBVUlBOMWhLWG56dmZFeTNhYm84TmNPZENoaTVzbG44UnVOM1ZMMjg3WmpLdExacWxUSFhWV1VYQi0yNzctWlpCT1JTOVNaaGV3Z9IBpgFBVV95cUxQQmI0Y2NZVkp6Q1FPV0xMOWJuN0gwMHhjWEhPT18zakM5WEZvbHNMSWFGM1N4MVVCaDBEamZhQmNyMTFWa3JSeDh3OHJFcDNsdENUUlAxOWZSYWsxWXNUY2dCaVNsTy04NVdyamM5bXY3VE1XWGRCbEJxTDlFYW1OVXVYYmFsVDRnWTFOVVUxOHRzb2xFcnNHbkxnTFNLVkFXX3R4MGd3?oc=5",
+      "category": "WAR",
+      "severity": 3,
+      "seen": "2026-12-18T04:30:28+00:00",
+      "domain": "NBC Los Angeles",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Heavy storms flood South Florida, delaying holiday travel - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVmNIVVZmVUw5TzFJS2ZKWFlDX01BSHAtUTZkRk1xbUtDamNmbktuX0U1akloVm1CZ3doR1JYSGpOd1NaZmdBckJSdFh0blRtTUZQbEhiRmJRTnEtWThoSXFEdVc2SlV1SnF4UjFfTVRiREpSbzl5SHBTQVRJdVJiXzZtM1czaTlfZEt5bUQ4alo2V1JhV0o0ZW1IVkRLMDBRZDZ0REx5b0R2QQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-18T01:24:55+00:00",
+      "domain": "NBC News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Opinion | A New Era in American Nuclear Power - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Tc045X1Y1S1prZV9HUm5pLUdvWmQ1QXhpV2s0NFpFZVAySjA2TUQxdGNVZURZV09zSzBTaWkwcWdQQ3c1c0xuLVdPRUh1QmJrOFM1bTVXM2thV2ZQcnRmZGxZTXE4OVdrbkc1VUJTdVR3aEw3M19mTmlKeko?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-17T22:30:00+00:00",
+      "domain": "WSJ",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Alaska projects enormous budget surplus due to Iran war’s high petroleum prices - Alaska Beacon",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNE8xNjRqaUhuNUNUaHcxWGpZX3o5UmttZkI4WTRHZGJoTTVLMkVqbGxCMy1FQ1otTkY5Rko2djFsTENua1Z5ZzVWbHh6SU9DQVMwX3p1ZndWTFdsSnI3YzRtYjh5em91V2x1b0Rqb19RTWtFLXFVZ2dLVjJWZ2VvR05VN0hiMnpmZmdPMzU3RjZ2aWZIRlB6Y2c4RWFnQThTVGNpdXdXemo4U1B3bkZWdWxuNGtBUQ?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-16T18:24:42+00:00",
+      "domain": "Alaska Beacon",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as U.S. envoys watch - PBS",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZEpXWmRpa01mdkdZS2VDNjFpU2RpamVCVjNSTXBYcEczS3BnaTdUdDdvN2FLTzFFeGxmaURkeVB2c0JDckJXTHhvcUhIREhSekM2Wjhjc3M3Mzg5a2RQQWtTOWdyMm8tQjNlLUEwNlNoOC1oRmRUVGV3bnc0VW5WMktpTEx4N05xTUJ5bHNPMndLSEFQMnF2ZFIxaWtIM3J1SzNSOENOQkFybnJkY1ZnX1BleUxQM2xEVTI0?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-16T22:19:44+00:00",
+      "domain": "PBS",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "NASA Seeks Partners to Design First Nuclear Reactor for the Moon - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZlBiaF8wc3IxMUFSd2drWUIxS2pyQUR2bWc1RVl4Mzg1M2FJN1ZSdlJyMzJ1Y1ZPVVpHcDFCS083ME4zLUpCUW1kb2tNYnZudXFHSmN4a28yU2ZkUVpYbzFWbzViSWVDUnFjVXdXbURsUmpxZW14SWN2dTRCS1RWV01lYm8tdzBLcGVQUnN5bUNLZGpseUkxMjItd2U1bVFoeUkxRmhXVQ?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-14T08:00:00+00:00",
+      "domain": "NASA (.gov)",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Peruvians living with flood risk begin latest climate litigation against German energy company - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQamkzQ09rQXk3QkRxNEl3ZU9kcHhrMWprSHoxYzc0cXpCUkRkZmcwSWM3WWdtOGlWcnJZQXQ3WjdiYjl6RkxOR1JoeS1udG9vRlhoT2w0a0RmUUo4dFlFd1U3Z1RweFM0R05SVDdwZTQycE1PYW9TdW5FcHo3clhlc2E5cl9OQlFPMm9yME5KN1FhWTZiWHZ6VDJTV2JWYi1GUlNsc0JOQXN0TVpXdXB0NWk0RGMxYjZ6VV9kOWJR?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-17T12:53:00+00:00",
+      "domain": "The Guardian",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "UPDATE: Coastal flood watch issued by the NWS from Dec. 23 - Sacramento Bee",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mQ3RzMjdkU0NENEZDYWdGRHZsRmJHcS12ZkptcXg3Nmx5dWJueGhzMTRsMHZ5OHYyaUhvb0JmQ295SHNhVWhjOEI0VDBjNVNqUXV1MGw0b2dVSnpYRW5QM3pnbEJ0TWx3TERTV0k1Zw?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-18T04:54:06+00:00",
+      "domain": "Sacramento Bee",
       "language": "English",
       "sourcecountry": ""
     },
@@ -315,96 +405,6 @@
       "severity": 3,
       "seen": "2026-12-17T17:24:35+00:00",
       "domain": "World Nuclear News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Herbster gives more than $100,000 to volunteer fire departments for Nebraska wildfire response - Nebraska Examiner",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM1E1Z0Rad3pyc2RzX2FYMG9nMnRBSW9sa1lReG54VVRkYXA3aXhCRFBNSWRKblg4LUtPQmJKM2RYNVZyeHBHcmw2S1h6ek9EdVc2VG0yemRFbnQ4WGoxNU9kV1F4WEc2RjBPN21sb1RreFQxZVpGMXRxZ0RwYWU3c2dIWXJpdHkwekNYelJQR1lVYUpjbzdwTkRheWlLWDJOb0tJWTJ5OFFtVklFTmtERXI0SzZhZm5VTHRjU09PMG5IcmZuVlU4dUlmS09QZw?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-17T19:31:47+00:00",
-      "domain": "Nebraska Examiner",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "How Congress Could Attempt to Broaden Nuclear Waste Repository Options Beyond Yucca Mountain - CGEP",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNb0ZXNngzcGFWOU94MWxrTHV0V2thVzZaOUx6RFFCUE45aTJ1MUhsejlpLURROWxIRGxHM3NFRjVBc3VkR3AxZmRyVWFfV192clh2N3pwWWRBakZ5WlZFdlJuRlJtWVVLeVF5eWh6cUttT05nc1lBRnE5Y1NaOFN1ZkVmanpEaTUtclp4R2doV1E4SGZMVjJSTEtYVGxzLWhjYnZRR3dZSkpjRjV2SWNpd3JXUmpjY2Y4WEQ5TTVmVnNrVFhreDlEclpxQQ?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-17T16:01:05+00:00",
-      "domain": "CGEP",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "St. Mary's County seeing measles outbreak of at least 42 confirmed cases - NBC4 Washington",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQVYxQnNISGViM0w0ejdMY3FFUmFjRTYtclNwbHFoZU4xZHVLeEZieUFSM1hERzhYeUVOMllZd3Z4S1c2VWI3cGZ2aWsxTE9ONHh4Z19iSmloSWdISHREbXU2TVV2MUlrZzhDU1dyTzRsdTMtOXd5dzdVcTFHODUyVkw0aFl2ZDJsZWl1ZVU3YzJraUVvMGJsSEtIazd0NE9WclJqWlJ2TDNoRDBDOXRiSGc1US1NT1o1T0l5V9IBxAFBVV95cUxQRzMzbVdyTExPOERnMmZ0bXBNeXFNUkpva0J6RWE3Z2VNRkRObXlGYm5kc0lCWEtOeERSRlNWVFpzWm5nYmp3UlBtRWxqMHpxNXM4RVdjRnA1ZGJySDJrbjhQc2d6Q2ZoMmdkZGtRVmlUMUdqQVM3c0tGUHlYUTdFWE1jVTNlRmhaaXdYZzdTZ3NubHhVeFJvM2ZsN241QXMtWi0yXzhRbUpFMk9JSVJJZnpxdmI1bXBQUmJ0RGhxaFQzQXl4?oc=5",
-      "category": "PANDEMIC",
-      "severity": 2,
-      "seen": "2026-12-17T23:12:49+00:00",
-      "domain": "NBC4 Washington",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "European nuclear power news from Poland, Belgium, the Netherlands -- ANS / Nuclear Newswire - American Nuclear Society -- ANS",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObWU0WThqM1ltcnUzV2RDa1ZIS25CTGNqZnZVeUhXOVp0U3ZPMFpkU1hobkxubXNmV2tSX3BIOWgxRlJhNExGWlVpcFFCTl9CSnVrU1pFREVUNThFTVJkZm0tVFphVjVaQ245ZjVMTXVwQkM0NFloRlJ4MHAtcHZBOEVMa1hPeTJJZkRTYm5abUI2TGVWcFhoOG13dFdOM3JCSWltQzFiTUF6aHVPamxaa1NvYw?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-17T19:21:24+00:00",
-      "domain": "American Nuclear Society -- ANS",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Russian Offensive Campaign Assessment, December 16, 2026 - Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMEUyRkx1d0RNUHpDYU5PcFJRMTViWDJxRW4zeFp5MjVjWl9yQ1A3S1BQNHNYWDBKRkluWmVXWmdlUHpUdjFlbVBKd1VSTklNbUpQMkYyZmZYcUdQQTl3VUh4Snc1TkE0R0JwWlBiRzgydnRJTWVMdW9QcmpkQS12ZkJUcDNCYU1VYXQ3TXotWXhMVGpENXktV3loS3lHWlJuVkE4aGZQbHR4NGtK?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-17T03:30:35+00:00",
-      "domain": "Institute for the Study of War",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris - PBS",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVWZUUTdITDJuM193V0tQSE1zNGhiTkd1bTFZS0N4NmlBY2lSclJ5ZVQ4VXlfb1JYQ1oyU2JLNEVVTXJTazVVTlMxWGlpOGstQWFwLTc5ZlpwNFY2NTZvai1rNjR1Snl6WjJDejhmYXdqSDVwOGhhX3pwS01kUGJGX1FtTjZTdzdaM0RJc3FKSlZhUDJSUVFveWFxVnR4bzk1QTBSYXNYVnNDRExqYl9YT0hiNkduSXBfdDd6NUJzQ3V1YmQtVElDVA?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-16T16:47:25+00:00",
-      "domain": "PBS",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Blykalla applies for pre-licensing assessment of SMR - World Nuclear News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZW5CMHBuQkRlTy1lS1UyZzVZVUlMQWlwSGcwekwxYXB0NTNFUVNucG10RHk4N3VoTW5ROS1ydG80VXI3SXdaN1dYWmZPQTU2UHJ5OUlhMmNUcGdxc2JsUzFoSmdXaTFHeGJ0ZzRjSVVNSXN4ZkpJMUh2NnVDc3MtMUl4V29VYncxUWUydkpRVVc1aVZIRnZ3LUlET3Y?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-17T17:18:26+00:00",
-      "domain": "World Nuclear News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "US Air Force officer first to be discharged for opposing Iran war - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeUpVTzc3ajZ4SS1Lc0pjbXhnTlEtd2JrVXc3UGVMbC1nb242ZUNuZEtJVnd2R0k2RTBGamozeVFxcUYzVVJwdnpBZjdaVUlZT01KUkx6WGNkSzRmaUozaGE0XzVfb3hmQk8wZFZ5V2lCMDhTVzd6V1dFYnUyNkpPdFBOV0JkMFVGMDJKTzdxV0V2OVViLXFvMmdRS25BWXNRVWxZTGVVNVBfQmlOdUdzby1qY09QakxQ0gG-AUFVX3lxTFBWdXZxaks1S24xQmV2N2QtZV9EdWlSczR4N3MzNlV1dWxUcXJMSnpmOVlxR3NaVFd1NkVwdDZGUVJpbnpqNGFORjhwQUNBazE2aHlvSEkzZ2dYZ2k4ZHpCeTBWRW91bjJNT2duZ2ZTVzhOazdyUXVQVk9VNTEwenhxbkw4a0RkQlJJZHA4ZU5DZGoxdDktZGRHZVhSdm5JV2czQWRjWS1vS3lHY25CLVMtc0g4Y3UtWm5hRWFmM0E?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-17T15:08:03+00:00",
-      "domain": "Al Jazeera",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "What Pilots Learned from Autopilot Could Change How Doctors Use Artificial Intelligence - Harvard Medical School",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnhqZjF1Zm51T0VSMkdYYzFmTWQyNllLQnNuMmctSTR1U1h0SzFZUzJ0Q0VUaHBETEhZR1I4b2NNVENESUxGOFYtcVh1WlNzajZhU2NaWi1Xd0dBQkNMbzF2YU5haUdjaktjbGZEWm5NM21vU1ZlNDEzNEtVVlFSaGxOQnNBWldwbmxiLWZETG5GRVEzY1FMQTdHMnVwRDFlQy10VmM0eS1ncWVPZDFzQg?oc=5",
-      "category": "AI",
-      "severity": 2,
-      "seen": "2026-12-17T12:00:00+00:00",
-      "domain": "Harvard Medical School",
       "language": "English",
       "sourcecountry": ""
     }
