@@ -1,72 +1,24 @@
 {
-  "fetched_at": "2026-12-19T14:11:39.202009+00:00",
+  "fetched_at": "2026-12-19T18:27:26.889812+00:00",
   "source": "Google News RSS + LRT English",
   "query": "(war OR invasion OR ceasefire OR nuclear OR missile OR \"terror attack\" OR pandemic OR outbreak OR bioweapon OR genocide OR earthquake OR tsunami OR wildfire OR flood OR \"artificial intelligence\") when:1d",
   "source_status": {
     "google_news_items": 35,
-    "lrt_english_items": 6,
-    "errors": []
+    "lrt_english_items": 0,
+    "errors": [
+      "LRT English: HTTP Error 403: Forbidden"
+    ]
   },
   "items": [
     {
-      "title": "Lithuania’s PM says Russia may move some forces from Africa to Kaliningrad",
-      "url": "https://www.lrt.lt/en/news-in-english/19/3147264/lithuania-s-pm-says-russia-may-move-some-forces-from-africa-to-kaliningrad",
+      "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": null,
-      "domain": "LRT English",
+      "seen": "2026-12-19T15:26:28+00:00",
+      "domain": "Reuters",
       "language": "English",
-      "sourcecountry": "LT"
-    },
-    {
-      "title": "Lithuania must maintain diplomatic contacts with Belarus, foreign minister says",
-      "url": "https://www.lrt.lt/en/news-in-english/19/3147125/lithuania-must-maintain-diplomatic-contacts-with-belarus-foreign-minister-says",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": null,
-      "domain": "LRT English",
-      "language": "English",
-      "sourcecountry": "LT"
-    },
-    {
-      "title": "Lithuania’s security chief warns of growing recruitment for sabotage through Telegram",
-      "url": "https://www.lrt.lt/en/news-in-english/19/3146367/lithuania-s-security-chief-warns-of-growing-recruitment-for-sabotage-through-telegram",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": null,
-      "domain": "LRT English",
-      "language": "English",
-      "sourcecountry": "LT"
-    },
-    {
-      "title": "Lithuanian FM says Russia planned false-flag provocations from Kaliningrad to blame Kyiv",
-      "url": "https://www.lrt.lt/en/news-in-english/19/3146362/lithuanian-fm-says-russia-planned-false-flag-provocations-from-kaliningrad-to-blame-kyiv",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": null,
-      "domain": "LRT English",
-      "language": "English",
-      "sourcecountry": "LT"
-    },
-    {
-      "title": "Rights groups urge Lithuania to reject plans of phasing out Russian-language education",
-      "url": "https://www.lrt.lt/en/news-in-english/19/3146120/rights-groups-urge-lithuania-to-reject-plans-of-phasing-out-russian-language-education",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": null,
-      "domain": "LRT English",
-      "language": "English",
-      "sourcecountry": "LT"
-    },
-    {
-      "title": "Vilnius shortlisted for prestigious European filming location awards",
-      "url": "https://www.lrt.lt/en/news-in-english/19/3139369/vilnius-shortlisted-for-prestigious-european-filming-location-awards",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": null,
-      "domain": "LRT English",
-      "language": "English",
-      "sourcecountry": "LT"
+      "sourcecountry": ""
     },
     {
       "title": "Early morning earthquake shakes Simi Valley area - NBC Los Angeles",
@@ -75,6 +27,16 @@
       "severity": 2,
       "seen": "2026-12-19T10:44:40+00:00",
       "domain": "NBC Los Angeles",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "2 earthquakes strike Southern California within an hour, rattling Ventura, L.A. counties - KTLA",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMXNhV0N5OGExMmdzbl8wU1gtLUd3ZldPUS1JR1hfTlI4dnRtS0Y5VlY1bk5BMVNBWlltVUZZWmVfa1VibldjTTNwRjhiLVdmcWNBUFI3VnR6UmxBeUVqMGtUd0pwZXQwRjVOb1liT3g0Nlo3RVNrS3pFYmk1LW16aUR3enhUcVpjZUhxOGZ6QUtGTG02dUdQdXgwU19sVzDSAaQBQVVfeXFMTkV6eXpNSUtSYW0wZFh6Y1BiaEFiZFl5bEI1WEZtYnd1YVljNktOQTRteUREeHJvYjlmQzJTOEQyNWd5QzVqYVdiNVdndnhmUzhDSmx6MG4tdkllYjNoNF9qbmxSN0xRal9WZ3hLZ29nd28ydnVyWjNPbnI3Z2xYakZsLTlTSWsxaG9nbE16cmJ5MmhrQVBRNDFnNGNhZWVWSWhxSzk?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-19T16:11:48+00:00",
+      "domain": "KTLA",
       "language": "English",
       "sourcecountry": ""
     },
@@ -89,16 +51,6 @@
       "sourcecountry": ""
     },
     {
-      "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-19T11:57:14+00:00",
-      "domain": "Reuters",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
       "title": "Congo races to contain Ebola as outbreak nears city of 17 million - PBS",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaHBueW1wdGhvMVN1dkFLek9TaXd2R0NmVVB1WDNOTXFlYU5pLTJTSzFna2ZGTkpFSmZsVG54eGxrOVJHbjE2QUdNazBFRFV6cVM4UHBGcTduTnR0X1NkdnF5WWZDaDUtWV9oNjQ1MmZiaF9taldQNkk4czRsa2l6RE1jSzQxcHJ3eUMxbzQxWmVmODZkZnhQbncxc1diRGli?oc=5",
       "category": "PANDEMIC",
@@ -109,12 +61,12 @@
       "sourcecountry": ""
     },
     {
-      "title": "Pentagon task force called for war colleges to study Trump’s political foes - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRmY3T21PRTBQd3hzTUo3SHVRWGE2bEdHcHRYLTBEc1h4eFUwZDFTTlNZNktRQ203VjJTallmRjNORUZkZEVZZTh5OUYwZzRGSmNZcThnWThGUHJOWHBnbEg1U2hkcmxNclg5dXlHN0RyYm1wMTN6Q1EyTG9PS195WllBTEg0cnV0WEhrZ1E0NUItaXF1V0xGc0NXTlZQUVhFYlJiUzlaQ2syd0d2VjdJQVBIdFNJSEoxSkdPN2ZMTEEyOFBVdkQw?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-19T07:13:32+00:00",
-      "domain": "The Washington Post",
+      "title": "How Iran Can Rapidly Acquire Nuclear Weapons Without Developing Them - Hudson Institute",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcEZ4SWx0S2tPclBQb1lBdUV2ZnFlbEczRXJ2dnJjQmdGd2oyZTlTX2doQlh6bDBvWkVfXzBiNjN4YjN6UnF5TGkzTDVzRjE3RTBPSHlVT3NMSER1b1cyclBxQnlncm1UdUpYOE15bENCZktPUm9nd3JDYjgzRWRiVjZ4MkNteUtLN1FYZ3hnTG1ZNWNfQmhVUm9rbVBUZ3RZcG1XRkxaNXlZTW0zQ3E3T3FKYzczWi0yblMwUzh6VERJdDVRUV9yTXM3SnZtblBF?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-18T21:35:32+00:00",
+      "domain": "Hudson Institute",
       "language": "English",
       "sourcecountry": ""
     },
@@ -129,26 +81,6 @@
       "sourcecountry": ""
     },
     {
-      "title": "Magnitude 7.4 quake strikes off Japan; no tsunami threat, but officials warn of major-temblor risk - Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdXVNOUZJd2pJTk1iNW8yVk5CRFJJOHl3cDdtVnJjdGFQOFJhNHU1eDZRNE4yblJLOHJNTDN6bXF6WlpUX3M2aGFkUnVBdkFaSlNYMEZ5WlFrQlViQnRoLXVNSU1JSHlZWlNNWEE5ZW9neTZ6SjBtRHNSVDZ4Z0lNdEJvY2xITFlzQnB3UW9OamEtU21XUUotT21laDgtR3NBNHgwVWxhaUx4SkRsenh2WHBqcmphZw?oc=5",
-      "category": "DISASTER",
-      "severity": 3,
-      "seen": "2026-12-19T03:40:00+00:00",
-      "domain": "Los Angeles Times",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Russian Offensive Campaign Assessment, December 18, 2026 - Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRnI0NWI2dXJzMmw3M1gtUkpHMzBQbm5uMFcyMnF2MlFsZDQyQm45Y2VXc19BSXk2YmhnWU1ldzE1VU4xOVd6enkzVHBYYkwzOXk5VFFLei1iSVhzMTU5a21UMEs5MW5BRVYwSlRuRDBydl85WUFBUTdqQnhyeXNlWkN3VzJ2SElSY291cXBuRjlUUVZHSU5rNUNZcUhBNlh1aTB1MzJ6U2FQVVZx?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-19T01:01:55+00:00",
-      "domain": "Institute for the Study of War",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
       "title": "Hegseth’s war college panel floats scrapping master’s degrees - Federal News Network",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd0FJVElmNm9ySk9wd1AzZHMtUHFRME85RW1EelhVeG83Qmp3bnNHS3dlSDZSbmRXTkpzYVhzb3FONUhyU3Q3UnI1OUNxa2NzQmVINXRGTjBWYWIzeDZrZEJZSDhkYmFLTjNXZnBkNmllM1ZXQjQ0NzRkYmozeWd4S1M4LXZGZ2tXYUpBLS01blp4U1NhbTlSdk5kb1EwUDhSMHZBYmRDSU5YSFhOekZINFJ3?oc=5",
       "category": "CONFLICT",
@@ -159,42 +91,22 @@
       "sourcecountry": ""
     },
     {
-      "title": "Teaching Victory: The Full Report of America's Senior Service College Task Force - U.S. Department of War (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZ0Fzc0g5UE56SEVFQTVEaWw4S3FsbnVvQV8tb1c1SzBWU0lZZWZSNnlta3NJajBtcGNHN3V0bGlOY1puY0E0aVNDbTBmSzl4WlM2RjRTTGdrcWd4bWlsSXV4N1EzR1pZU01jNUhEMnE3X2xFbEIxZGQyRUEwQ3ExMkhNU1M4dUt4b0dQTXJQaFhRUndaejNEMXVzVFd0VzdFVmgwOXhXQ0NWX0NzcXJ4cXU4eHlUaF81YXRscHNiUkxmTGJNaHplbjVCQTM4cm5KZmtN?oc=5",
+      "title": "Pentagon task force called for war colleges to study Trump’s political foes - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRmY3T21PRTBQd3hzTUo3SHVRWGE2bEdHcHRYLTBEc1h4eFUwZDFTTlNZNktRQ203VjJTallmRjNORUZkZEVZZTh5OUYwZzRGSmNZcThnWThGUHJOWHBnbEg1U2hkcmxNclg5dXlHN0RyYm1wMTN6Q1EyTG9PS195WllBTEg0cnV0WEhrZ1E0NUItaXF1V0xGc0NXTlZQUVhFYlJiUzlaQ2syd0d2VjdJQVBIdFNJSEoxSkdPN2ZMTEEyOFBVdkQw?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-18T15:18:43+00:00",
-      "domain": "U.S. Department of War (.gov)",
+      "seen": "2026-12-19T07:13:32+00:00",
+      "domain": "The Washington Post",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Exclusive | GM to Make Tomahawk Missile Parts in Latest Defense Expansion - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON0NRMG5XMExRVWM2SVpQaHZSZEFTNkhVWVZrZUt5anlwVU9mR3NBeHIxOS1OWmU5SG9uZ0JhYTZMWUFtZkZsWGlQS196Z2t0QXdieTJKVWswWDlvT0NNb2xnM04tc053YzZDODBqRkZlaHcxbW1sQ0xhWnVfM2xfeXhXYXVXdmtfckxWMDBzOGl4dEFnaDZRVnVaRUJGXzdHdTBNOXRIR3Q?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-18T16:39:00+00:00",
-      "domain": "WSJ",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Nuclear roles of ciliopathy proteins BBS4 and BBS6 in the cellular stress response - Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QQlVyMWZoNTJ1UFVYSHBycng5MzJoamQybU5DUTduUHcxM2JtNlVkdmU2VjlLV2p5Q21fczNlZkptaEhCLUx3cnBybXV3MXM0M19YRXMyWXpud1BUSVI4?oc=5",
-      "category": "NUCLEAR",
+      "title": "Magnitude 7.4 quake strikes off Japan; no tsunami threat, but officials warn of major-temblor risk - Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdXVNOUZJd2pJTk1iNW8yVk5CRFJJOHl3cDdtVnJjdGFQOFJhNHU1eDZRNE4yblJLOHJNTDN6bXF6WlpUX3M2aGFkUnVBdkFaSlNYMEZ5WlFrQlViQnRoLXVNSU1JSHlZWlNNWEE5ZW9neTZ6SjBtRHNSVDZ4Z0lNdEJvY2xITFlzQnB3UW9OamEtU21XUUotT21laDgtR3NBNHgwVWxhaUx4SkRsenh2WHBqcmphZw?oc=5",
+      "category": "DISASTER",
       "severity": 3,
-      "seen": "2026-12-19T10:08:16+00:00",
-      "domain": "Nature",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRE03alFNWTd2bV9RMVdna2tfcEt1ZHl2UUttYnpLVDdOeXBlWEJ4OVZIQldPOE5tX3ZtNHV1T2JaTlV5bEJzLTU5NV9jdW5Oc2dfZ240MmNsbEVieHpOVElQalBnQ0o5MDh1MVQtM0FSdUNxZ2tXVnNPV2M4VDc3VzJVV3J3RFV3RnVtTkhnekpTUnRqbWpIdVF30gGfAUFVX3lxTE9FMXZfNmRtVm5yN2RXNmYxVUZaWF9QREMtVm05dmtYN3ljRndSTzMwSXJwSUh0Q0REc2l5bDg0dGl2ZTlrZ2FPdGhRbWdJQzZsaWNKYjU0c0hncjg4YzBUMjVNVXJCT29vc2xobEkzMWJ3a1d4VWFCeWozeTVDNTdZYWxfRXZGWVJsMzZnRDdBYzVDOVdWZmcwd1dYNGM1SQ?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-19T06:00:01+00:00",
-      "domain": "CNBC",
+      "seen": "2026-12-19T03:40:00+00:00",
+      "domain": "Los Angeles Times",
       "language": "English",
       "sourcecountry": ""
     },
@@ -209,12 +121,32 @@
       "sourcecountry": ""
     },
     {
-      "title": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer ‘good chance’ for longer ceasefire - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcmItam5NbnNnLWR2dV81blctQ0FTZDRzNEhFek9hVFBxWVFaX1NhanZsZGFJNlBfejJhQUFNMDR1Q0k0NUhBS29XS3pwT28xTnpkUWFid2pXYTJxZEdnMG9hNkdGbjNyZldEOHpvT0Zob3k4Mk8xSWFwUnY4YUtpOUh3M1FUcEVIZmlycmstSzltazdXMjdKX191cWZiN0dDZ2RYR1BBeFd3SWMyenBKekc5OUtwaUdmQjR4LXNqeDRTc1BGeFRtRmdjTVlxZlUzVmQ5X2pUcXI0MWdBNWE4dWZR?oc=5",
-      "category": "CEASEFIRE",
-      "severity": 1,
-      "seen": "2026-12-19T02:08:00+00:00",
-      "domain": "The Guardian",
+      "title": "Russian Offensive Campaign Assessment, December 18, 2026 - Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRnI0NWI2dXJzMmw3M1gtUkpHMzBQbm5uMFcyMnF2MlFsZDQyQm45Y2VXc19BSXk2YmhnWU1ldzE1VU4xOVd6enkzVHBYYkwzOXk5VFFLei1iSVhzMTU5a21UMEs5MW5BRVYwSlRuRDBydl85WUFBUTdqQnhyeXNlWkN3VzJ2SElSY291cXBuRjlUUVZHSU5rNUNZcUhBNlh1aTB1MzJ6U2FQVVZx?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-19T01:01:55+00:00",
+      "domain": "Institute for the Study of War",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Teaching Victory: The Full Report of America's Senior Service College Task Force - U.S. Department of War (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZ0Fzc0g5UE56SEVFQTVEaWw4S3FsbnVvQV8tb1c1SzBWU0lZZWZSNnlta3NJajBtcGNHN3V0bGlOY1puY0E0aVNDbTBmSzl4WlM2RjRTTGdrcWd4bWlsSXV4N1EzR1pZU01jNUhEMnE3X2xFbEIxZGQyRUEwQ3ExMkhNU1M4dUt4b0dQTXJQaFhRUndaejNEMXVzVFd0VzdFVmgwOXhXQ0NWX0NzcXJ4cXU4eHlUaF81YXRscHNiUkxmTGJNaHplbjVCQTM4cm5KZmtN?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-18T15:18:43+00:00",
+      "domain": "U.S. Department of War (.gov)",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRE03alFNWTd2bV9RMVdna2tfcEt1ZHl2UUttYnpLVDdOeXBlWEJ4OVZIQldPOE5tX3ZtNHV1T2JaTlV5bEJzLTU5NV9jdW5Oc2dfZ240MmNsbEVieHpOVElQalBnQ0o5MDh1MVQtM0FSdUNxZ2tXVnNPV2M4VDc3VzJVV3J3RFV3RnVtTkhnekpTUnRqbWpIdVF30gGfAUFVX3lxTE9FMXZfNmRtVm5yN2RXNmYxVUZaWF9QREMtVm05dmtYN3ljRndSTzMwSXJwSUh0Q0REc2l5bDg0dGl2ZTlrZ2FPdGhRbWdJQzZsaWNKYjU0c0hncjg4YzBUMjVNVXJCT29vc2xobEkzMWJ3a1d4VWFCeWozeTVDNTdZYWxfRXZGWVJsMzZnRDdBYzVDOVdWZmcwd1dYNGM1SQ?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-19T06:00:01+00:00",
+      "domain": "CNBC",
       "language": "English",
       "sourcecountry": ""
     },
@@ -229,12 +161,12 @@
       "sourcecountry": ""
     },
     {
-      "title": "Amazon Plans to Back Vistra Nuclear Project in Pennsylvania - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON1M1SXYwQkx3RmlhY3gwYXMzY2g0ZXR2TjRhbWxxVkpnSlZpUW5LTlhBSjc3UmRwSEZCc1VtQVRZeFQxSGh0VC11Z05rNmNtRjM5b05fTzFRZHBCM0ZCY3o1RG1iTkZjS2JDdUtsSG96cl9FNnZUal9VT1dZcXZxck1zd0JGcGhBc3E3UW5GZ0o1emRoNGR6QmI5bWtnQWR4LXFUaDkwa2hnM2Y4UXpB?oc=5",
+      "title": "Nuclear roles of ciliopathy proteins BBS4 and BBS6 in the cellular stress response - Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QQlVyMWZoNTJ1UFVYSHBycng5MzJoamQybU5DUTduUHcxM2JtNlVkdmU2VjlLV2p5Q21fczNlZkptaEhCLUx3cnBybXV3MXM0M19YRXMyWXpud1BUSVI4?oc=5",
       "category": "NUCLEAR",
       "severity": 3,
-      "seen": "2026-12-19T02:29:00+00:00",
-      "domain": "Bloomberg",
+      "seen": "2026-12-19T10:08:16+00:00",
+      "domain": "Nature",
       "language": "English",
       "sourcecountry": ""
     },
@@ -269,42 +201,42 @@
       "sourcecountry": ""
     },
     {
-      "title": "The Future of Transporting Nuclear Materials - The Breakthrough Institute",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRTYtX3J2c2hkc2dUN0EwN0thaFVwZXNDMkttM1h6WnV5Z0xOcC0wQW9ZOWxxd2VBZEx4XzdZNEVCZlVJQTF5NWVINGt5U25KUHVCallRaW51LVI1N3RIRktiZXhseElUeEJRbFU4NS1iX2UwdHRMYzFfNV9IVmlmdk4tb2FYZF8xSVQyRS1vSjRQMUI0OUtRZzRDRHo3U0J6aHV4RTFZcU0?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-18T22:50:00+00:00",
-      "domain": "The Breakthrough Institute",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties - ABC7 Bay Area",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYTJKRWExWnhWbURGTm1RekwySnBJLVJaQ3pUY0NLZ05SOXlrRFNjeDVjNHpnam03TVFPMVU3aFFNOEUzZWxXTHhBaU56MmJuOHRLaHBUMVdtbWNSVWZzaDZqQ1RoOVRvWWFhTHlWd2hrU2toWFhTaTB4bWZGc3lVVDVCaUhxQk5UQVBpdHI0RThTRk5UYzJISWVtNjAySkhOUHVwOVFUX281NUtBcTYzQlFyX3ZsWlV1NEJHTHJEZ1JiaWRHb1AzemtpeVo1S1JqVlZRS1hWY3hCOFhWYmotcGVKcXHSAeoBQVVfeXFMUEsxM3ZZekxUVHFfQXNkT3BpOEdSQy1xWGRiQ3FXd1l0STJHR29TYUxJVzNKT0R1T0E0aVgybFJlc3NVMDNnQVB4REN2RGt0U1dsaVdteXJnOHVQYWNWLXR6VUpmYTZ1NFN1TEtiN015V0d3NmlfR29KWGdSSENteW5YZURHOHFGS25SeUtvSmNxRm9QVkR2Vm9QdUZzTmNSaXlqTTVTeFlnZGV3MWRjU1E4YWNnMG9NQjMzS2dUZ1VzUUJMN1pEYWU4TkU3ck5tT2x4bTZvLWpXMkFfRjN1RDRiZFhSOUMyT3JR?oc=5",
-      "category": "AI",
-      "severity": 2,
-      "seen": "2026-12-19T12:25:22+00:00",
-      "domain": "ABC7 Bay Area",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Update: Earthquake rattles region near Simi Valley, CA on Dec. 19 - 3.6 magnitude registered - Sacramento Bee",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0SllSSXIzQnhBazQyX3Q2ZFZEVlNQZkZERDhwRWxzTi1fT3RhUnlOS3pic2JqMDVkX2JPczdZaFBOcXlQR0pfYmJ6ZGswMGxtUU9VSDhhWVBhM05pc19kOWNMNFR5NThBMTJyMkZqVHpsNmdjdnA0eE5uOTA?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-19T11:43:06+00:00",
-      "domain": "Sacramento Bee",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Inside Russia’s Sabotage Campaign: How Putin’s Intelligence Agencies Are at War with NATO - CSIS | Center for Strategic and International Studies",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YLVRyNjd1Q3A0bmRCbEtEdVp4WGtvc2JtM25tdENTNHBtcUZJaGVPdG0xOXVBM2tXYWlMUGkycjl2cHZwc1BFVjNwbWdxQlAwdHFybVVua3NEUWcxZlprWWRvV0dfWXZra2ZIczV3Yw?oc=5",
+      "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes? - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPemNOeDRKcE1FZlFUNnc5b2RsZTU2ZUFWS2FuZkFocHNxM2dsTm9Md2JodXVDT1dsWkhDWHlSQ3hBMkxRRXR1SVp1OTF5ZjVUVkxqOTlUSmxhNUhreDFXeVVVdmZ1R0sxaE1xRUJsbElfazFnT3JFT0UwekVlRGFCM1JsRHJRa0FCOGFRd25nekpBbXpvbGxkMHBQMEpWUFpTNWJxbnh0X2VBQzFBQ1NpemtoWkpjVkXSAbwBQVVfeXFMTU5QaUNnVmFTTHIta2h1NG5PXzFPazUxWUdZMDludDNETEw1cGFnQXRuOElrN3RLcTBKZTZJVmx3VlFCY1dlY0p6T0N0YXZiWTJvZ2VRcWJZVnZ5VTBWYkVPNFUwMjZ3NkxKS1c0RGEwbVhEdDE5VUF0ejZCQmlMY2c3V3Z6RGw5NWZzT3Y1bXpFdTBxMXQ3cUZsTGFZLU5CNkdELUY2MlhhN1JxTEhVUHhPbF9ZZFQ2YVNRem0?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-17T14:43:02+00:00",
-      "domain": "CSIS | Center for Strategic and International Studies",
+      "seen": "2026-12-19T13:36:10+00:00",
+      "domain": "Al Jazeera",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Exclusive | GM to Make Tomahawk Missile Parts in Latest Defense Expansion - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON0NRMG5XMExRVWM2SVpQaHZSZEFTNkhVWVZrZUt5anlwVU9mR3NBeHIxOS1OWmU5SG9uZ0JhYTZMWUFtZkZsWGlQS196Z2t0QXdieTJKVWswWDlvT0NNb2xnM04tc053YzZDODBqRkZlaHcxbW1sQ0xhWnVfM2xfeXhXYXVXdmtfckxWMDBzOGl4dEFnaDZRVnVaRUJGXzdHdTBNOXRIR3Q?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-18T16:39:00+00:00",
+      "domain": "WSJ",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Magnitude 3.9 earthquake strikes Monterey County - San Francisco Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUzVYc252NGx1M01lZW9EOTBuQTFLTzFaX2dzZ0sxOUVDMW1sYzRsX3Z3MGg1cjJuc0hYX2lpaXNTY203MlVNTXUzSEhab0RMYXQtS2RvVFlERllxcUtxQmVDV0NvYWJwQzg4c3Fjc254N1huTC1qbE5iVDI0VFZvWnhvMnRXOWdFU3F2dVpCTThuLWdkQ28wUFJiOUVBYS16bmdqYU5XNTF0V0l4Smc?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-19T17:03:44+00:00",
+      "domain": "San Francisco Chronicle",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "3.6-magnitude earthquake rattles Simi Valley - NBC Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOHpRZWV6a3EyN0F0dVpXUVR3ZmZNTU8yZkZWQVd5VVpvWWVIdW5rUURrRjBzcnNibTlVMjZSbmJJWU9nRGNNQi1EaHUydUt3VGJtUng3QUNSTXNKUU1aNHl0bzZwbTFoWmVlUG5HcDAybnpYdWMyVzlzbmpVamZBSzk5Q1U5bWt0TmFaQnNIRHJSSENBUzhFWGVJcjJFTFMyY3fSAaoBQVVfeXFMTXJWcWZIakNDNDByaHhNWGlpbWFrMnc0OUdEdnZYcFhaYXVQNzFzTHVWc0ZHSDVpVWlRTElrZ29XQjFDdThmN0kwZE9aazdxZ1V6MHMtdzhxN3ltSFNFY0RKMUlmZ1pUMlIzR1R6RV8wSUN5OUdjYkVhXy1UWG05UWdQYVZYV1dyaU5yMV9kSmNsSDZfNUxTWl81cGk0LU00TEU4cXd1cVB6U2c?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-19T17:21:41+00:00",
+      "domain": "NBC Los Angeles",
       "language": "English",
       "sourcecountry": ""
     },
@@ -319,72 +251,102 @@
       "sourcecountry": ""
     },
     {
-      "title": "Revitalizing America's Nuclear Arsenal - The Heritage Foundation",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdGZjUU1XVnBEYzhhYlhBaExqZ0E4ZzVZdXRMRF9oYXhOVTJEYm5vaEZYOGZwbWlDM3VSWEtvWkV1OWdSdUVYZU9BbG1vaEtJRlBUclkxcVlYeVNDaTBRWWxSX3NfclBnb015S2k1TzM5blRHM3JfSF9fVHZndURwWVA0U3BvSnhs?oc=5",
+      "title": "Inside Russia’s Sabotage Campaign: How Putin’s Intelligence Agencies Are at War with NATO - CSIS | Center for Strategic and International Studies",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YLVRyNjd1Q3A0bmRCbEtEdVp4WGtvc2JtM25tdENTNHBtcUZJaGVPdG0xOXVBM2tXYWlMUGkycjl2cHZwc1BFVjNwbWdxQlAwdHFybVVua3NEUWcxZlprWWRvV0dfWXZra2ZIczV3Yw?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-17T14:43:02+00:00",
+      "domain": "CSIS | Center for Strategic and International Studies",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer ‘good chance’ for longer ceasefire - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcmItam5NbnNnLWR2dV81blctQ0FTZDRzNEhFek9hVFBxWVFaX1NhanZsZGFJNlBfejJhQUFNMDR1Q0k0NUhBS29XS3pwT28xTnpkUWFid2pXYTJxZEdnMG9hNkdGbjNyZldEOHpvT0Zob3k4Mk8xSWFwUnY4YUtpOUh3M1FUcEVIZmlycmstSzltazdXMjdKX191cWZiN0dDZ2RYR1BBeFd3SWMyenBKekc5OUtwaUdmQjR4LXNqeDRTc1BGeFRtRmdjTVlxZlUzVmQ5X2pUcXI0MWdBNWE4dWZR?oc=5",
+      "category": "CEASEFIRE",
+      "severity": 1,
+      "seen": "2026-12-19T02:08:00+00:00",
+      "domain": "The Guardian",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Russian Offensive Campaign Assessment, December 17, 2026 - Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmJ4WlJPYmk1Q3luTUNKaklYTnBDZHZ5bnR4Y2tab25PemRsNlhrS3VJMVgyRjZNdzJjMWNTYkJzVy1VUzdyeDZsY1N5MkN3ek1GSjJ0MHdrbW1Eai04WlNZZTRRLUl0RlRCR2J4bmtpUWM1T1pNUVBmZzU4Z1Utd04tOEhreHRSR0QwdlBYYU9NU1NoSm9QR2JnaWFoMkV5dkt0RExrNzd3cldY?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-18T03:30:36+00:00",
+      "domain": "Institute for the Study of War",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Amazon Plans to Back Vistra Nuclear Project in Pennsylvania - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON1M1SXYwQkx3RmlhY3gwYXMzY2g0ZXR2TjRhbWxxVkpnSlZpUW5LTlhBSjc3UmRwSEZCc1VtQVRZeFQxSGh0VC11Z05rNmNtRjM5b05fTzFRZHBCM0ZCY3o1RG1iTkZjS2JDdUtsSG96cl9FNnZUal9VT1dZcXZxck1zd0JGcGhBc3E3UW5GZ0o1emRoNGR6QmI5bWtnQWR4LXFUaDkwa2hnM2Y4UXpB?oc=5",
       "category": "NUCLEAR",
       "severity": 3,
-      "seen": "2026-12-19T05:21:30+00:00",
-      "domain": "The Heritage Foundation",
+      "seen": "2026-12-19T02:29:00+00:00",
+      "domain": "Bloomberg.com",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes? - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPemNOeDRKcE1FZlFUNnc5b2RsZTU2ZUFWS2FuZkFocHNxM2dsTm9Md2JodXVDT1dsWkhDWHlSQ3hBMkxRRXR1SVp1OTF5ZjVUVkxqOTlUSmxhNUhreDFXeVVVdmZ1R0sxaE1xRUJsbElfazFnT3JFT0UwekVlRGFCM1JsRHJRa0FCOGFRd25nekpBbXpvbGxkMHBQMEpWUFpTNWJxbnh0X2VBQzFBQ1NpemtoWkpjVkXSAbwBQVVfeXFMTU5QaUNnVmFTTHIta2h1NG5PXzFPazUxWUdZMDludDNETEw1cGFnQXRuOElrN3RLcTBKZTZJVmx3VlFCY1dlY0p6T0N0YXZiWTJvZ2VRcWJZVnZ5VTBWYkVPNFUwMjZ3NkxKS1c0RGEwbVhEdDE5VUF0ejZCQmlMY2c3V3Z6RGw5NWZzT3Y1bXpFdTBxMXQ3cUZsTGFZLU5CNkdELUY2MlhhN1JxTEhVUHhPbF9ZZFQ2YVNRem0?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-19T13:36:10+00:00",
-      "domain": "Al Jazeera",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Magnitude 7.1 earthquake hits near Japan; no tsunami threat to Hawaii - Honolulu Star-Advertiser",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTXVOOW90UW5GV1ZmTGFCU0RRUHI1bDF6NjNQdXk0WEk4TzEzQ3J2ZEx1Zk5iS2xuWGJaLVNRR3FzekQ1YnJvSXM5S2NiaWt2bERPWENSS0p2WVo1TzZhMDY5WTV3NGVmRlJBUTZkNGd0OFlPYl9NZkp2Sy0wTVI5M2RIWGJSaHJNWnVTc2hFZ0RjQXBWVWFUcTFLdU0zZTZlSEQ2MUxydDF0SlZXaXhjNGtDcHZQUVVRWDFxdHZMNjJSeEE?oc=5",
+      "title": "3.9-magnitude earthquake shakes SLO County. Did you feel it? - San Luis Obispo Tribune",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qeWN0OWVGTFE3RGthZEI4cGRLNlZWU0dSLWhnaGtMMUdTUFFvbmQ2TmRQdGVjaFlZeDV4ZFBSOGhxU01rWWJka3E2alR1U2dFb0ZWRWNBclBIU3pCTnJrWVZRMkF6NWNLUjdpTmo3b9IBb0FVX3lxTE9kOHgxOUdNSkNqb1dxa1phUHREU0dYTWRaV2t6Y2FTbFMxSVc5SVRCVXpOeDNiMHdUUEsxUlFlZ1VJU2paSURiQ2RtajZINjc4Z0NHZWZobU9MdEUtR3cwZnYxNlg1R3RfanRNVV91Yw?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-18T19:35:05+00:00",
-      "domain": "Honolulu Star-Advertiser",
+      "seen": "2026-12-19T17:03:34+00:00",
+      "domain": "San Luis Obispo Tribune",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "New technology could give Californians considerably earlier earthquake warnings - San Francisco Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSkN4YTBGcjRBWnpld3JwcHpBcXVPOWNlVWdwOUFRNElWZmxBTDNqM3oyM0p4UHhfdk81UDM4d3pRRVZjM0xfa1g2dVZhV0pSOXRpVWNmX2EwMGI2UkE1UGQ5UHRRY1JUMUNQMDJaZGpLSEtrUjNrRjdjWmxYaHc4dlAyaGNKcHRjWXd6SGJBTVJEelpobTMxRVNzVWFIU3ZROUFwTG5tZnhqZw?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-19T12:04:37+00:00",
-      "domain": "San Francisco Chronicle",
+      "title": "Advanced Nuclear 2026: Microreactors, SMRs, Fuel and Fusion - Neutron Bytes",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNmVTbnVCV0lRbTgwTUR0RkkyZE9ZbFRsTy1TazlBa3RndGxOcEE2eld5OTBwZ0h0RzM5YllUZ0hXbDFCMW9UeHJTd3daYVhPSjVOS1VFaVFWTnNSRHlsekFXZ2hCTm5UWElJVnVkLXZuak50ZHE1dXlma2NkMk5WSzYtc00wTGo0Mm5iOQ?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-19T17:44:44+00:00",
+      "domain": "Neutron Bytes",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "In this new war game, kids win by saving people's lives - LAist",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQblF5djJBakpPVjUxV3ZRY3BnMzIwWXNMNUozQ2ZnOVlpZ01NOHNWNndsdHBXUGloWEVDMXJhbzlLUDZBaGNITjNKamVoa20yT01zYVFwZVBzZmNiTGtwV2M2TEhlQzQ0eHBnYzEzNjExNllsd1dZRXVlVWNjRFRUMGlCc2VJOXo4dnc?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-19T13:00:00+00:00",
-      "domain": "LAist",
+      "title": "Letter: Why spend money on building more nuclear weapons? - The Salt Lake Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcHRuMTczVk83azI1cHNuenBOcnpPaFh1SWIzdUNLT3EtTXFRYkpXSXhYQ29ZZ0VuNVNFUkxEVENwV0YtVGlVekVBTjFhTkk5X0tBWVJ3VVVIaXZtZlhJYWNZQmY2SEM4ZEI2c0hMaHJaVVByV0taTEFFRW5vRTE1cWVHc1hBWXg2dFE?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-19T13:00:22+00:00",
+      "domain": "The Salt Lake Tribune",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Russian state-backed blockbuster glorifies tsar praised by Putin for war of conquest - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY2tKbm5KTmtiQWNQMjNkNWl5TFdkVUZTamd4V1lfVVBOdHFvb01IUl9fMFlJRHE3eE42eE5lSjF1TlFWU3FvbE9raF9adzU3ZzdtQTNHVVJXdUxFcmNlWjdoSHlWVUd5aTY2QjRlSkU5YXdJdjFuc0RyMXhmakdLNzdXd2V2UDZJQW1WZnUxTHBybktzV1E0QUkwZXhQM3gzWWd5dlg4NVBxVV9oYXRjd2RmRVE3TVhodEZsU1h2RmJRaGdXNDllbndxMjlQSFVZWkE?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-19T12:52:02+00:00",
-      "domain": "Reuters",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXZFanFiZUZ1UVNsSXZTOHgtT0w0V3l4SEo0aDhxcjE0QkZLOTl6QUdWZVBZdkNzSnRYdkpleGNxSTBSTTd0bXNHYmhjTHZWT3pocjRUQ2V5SDVYXzRCcTkwcXN6WWkwMGF5UE1QTWJ2NUlZMWZQZHY0UkFVSUhmMktrdGZJeXFEaV9VME15bXlaOVNZX1JUcjZJeDQ?oc=5",
+      "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties - ABC7 Bay Area",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYTJKRWExWnhWbURGTm1RekwySnBJLVJaQ3pUY0NLZ05SOXlrRFNjeDVjNHpnam03TVFPMVU3aFFNOEUzZWxXTHhBaU56MmJuOHRLaHBUMVdtbWNSVWZzaDZqQ1RoOVRvWWFhTHlWd2hrU2toWFhTaTB4bWZGc3lVVDVCaUhxQk5UQVBpdHI0RThTRk5UYzJISWVtNjAySkhOUHVwOVFUX281NUtBcTYzQlFyX3ZsWlV1NEJHTHJEZ1JiaWRHb1AzemtpeVo1S1JqVlZRS1hWY3hCOFhWYmotcGVKcXHSAeoBQVVfeXFMUEsxM3ZZekxUVHFfQXNkT3BpOEdSQy1xWGRiQ3FXd1l0STJHR29TYUxJVzNKT0R1T0E0aVgybFJlc3NVMDNnQVB4REN2RGt0U1dsaVdteXJnOHVQYWNWLXR6VUpmYTZ1NFN1TEtiN015V0d3NmlfR29KWGdSSENteW5YZURHOHFGS25SeUtvSmNxRm9QVkR2Vm9QdUZzTmNSaXlqTTVTeFlnZGV3MWRjU1E4YWNnMG9NQjMzS2dUZ1VzUUJMN1pEYWU4TkU3ck5tT2x4bTZvLWpXMkFfRjN1RDRiZFhSOUMyT3JR?oc=5",
       "category": "AI",
       "severity": 2,
-      "seen": "2026-12-18T20:04:00+00:00",
-      "domain": "WSJ",
+      "seen": "2026-12-19T12:25:22+00:00",
+      "domain": "ABC7 Bay Area",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Update: 3.9 magnitude earthquake rattles near Parkfield, CA on Dec. 19 - Sacramento Bee",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93Uk13Ukd2eWtyX2s5RVRhMXlHalJOVXlYNndYYzJTalZNMjhBbFBmMVZnSkJBZjM5czJGY05tbWZkZ3YyS09SeGxnWUp0eE9vaWROTldPV05YTzBkeW5CdFdEZGFxTDJvM0MwaFROQkVLa21pNkkxVVU3Q2M?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-19T17:06:07+00:00",
+      "domain": "Sacramento Bee",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Breaking: New wildfire reported in San Diego County on Dec. 19 - Sacramento Bee",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmeEk0Wm5oVjFnSWJKd2M0ZkVNclFTZUxCSjBtUFFncXg4YlNqRE5WRHpPT2NhQWlyNDMzNzJoendMd1ZMT3BOOGpFRm5KVFVsRmVWM1dLQUdHdFRfdUlFR3pEbkppLXRFWDFOY0s3djJDdG8y?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-19T17:44:07+00:00",
+      "domain": "Sacramento Bee",
       "language": "English",
       "sourcecountry": ""
     },
@@ -395,16 +357,6 @@
       "severity": 3,
       "seen": "2026-12-14T08:00:00+00:00",
       "domain": "NASA (.gov)",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Syria polio outbreak response - situation reports 2026 - Unicef",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWW5vS0Z6c21WcnhwMTRWSHFTeUowTnNiMkx2Ql9iTlNnc090MVA0SmsxTEtRaWxmYmNBVldpTzhKMmxxZ2J4bzJyVmJsSGdwWk1OdnZaMGI0dHREX3ZHckxER1RBcjhCNFVwaVVmbmxZeUpJYThlNEVnckZCUnFvVXlFU3IzWjN0TjdjUDdaU2c2ZGExZ1E?oc=5",
-      "category": "PANDEMIC",
-      "severity": 2,
-      "seen": "2026-12-19T11:19:16+00:00",
-      "domain": "Unicef",
       "language": "English",
       "sourcecountry": ""
     }
