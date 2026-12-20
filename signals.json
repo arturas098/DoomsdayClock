@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-20T06:20:45.698437+00:00",
+  "fetched_at": "2026-12-20T13:20:26.628931+00:00",
   "source": "Google News RSS + LRT English",
   "query": "(war OR invasion OR ceasefire OR nuclear OR missile OR \"terror attack\" OR pandemic OR outbreak OR bioweapon OR genocide OR earthquake OR tsunami OR wildfire OR flood OR \"artificial intelligence\") when:1d",
   "source_status": {
     "google_news_items": 35,
-    "lrt_english_items": 6,
+    "lrt_english_items": 5,
     "errors": []
   },
   "items": [
@@ -21,16 +21,6 @@
     {
       "title": "Lithuania must maintain diplomatic contacts with Belarus, foreign minister says",
       "url": "https://www.lrt.lt/en/news-in-english/19/3147125/lithuania-must-maintain-diplomatic-contacts-with-belarus-foreign-minister-says",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": null,
-      "domain": "LRT English",
-      "language": "English",
-      "sourcecountry": "LT"
-    },
-    {
-      "title": "Lithuania’s security chief warns of growing recruitment for sabotage through Telegram",
-      "url": "https://www.lrt.lt/en/news-in-english/19/3146367/lithuania-s-security-chief-warns-of-growing-recruitment-for-sabotage-through-telegram",
       "category": "CONFLICT",
       "severity": 2,
       "seen": null,
@@ -69,62 +59,32 @@
       "sourcecountry": "LT"
     },
     {
-      "title": "Rare reporting from inside Sudan's Darfur region amid civil war - NPR",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSm1Lb2N3VnZHUjl3MWoxRnlJSTloRTFLWjR5MWJ6NDZEQU5YMWNnc0lYNEZUR1JJZ05zZmk2cmo0WkFqX3AtTXI0a1RVV1l5V3BncnNkYzFFLU9yS1pBVElzUWpxa0RYcUh6aF9HWkhUdmM3SlFJajFIMW8tMmxfeW1KQ2liTldPWXVHcEtLUE10SVZpNndJTk8tWE4zZzFMZnRxajIzNkhmMEk?oc=5",
+      "title": "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Xb2M3MTlzZjZoNFc5QlFXTkhpcDIxTFBQc050QnBtQkQwczJnM2daRUZGQzFfcl80RmZGYy1qLXRXeUF0Y1hmejlfemVQVk5uNldZclZscUpiQ1hSX1FsdXB1MG4?oc=5",
+      "category": "PANDEMIC",
+      "severity": 2,
+      "seen": "2026-12-18T08:00:00+00:00",
+      "domain": "Centers for Disease Control and Prevention | CDC (.gov)",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORVFLa3hNMXNVdDh1R2djd1lOT1oxblZfTEhYYjBPR0ZyMEVTVmdfQnhFbkVXQjJmN2Y2RktGbHM1cTlQcDRlVU1DTE9ZR09sZGdZbG5WWDhCazYyWk5mZm1HcHJrSGNFSVB4LUIyekhrZFA0Qk11bnkyaGFSYWh6aElUby03VXFQQ3I1WjB0eUhZWXlC?oc=5",
+      "category": "PANDEMIC",
+      "severity": 2,
+      "seen": "2026-12-20T12:15:14+00:00",
+      "domain": "Contagion Live",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Russian Offensive Campaign Assessment, December 19, 2026 - Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU25rd05RX1BlNldFX3lOTHgzNDZTcV9CN3p2UVc3ZXEyZklJWkljWDYxcVVGS2E0MDFIcTlGUXphb0VnSkJvd0UzX0JTRUVOd2Y2U1l3VG1VQ0loekx4aC0tQy1RYWFwQTJ1eTRsZXBkYzBZbGhIOTNiYUZJeDh3TEJ5ZjY0bkNrYnhZMHlVRDZjQWZuUzd4VlVwUC1wYjlaRG5adlR5MFdtaEo3?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-19T22:27:10+00:00",
-      "domain": "NPR",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "5.7 magnitude earthquake hits eastern Turkiye - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ2p4Wno0WjZMUFJVMHloMm1KVElzb0RwZkgzZXhUWkUtOWZjeGJqTXdNMGg0VDZ4QkptSDNRM2ZoTi1waFg2UUNZaWJ1RVhudDhnOXBmQVdmRjltVG1HdlJCYXYzTnN3Xy15VUo5WW8tWUJQRG9sZWdqbHA5SzJ5UXkwYUo4ME0zUkdQdkNabVZFT2Q2VExnYmFtODJFZ9IBowFBVV95cUxOMjRyNGY4LXBFNUh1c0dCT19iQU81MG5MRi1mNEVtMU9sbG5HZ0JCVTVKUTVHNGR2UEhCYUF2Uk8tN1NEMW9XbkFpLUxsOVg5aXlxblF0XzBjMGVQZWZGVHRaSlNXbDNQLUJPWW11YkUwOWxDQlNYV2tZN0tWYjhvcDF0R05hN3pYejNMalBrUG9UTWx2V3pxeElhNEIwT25nZnRZ?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-20T03:36:20+00:00",
-      "domain": "Al Jazeera",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Abreu sends out House of War and Big Handsome in $200K Gander - New York Racing Association",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdUNaTXVHTGk3U2MtU3hneUtlNTNFU08yWDVmcmwyS2cyVkxLU3pySjE5b1FyZVJDTWxkYXpIdWxBZy1zR2VCcU51S0M4aWVHdV9FOEhfRDBnRlhmbzVkSUNTTHptYnhETGdaLUw2TS0yMDdTRXA3YzNlb0Jjd2NONnI1U3VSQzhQZC1qQWgzR3pFWjhFRFN0SWw2bw?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-19T23:20:29+00:00",
-      "domain": "New York Racing Association",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-19T15:26:28+00:00",
-      "domain": "Reuters",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "TPUSA crowd roars as ex-Trump aide John McEntee blasts Iran war as ‘mistake’ - The Hill",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMHlSYm94QVVENjJXd24zZGtCNF9IcGJXV1BFMkJlUWpJLTdBZE1mZHNiRFZqejR1cWhlb2tsWXlqSXNMZEJ0MEgyLWtzVnFySE9LNksta2l3alJ1VFdiaWVuRHdGMDMxQjdsaExxNm9ZTXdBOTg3LXBjdkVfNXhGOUZvd3hNSk01cUtMQUV0RjNsUQ?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-19T20:37:00+00:00",
-      "domain": "The Hill",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Early morning earthquake shakes Simi Valley area - NBC Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSkYwSmlEd0wxdFpHZTM2TGRrcHJlVmpSYWwtRWVHaVEwUWlhcXdNWmxwblFLR3F6UjdWTl9MSnRqQU5HNGkxUWdDZ1R5MXRjazhQVUJ5eTlRNnZ6UVVzdzlYUFRJb2JTcXU1SkMyYWc0cWdoRXAzRmhIWVdtM09iZ0ZUd1HSAYwBQVVfeXFMUFV3cVlCb0ZvRVFuSEJrQm9yaHlPOTRMNjV1SERZSWg1bU8ySVdUUG9ra3RUTmUtV2Y5dUhiNmtTdzkwRHZfUGx6eXhoSmFHUWNfdDNWMlhDNDFjd3FWeGU0X0dlVTdWaVp4SzgyVWdGREJwTEV5cGFkaXQxeWhDOUd3dEpWRUlHaXJQbDk?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-19T10:44:40+00:00",
-      "domain": "NBC Los Angeles",
+      "seen": "2026-12-20T00:11:56+00:00",
+      "domain": "Institute for the Study of War",
       "language": "English",
       "sourcecountry": ""
     },
@@ -149,12 +109,22 @@
       "sourcecountry": ""
     },
     {
-      "title": "China reportedly fired a missile from a satellite, a first for any nation - Space Explored",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdzlzTTU5V29iNUduVlBRSkVIT1F0VnRPQ2ZZYjAyMHZabUJ1b3B1T2p2VWZ0YXg0VGVkTDRLY3EwWWpuWjd0clJyWkVkQ1hKTFQ0dGdmdE1oUE15Ym05NFhPYkllbHJmQ3loSy1faVh0UTh2R3AyRzhMUTNJQUtFalo3VWt4NDdkMGdWdVdXdnZDYl9lbVh5V1pmRmZEczFuaHQwUXFFQ0ZHU1VlQ19B?oc=5",
-      "category": "CONFLICT",
-      "severity": 1,
-      "seen": "2026-12-19T21:50:00+00:00",
-      "domain": "Space Explored",
+      "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSWU2YnY4UVV3YXluemZWMWtNbWREQWlRREZoYm9uR1R0ZkNJMlhZWUdMeXIxX1lnZFA1YmJYRlZPTkFGQldIX0NnajRZc2xQWFllRmU4cDA0Znk0VXFQY3BKa1lFbWZBQzNvTEludTg4WUhhb2VfWWFWREllcWpnSnNR?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-20T10:00:16+00:00",
+      "domain": "The New York Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Early morning earthquake shakes Simi Valley area - NBC Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSkYwSmlEd0wxdFpHZTM2TGRrcHJlVmpSYWwtRWVHaVEwUWlhcXdNWmxwblFLR3F6UjdWTl9MSnRqQU5HNGkxUWdDZ1R5MXRjazhQVUJ5eTlRNnZ6UVVzdzlYUFRJb2JTcXU1SkMyYWc0cWdoRXAzRmhIWVdtM09iZ0ZUd1HSAYwBQVVfeXFMUFV3cVlCb0ZvRVFuSEJrQm9yaHlPOTRMNjV1SERZSWg1bU8ySVdUUG9ra3RUTmUtV2Y5dUhiNmtTdzkwRHZfUGx6eXhoSmFHUWNfdDNWMlhDNDFjd3FWeGU0X0dlVTdWaVp4SzgyVWdGREJwTEV5cGFkaXQxeWhDOUd3dEpWRUlHaXJQbDk?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-19T10:44:40+00:00",
+      "domain": "NBC Los Angeles",
       "language": "English",
       "sourcecountry": ""
     },
@@ -169,12 +139,12 @@
       "sourcecountry": ""
     },
     {
-      "title": "Russia's 'everywhere war' includes over 400 incidents in Europe this year, think tank says - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTWVwVnZpR2N4NlJkOXpPTGdLcEp0TFZRNnE4NzE3VC1jZ1k0NGtsV1M1Tnc5QUIzeWVHcU4waEhGYXFRbWNOUnRtV242bHN6MnE0OVp0MW9uaE1yT0VHaFA4NE1LRVlMa3Y5a1hCY0NNYmdHWjJQTm4yVkt4MGpGakNoU0xSVVJzRlB6b1NkcXFjeU95eWtucmVRYy1iZy14NkNqT3pMSzN5bVg0Z0QySGRiZXB0SG9WMFpfOE5RSWVlX3VWQ1pqZGt4TQ?oc=5",
+      "title": "TPUSA crowd roars as ex-Trump aide John McEntee blasts Iran war as ‘mistake’ - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMHlSYm94QVVENjJXd24zZGtCNF9IcGJXV1BFMkJlUWpJLTdBZE1mZHNiRFZqejR1cWhlb2tsWXlqSXNMZEJ0MEgyLWtzVnFySE9LNksta2l3alJ1VFdiaWVuRHdGMDMxQjdsaExxNm9ZTXdBOTg3LXBjdkVfNXhGOUZvd3hNSk01cUtMQUV0RjNsUdIBlwFBVV95cUxPSjVVcElZbzYzTHo3alFVcFdnS0RDcHJxdnYzMkxCaEVhX0UyMUVlWjVYcjFINDdoN3NjcUEweDdkYThfeXlNVm4wcGhTSVdDVDM1cjVOTlF4dEpZd0JMeE5ZN1RaTHJvQXVHT2Rfd2dkMUxDYjdGSC1LMWIyT2hidklTa1J2bmNnY2liMmE4bEEtQVFSdjg4?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-19T23:55:00+00:00",
-      "domain": "Fortune",
+      "seen": "2026-12-19T20:37:00+00:00",
+      "domain": "The Hill",
       "language": "English",
       "sourcecountry": ""
     },
@@ -189,62 +159,72 @@
       "sourcecountry": ""
     },
     {
-      "title": "2 earthquakes strike Southern California within an hour, rattling Ventura, L.A. counties - KTLA",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMXNhV0N5OGExMmdzbl8wU1gtLUd3ZldPUS1JR1hfTlI4dnRtS0Y5VlY1bk5BMVNBWlltVUZZWmVfa1VibldjTTNwRjhiLVdmcWNBUFI3VnR6UmxBeUVqMGtUd0pwZXQwRjVOb1liT3g0Nlo3RVNrS3pFYmk1LW16aUR3enhUcVpjZUhxOGZ6QUtGTG02dUdQdXgwU19sVzDSAaQBQVVfeXFMTkV6eXpNSUtSYW0wZFh6Y1BiaEFiZFl5bEI1WEZtYnd1YVljNktOQTRteUREeHJvYjlmQzJTOEQyNWd5QzVqYVdiNVdndnhmUzhDSmx6MG4tdkllYjNoNF9qbmxSN0xRal9WZ3hLZ29nd28ydnVyWjNPbnI3Z2xYakZsLTlTSWsxaG9nbE16cmJ5MmhrQVBRNDFnNGNhZWVWSWhxSzk?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-19T16:11:48+00:00",
-      "domain": "KTLA",
+      "title": "Caught between a ceasefire and Israeli fire, a Lebanese village waits to rebuild - Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWm1lOVNJSE5VcXN2ZU1LWURVNE82WkpkU0FyaEFyUU53SUVRcEpUeGdJRGhnUE5oV3FJakJScG9HNTVOUnNkN1NoSExQTkhyNDFSNWNlZnNnd09iT3o1a3ZIR1l6MDByMHJ2UGZrNXg4cUQxLU51eVN4Qmx2OGtWc3dHZHJPRkxraVFPUURheG1zX0Rxb3FsU0FyeWVHRERzR1JnS1ZjcWZFZXozZTE5UVZvbWZyNFZxQkh5akRLbWM2UzA?oc=5",
+      "category": "CEASEFIRE",
+      "severity": 1,
+      "seen": "2026-12-20T11:00:00+00:00",
+      "domain": "Los Angeles Times",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Early morning magnitude 3.6 earthquake shakes Ventura County and Los Angeles - FOX Weather",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSWowT0xxU3Q5ZUdMbXNTSUxqQ0ltSXhXMWhyX09XU25pUXRoQktpS2tpbW4yR2F2Rmc5X21MXzd0NlRVS29fZ1hadUNkbDdrb3pfSnF2TjFDVmZYaHh6WHYzLU9DMk16ek5kT3JwRENJUmdUN2o2TG1sNS1rLUotZEhyU1QzQ1pRY3YyWkQxNVZrbkUtcjhHR29qZF9KQkXSAaQBQVVfeXFMTnA2SWlJaWtDRjNUTng5eERlVzMycmhKWm9yOWs4N2U0SExjTUs5azA2cWFzZDNxM3lTTldWVEQtQ2d1UnBxWlJuTmZydmkxNW00LVJGQi1VbEJhZkpVOVltbVRzcDJ4Q1QxdkM2SGFJSng0NUF2a3FZS1ZncldJbmo1NHBESDdXQW1IQ3FfaWIwdkpUY0ZCblVVSEQxQzR0RVpwSW4?oc=5",
+      "title": "Dec. 20: Earthquake of 2.4 magnitude detected near San Ramon, CA - Sacramento Bee",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XekowUVlXZlJjUk5MT0hvQm9vQjIxR2ZOS0lOR0ZmaGU2cHF5QmlwM2QzQnpoSTJoMmNGX1BVai1sTlRMOXJQdGdNUTRBaFpfUjhiXzljOFl2d0dCemtlcVpDLThtYko4dVpZN2U0STBYVlVFVS1UYlBsVks?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-19T11:29:22+00:00",
-      "domain": "FOX Weather",
+      "seen": "2026-12-20T09:52:06+00:00",
+      "domain": "Sacramento Bee",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Russian Offensive Campaign Assessment, December 19, 2026 - Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU25rd05RX1BlNldFX3lOTHgzNDZTcV9CN3p2UVc3ZXEyZklJWkljWDYxcVVGS2E0MDFIcTlGUXphb0VnSkJvd0UzX0JTRUVOd2Y2U1l3VG1VQ0loekx4aC0tQy1RYWFwQTJ1eTRsZXBkYzBZbGhIOTNiYUZJeDh3TEJ5ZjY0bkNrYnhZMHlVRDZjQWZuUzd4VlVwUC1wYjlaRG5adlR5MFdtaEo3?oc=5",
+      "title": "Russia's 'everywhere war' includes over 400 incidents in Europe this year, think tank says - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTWVwVnZpR2N4NlJkOXpPTGdLcEp0TFZRNnE4NzE3VC1jZ1k0NGtsV1M1Tnc5QUIzeWVHcU4waEhGYXFRbWNOUnRtV242bHN6MnE0OVp0MW9uaE1yT0VHaFA4NE1LRVlMa3Y5a1hCY0NNYmdHWjJQTm4yVkt4MGpGakNoU0xSVVJzRlB6b1NkcXFjeU95eWtucmVRYy1iZy14NkNqT3pMSzN5bVg0Z0QySGRiZXB0SG9WMFpfOE5RSWVlX3VWQ1pqZGt4TQ?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-20T00:11:56+00:00",
-      "domain": "Institute for the Study of War",
+      "seen": "2026-12-19T23:55:00+00:00",
+      "domain": "Fortune",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "3.3 magnitude earthquake strikes off Oregon Coast - KATU",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeTdKN0xRUUhzVEhnMmdjbmduc0E5ektYbUh6UV83ZTFGckNETU81VkMxMUdwcnFrR01Ic1M1Y2Q4OFpDWUFOWC1vQzlXUUtIUDdOTnlmam0tNGZmR2ZoQTBvcTJ5X3FpRUl1RnFCMG96WFNXcGpmT2ZoQkk0dEFkX1p3?oc=5",
+      "title": "War in Ukraine: Russian drones have turned Kramatorsk into a kill zone - France 24",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPejVCQVJvMkZGWmRob09QU0xFdHpVek95UjBxS3RKSDFXYUdSQWgtX2NXQU00QUdqSU9oemZQeF82bHRDRERubm1iUlNVNDFaVEJCQmpBM040MGRfQVBvci1QVVlpWC05OTgtbXNfV0FWSGFPbXdoT0M5Z21ScE1GcG9mbnA4Wk1wWGxDSmF3WlJGbkhIbUY1ZTJKVi1ydw?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-20T08:56:13+00:00",
+      "domain": "France 24",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Exclusive | GM to Make Tomahawk Missile Parts in Latest Defense Expansion - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON0NRMG5XMExRVWM2SVpQaHZSZEFTNkhVWVZrZUt5anlwVU9mR3NBeHIxOS1OWmU5SG9uZ0JhYTZMWUFtZkZsWGlQS196Z2t0QXdieTJKVWswWDlvT0NNb2xnM04tc053YzZDODBqRkZlaHcxbW1sQ0xhWnVfM2xfeXhXYXVXdmtfckxWMDBzOGl4dEFnaDZRVnVaRUJGXzdHdTBNOXRIR3Q?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-18T16:39:00+00:00",
+      "domain": "WSJ",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kU2puTzAxZ3ktbE1vNzU0RU9xZTlMYzIyb3JRaENuSnJJdnllQUJDeWs3TElwZmJmYU84dkFsc1ZKaEw0N2dTUHFVSlktVE91ejM0TG10YkRVellCcXo2X3VR?oc=5",
+      "category": "PANDEMIC",
+      "severity": 2,
+      "seen": "2026-12-18T08:00:00+00:00",
+      "domain": "Centers for Disease Control and Prevention | CDC (.gov)",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "5.7 magnitude earthquake hits eastern Turkiye - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ2p4Wno0WjZMUFJVMHloMm1KVElzb0RwZkgzZXhUWkUtOWZjeGJqTXdNMGg0VDZ4QkptSDNRM2ZoTi1waFg2UUNZaWJ1RVhudDhnOXBmQVdmRjltVG1HdlJCYXYzTnN3Xy15VUo5WW8tWUJQRG9sZWdqbHA5SzJ5UXkwYUo4ME0zUkdQdkNabVZFT2Q2VExnYmFtODJFZ9IBowFBVV95cUxOMjRyNGY4LXBFNUh1c0dCT19iQU81MG5MRi1mNEVtMU9sbG5HZ0JCVTVKUTVHNGR2UEhCYUF2Uk8tN1NEMW9XbkFpLUxsOVg5aXlxblF0XzBjMGVQZWZGVHRaSlNXbDNQLUJPWW11YkUwOWxDQlNYV2tZN0tWYjhvcDF0R05hN3pYejNMalBrUG9UTWx2V3pxeElhNEIwT25nZnRZ?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-20T02:37:53+00:00",
-      "domain": "KATU",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Nuclear Power in China - World Nuclear Association",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNTkxdWE1SEpHMnBsNXpseVRQYXliTm9SUk9RZEtsTC05ZV82OUhxek0tLVVFX096LUd0OGoydmI4Q25pOWZiR2F0Nk50SzNpbUplNmpycDBrWFBWUEdhZkd2NGpBX2oweGNGQXd1Y25lMWlWbjdnNXQzdWo5V1d0V0JfamptSDRScVJwM2NRVHY2UkcxMmNPa3dIU2U?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-14T08:00:00+00:00",
-      "domain": "World Nuclear Association",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "State Forestry Division expanding AI-enabled wildfire detection cameras around the state - KRQE",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYWxqRDI1ZGdxV1RiVnBhc3NkZEhVbHNFVWJBcHNPd1FtckUwN1hxZVF2NVFPZ1NuMEtuenZYU3BvcTAxanJmVnZfSnJnaVV5Snc5YjJHZzdwaGU1dkQ3c3VFSjVxVTNkVWlhUXNIMXQ5bm5sbzN3a1FHWk9WdmE4aFczN2hPYjJjdXJRUmduRkI5Q1VfMHZHSlhhTTBhVnZvMW94ZjRYNGRka0lrY3pLY21vTjZaMFE4NUNhalBYMUU0b0ZT0gHKAUFVX3lxTFBLcWNlQ0oxTFlxbEFkZ0pRV3BoOENfSktYY3ZlZ2NYcDBuSUl6QzY3ZW5uNThZanJKMTZUNEtLc1NqZDBKTXhYLWpfSXNiaWtUS2E4bThvOHU3VnFQV0RobG9QREtfN0Rjb2FmcVRrQlV5dWxQWW5MbFI2WG54S2VtRzFNZjllTktKM2cxbnVBQTZ6NVFTOEoyb2FiWWR1cWJjQW05X2xmSXRCQzRnVnVNNGxJeVJmcUpxQzlHbGlsRHBnLUhLTDRER1E?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-20T04:00:00+00:00",
-      "domain": "KRQE",
+      "seen": "2026-12-20T03:36:20+00:00",
+      "domain": "Al Jazeera",
       "language": "English",
       "sourcecountry": ""
     },
@@ -269,102 +249,42 @@
       "sourcecountry": ""
     },
     {
-      "title": "Coastal flood advisory in place for Northern Coastal Humboldt for Sunday - Sacramento Bee",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzaTFYTHUwaGQxR1NuQ05KVnJrMGZNY21TRUVmcUx4Q2xKZGpQaFRtMWpMQWpfZngxc1QwbDAzWldLbExmQ2VUaTFnV2FyUmR5SS15czVEaDA4dWJtVmsxYXhRMmNPMy1rV1lMdnpPWQ?oc=5",
+      "title": "Update: Dec. 19 - 2.4 magnitude earthquake recorded near Willow Creek, CA - Sacramento Bee",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wVXZzVzNXa2M5di1aZUpNZ3ZVNGdodTVYem5qR0NuRmN3Q0VQbmRPNC1pUk9Ud2pSaVlLYWZ6cnBEV0RHX1lXV3V6RjZRb1NsYmd1ZUU3UGtKXzVRRkhYd2VaR2FuclRLdWlXUWtLMDgwYTEwQ3V4Y1lCa2I?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-20T01:48:06+00:00",
+      "seen": "2026-12-20T08:12:06+00:00",
       "domain": "Sacramento Bee",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Exclusive | GM to Make Tomahawk Missile Parts in Latest Defense Expansion - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON0NRMG5XMExRVWM2SVpQaHZSZEFTNkhVWVZrZUt5anlwVU9mR3NBeHIxOS1OWmU5SG9uZ0JhYTZMWUFtZkZsWGlQS196Z2t0QXdieTJKVWswWDlvT0NNb2xnM04tc053YzZDODBqRkZlaHcxbW1sQ0xhWnVfM2xfeXhXYXVXdmtfckxWMDBzOGl4dEFnaDZRVnVaRUJGXzdHdTBNOXRIR3Q?oc=5",
+      "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-18T16:39:00+00:00",
+      "seen": "2026-12-19T15:26:28+00:00",
+      "domain": "Reuters",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "War and poverty put pregnant women’s lives at risk in Yemen - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOWk1MUMyUEE3V3RYem9jTjVuWW5qX1RER0J6enQtZnc4M29oMHVpb01FaTlMYjZ0X0NSVE9pWktXbmYzUlFmLWpOai1ZRUYzandyS3ZLZXliRDczVVFrR1NvQ2l1b29pZ3pjTnNRNUdPb19lWThSMHpjQkR6a0hnaWRvS2dEU1J5dVU1XzFRSkZWUDRQaDJBZnY4MGpXNUt6bGVrZnIxTdIBrAFBVV95cUxOeDRZQ1EyNjctb05sV3dLSUNVbHJ6M1Z4Y3VtbXllNXpXbGlKYk83Yk9sRnUydnBZa3hGVXJ1WWtOcXN4SkdtREZ0ZnF4WUZ6YUNYcExYRDlYMkxKYnFtWU5Ya3M0M2Y5bVR3NUFHV1BVOEdOblp6SFlDNm5HNEZIaHNDM0dBeEVUSV9rT19WMmt4RjQ0YjFGUnlXWjNpOGVLeFpMLThjSWZUSUJI?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-20T10:15:19+00:00",
+      "domain": "Al Jazeera",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXZFanFiZUZ1UVNsSXZTOHgtT0w0V3l4SEo0aDhxcjE0QkZLOTl6QUdWZVBZdkNzSnRYdkpleGNxSTBSTTd0bXNHYmhjTHZWT3pocjRUQ2V5SDVYXzRCcTkwcXN6WWkwMGF5UE1QTWJ2NUlZMWZQZHY0UkFVSUhmMktrdGZJeXFEaV9VME15bXlaOVNZX1JUcjZJeDQ?oc=5",
+      "category": "AI",
+      "severity": 2,
+      "seen": "2026-12-19T15:36:58+00:00",
       "domain": "WSJ",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Xcel warns of possible power shutoffs Monday to reduce wildfire risk - 9NEWS",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdlg2RmdXczE2eExLRE1mcEF1aFlpblA1RG1KbU10S1RsQlJyWWJXY3M3WWdpX2drZjBjYVRqNUdhUndQamN3Z1ppdVdKdGp6SjlzT1FxaVpoOWhTdHFHTVdyOW0zaGh6OXFDcncwN2tlRy1PTGJ3RTcxMGw2TnhvN3dqSi03dFZYdjRzczZrQU83VG9PenV5NG52TV9lbFdZZ3A3T2tORVFoUHVpSF9RV2NMSUNJcHZfaG5CSFl1TUV1bmhDY1hxeG5RTWFtVDNmOEpTR24tXzJxaTJFQmdRaVAwWTlEVk9lYktrUlhDZWdLN0E?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-20T02:41:00+00:00",
-      "domain": "9NEWS",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "3.8 magnitude earthquake shakes Monterey County - NBC Bay Area",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnpTSWdXU2FXV2pRTDlBanp0Uks4OEdJdlBMNWZGN2FqeGZnUWhfT1UzeU5CbldWZmxEWkdwVktuZlJKY21LSGtKRmUxTFNWY1ROQWZSMmNhY3M2QXFoS2hPYk0td3B2YnFMNkdEN0ZabTc3ckl2Z3IzaWpERmNHN9IBiAFBVV95cUxNdkxjRjVwZTRtVkNMY1E5em5vSjFFVm9FQVR3SUZsQVlCRlg2OFpTUGRvS1VjUHJBZGd5c1ExYWg3aTBZeEJucWd0cFpvbUdIdmVObFRxTTlxd0FrME8xQzBnOWJwbEdSUmxRblN6czJSRGp2X2hZeEdsZnhjSDRxTUE1VnAwbmNK?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-19T21:44:04+00:00",
-      "domain": "NBC Bay Area",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Russian Offensive Campaign Assessment, December 17, 2026 - Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmJ4WlJPYmk1Q3luTUNKaklYTnBDZHZ5bnR4Y2tab25PemRsNlhrS3VJMVgyRjZNdzJjMWNTYkJzVy1VUzdyeDZsY1N5MkN3ek1GSjJ0MHdrbW1Eai04WlNZZTRRLUl0RlRCR2J4bmtpUWM1T1pNUVBmZzU4Z1Utd04tOEhreHRSR0QwdlBYYU9NU1NoSm9QR2JnaWFoMkV5dkt0RExrNzd3cldY?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-18T03:30:36+00:00",
-      "domain": "Institute for the Study of War",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Russian Offensive Campaign Assessment, December 18, 2026 - Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRnI0NWI2dXJzMmw3M1gtUkpHMzBQbm5uMFcyMnF2MlFsZDQyQm45Y2VXc19BSXk2YmhnWU1ldzE1VU4xOVd6enkzVHBYYkwzOXk5VFFLei1iSVhzMTU5a21UMEs5MW5BRVYwSlRuRDBydl85WUFBUTdqQnhyeXNlWkN3VzJ2SElSY291cXBuRjlUUVZHSU5rNUNZcUhBNlh1aTB1MzJ6U2FQVVZx?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-19T01:01:55+00:00",
-      "domain": "Institute for the Study of War",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "North Bay king tides expected to be even higher than Thanksgiving week with rain as the X-factor - ABC7 Bay Area",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQUNlOWx4OEhodHRfWTVKM0VwX2J5LVUxVFpVSkd0czlWRktMZElyNkc2OWFyd09WUURUS1ZxTlBnV2xqc19KVUJ2STBDejlPODRGdHA3LUVWVkF3Q1ZNdjJrc2N6VXVGeXZFbm83RWdBZDExSEdHUlBMSE1lSTh5X1FCOHFSTkRHVzZiSUp6ZE1IZkZ2WF9teEp1V0FUeklGbS1BUWNXb1dwWUxFN0dsMERGTHBJT1h6YUlQTjRaV0E3eWs?oc=5",
-      "category": "CONFLICT",
-      "severity": 1,
-      "seen": "2026-12-20T05:16:41+00:00",
-      "domain": "ABC7 Bay Area",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Nipah virus infection - India - World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaNENlSUhMdGs1MlFRWkx3V29hZllMbk9keEQwTEtwX05MbVpFd1Z1bWhObmNGaHlLLUxJakp2VGNvNUdjZFNfVDBoUkNEanBGVkd3QjJrSEJBZXgwZExjWnZTS2poT3VRUzdxc2QwSnhXSjNveWNLUWxR?oc=5",
-      "category": "CONFLICT",
-      "severity": 1,
-      "seen": "2026-12-19T12:59:40+00:00",
-      "domain": "World Health Organization (WHO)",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "GOP Lawmaker, Retired General Warn Trump Risks Prolonging Ukraine War - Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONjVaUV9QRUNPa0IwTlY0cHFrVi1Ybmh1Slhldm9MY2hJdF9yZzJxTks2dklIODhkMHRxZDk0WDJZYk5GMVRSdDJaTW9oOWRXbFVrZm1tcURiLV9pbVNMVnBYanVUZUlQWEM5OUFDTnVmTjZPMnVzTW9qY3g4bVlRSXRpWXI?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-19T21:12:00+00:00",
-      "domain": "Newsweek",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Update: Earthquake shakes region close to Pine Valley, CA on Dec. 19 - 2.3 magnitude recorded - Sacramento Bee",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tUjE3b3l1RDRTOVRxdklGbHpUSzIxcnBSNE5qb2RSUTFkU1dGczFYcElydEE1SnZ2dERhYTNyZU1mTjlVRElZNFJGOE1wVzQyUk1FZ2ZHN2dHOF9SVkdrNW9RMUJXNU9pTHBFb2NKY2RPNFZqcE44WVplcEY?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-20T00:59:06+00:00",
-      "domain": "Sacramento Bee",
       "language": "English",
       "sourcecountry": ""
     },
@@ -379,32 +299,112 @@
       "sourcecountry": ""
     },
     {
-      "title": "Update: Seismic activity on Dec. 19 - 2.3 magnitude earthquake near Progreso, B.C., MX detected - Sacramento Bee",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VX080QUZYMTFwcko2VTN2SlI5NnB6VEhRbEhkR1NLLV9YS1MxUTlYMFkycTI3TzRjNDJXWU4zMy1ERTd4TXpjZzlTTXhPcjlQNUNkeG1WZ0praU92VzlIanU3R0lPWmxFRkhSbmNPVDY0OERjX1d0Y0QwREw?oc=5",
+      "title": "2.2 magnitude earthquake struck close to San Ramon, CA on Dec. 20 - Sacramento Bee",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0a2lBZnJ0MFl2LWgtV3ZIU0lpdWtoaGFkQ1FBQzVzRmYySzhOQTU4alY1RVk5eVpsbmltUHB0c01sWjhWRDRPUmFETWZ0dnFuZENXZXA0bGJFakpNSkhkS0ttOUUzcmlYb0xVY0M1blV6RXRkZjFBdkNmanY?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-19T23:45:06+00:00",
+      "seen": "2026-12-20T12:24:06+00:00",
       "domain": "Sacramento Bee",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "2.3 magnitude earthquake struck near San Ramon, CA on Dec. 19 - Sacramento Bee",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85S2JEZHY2WHpEUFdnMVUwV1dHMDJLWU5UZWZkdFdNSW1iVG8zQkJTU2hwaGhaMUcxZE02MklqS2tVb2ZyNVllMU1XVDYxU0E1dEMycER5OWNEcU1WMG1ESEpmMHoxbXI0bEhCdW5FcVZUZ09ua2lfV05hYnk?oc=5",
+      "title": "Earthquake of magnitude 2.0 recorded close to Keeler, CA on Dec. 19 - Sacramento Bee",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WMFFKWVliVlhKUWRqS3F6dy0wQV9YVTVjVXBBdklTQzM2R1dEVHJlOC1oYk0tVEFUZEZYc29uNFFXXzNxZTVkYnBOMHl2RkVhOFRGTWRXX2VHQ3IyOVVaemxmS0tidHR5aXRWNy1LZkxQR2JYbXNMNEFjbHo?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-20T05:33:06+00:00",
+      "seen": "2026-12-20T07:09:06+00:00",
       "domain": "Sacramento Bee",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Local football star hosts giveaway for flood recovery families - FOX 35 Orlando",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIY2JnN3BLZUdNdmk3b2xYY09wMHMtbTc1eFBpWjQ5V0dEVzBqa2E5S3VGTjBCbk9JV19lSGs5OHpodS0yOE96ZUdmZ1ZXN2s4TThWeHVnS1hzdURHaVpfbmNmVzNFd9IBa0FVX3lxTE0yalBKSEN3c0NMNXVQeUVWMENrcTdnM2dkWWl0Yy1Xc2RaVjlLSXJJMWxQcTlzN05rOVBidEkwb1RGZ1RmaVdISjBpeHJXLUFMemZ0bmlBdXUySGtmQzZ6b01BUkFlVFJIdjc4?oc=5",
+      "title": "Neither at war nor at peace, NATO weighs security needs - The Journal Gazette",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdmozV3pxUGtsYkJUa1Fqb2V1Y05kOXN5cm1vNDZTdFphMV84M0pnS0N1SWdLXzNaM0w3NGpFenhRdzdMeVB1Q0FNTm02NFM3Wkk5WGlBOW0yWWQ0Sl9CZy01ZVhVSGh4a1ZveHdEX3o2UUF2QU1jaGZqelltWm5hdk9venhjQnBsS1NmTVhRdGhhS3lOMGVSc29Cejg4czZ4X3RfVG1UcVNkbGRaRzYtQlo4MUpicmt3SC1rMjJGbmVDNU5UbWlmdzViVk5qbDllWnpNZUVmY2x5Y21GeWZV?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-20T06:00:00+00:00",
+      "domain": "The Journal Gazette",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "The Little-Known Lawyer Helping Wage Trump’s War on the Media - Politico",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLVdXMXFKWEFnbkM3WkRwMG9TMi1xcmR4akNmcUZ3VlZXRXE2SlQyVUJ4WUhXbUloR0RIVDBzV1NHaF90VTZKNk9fUkoyVHZRYnFRRkZFUVpKNUlqbUlmcGFNU0Qxa2xiMFV6ZTFfLXhOWWFma3Qxa2VxbXItMFNub2FyVzRZWmJNTVVFVF9pTjVYR3JxTENXVHZkTjI0N0gzV1NUUVNMRnhocEFLOExnMWdMM0V6NXBN?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-20T12:00:00+00:00",
+      "domain": "Politico",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "2 earthquakes strike Southern California within an hour, rattling Ventura, L.A. counties - KTLA",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMXNhV0N5OGExMmdzbl8wU1gtLUd3ZldPUS1JR1hfTlI4dnRtS0Y5VlY1bk5BMVNBWlltVUZZWmVfa1VibldjTTNwRjhiLVdmcWNBUFI3VnR6UmxBeUVqMGtUd0pwZXQwRjVOb1liT3g0Nlo3RVNrS3pFYmk1LW16aUR3enhUcVpjZUhxOGZ6QUtGTG02dUdQdXgwU19sVzDSAaQBQVVfeXFMTkV6eXpNSUtSYW0wZFh6Y1BiaEFiZFl5bEI1WEZtYnd1YVljNktOQTRteUREeHJvYjlmQzJTOEQyNWd5QzVqYVdiNVdndnhmUzhDSmx6MG4tdkllYjNoNF9qbmxSN0xRal9WZ3hLZ29nd28ydnVyWjNPbnI3Z2xYakZsLTlTSWsxaG9nbE16cmJ5MmhrQVBRNDFnNGNhZWVWSWhxSzk?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-20T03:51:56+00:00",
-      "domain": "FOX 35 Orlando",
+      "seen": "2026-12-19T16:11:48+00:00",
+      "domain": "KTLA",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbDFiWnhvRjYtT0hTU2htcEVfdUgyX1ZmOFlQTTlsM1J3emdGRzZxajMzaVdudFU4MmExNjhQYlNjSjl0QVU3eEhnc1BNa1ZMc00tQzRyMTNCNXBoTThoaWItc1c2R2VDVl9Lb01XbkhFQl95YjExVGZhVExlQU5veEFaSXZOcmstd2lEVktNOTNyRmxnemc2SE10blNVUGNlOVhqZWJ6WjBubE9GRVVTQm930gG3AUFVX3lxTE8xQ2hsVHA0NmRuN3pKNFRBanNOcFBwRS16azZzb0t2dHVQTjJCWFVFeXBXZDVSVG5mMGtpOEJzeE1vZXhpYjFSVS1aNTdUS3EwTUxlb0dabE5oTzRRei1Ebk9neHVhVE9rdlRYSTlweUY1WFNSaGxWSmNUanM1RzRqR0Q3LXFrdGduU2JDZDhPekZHcFp4WG1RWjdWcFJ6bUZiUVNsQS1pS25NOVk4RUxMT1Q4T3JfVQ?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-20T12:52:34+00:00",
+      "domain": "Al Jazeera",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Hegseth’s war college panel floats scrapping master’s degrees - Federal News Network",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd0FJVElmNm9ySk9wd1AzZHMtUHFRME85RW1EelhVeG83Qmp3bnNHS3dlSDZSbmRXTkpzYVhzb3FONUhyU3Q3UnI1OUNxa2NzQmVINXRGTjBWYWIzeDZrZEJZSDhkYmFLTjNXZnBkNmllM1ZXQjQ0NzRkYmozeWd4S1M4LXZGZ2tXYUpBLS01blp4U1NhbTlSdk5kb1EwUDhSMHZBYmRDSU5YSFhOekZINFJ3?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-19T01:10:29+00:00",
+      "domain": "Federal News Network",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Somerville preparing large-scale flood reduction effort on Morrison Ave. and nearby streets - The Somerville Times",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9naHNtRFRBUGZoMHRQNUpjLUJzek5wc3BFLUVOOUt6R0Y2ZU9paUluSmdORkp4dENTUjRXMlNRZ0hCT0hHdXkwVm5iakdnc0ZxSWVOM19ZVFptdURDdGdJ?oc=5",
+      "category": "DISASTER",
+      "severity": 3,
+      "seen": "2026-12-20T12:14:13+00:00",
+      "domain": "The Somerville Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Opinion | How Can A.I. Be Moving So Fast and Changing So Little? - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFgtZnhoeG90MUhvSmpkSGNJTUF0VzNrakhRQVR5UkJ5aDFRR0JJMVVFZkE3djAzclJsYXBoenRpUzlCNkJPMzdpMjVWYmpTTWhZVzZXa2twdzl6ZjliZnhieG52LU9VOU84OGN5TkdNVms5aEVudE00cmVNeGJ3cXd1NGd1dXdtek1nWEdFMHhHdlJ0SXc?oc=5",
+      "category": "CONFLICT",
+      "severity": 1,
+      "seen": "2026-12-20T06:00:12+00:00",
+      "domain": "The New York Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Eastern Strait of Juan de Fuca placed under a coastal flood advisory until Sunday midday - The Olympian",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfZUtSZU15QnI0WHBTTjFNVGg2TF9UWi10WmY4djhoOW5jSGlucjB5d0tOaTRWRlhwazFBeXMtbEhUM3J1V19iUTZQZTJmTEtqQVBFeW1YQl9aak5kTDFMLWxXMjNzNGFudFo4N19sYy00Z051eEE?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-20T10:06:06+00:00",
+      "domain": "The Olympian",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Why Europe Struggles to Stop Russia’s Shadow War - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOanRlbWgxRlZqQkctQUZpUFlJQ3l6UWRYYVBieEt5cVJNdnRfV1VfZXR2aTJiRVY3RkViY3hhTnhLcUI0TXZ4T1VEZWF3S0oyRzYtVVM3UWFGTS1VdDNnMVIxby1IREg4ME5oYzBieV9QSjd0UEtVbFRxZFVRcktGbEVFZVFpNXpnS1Y3VlhzZ2kzM04tbGFsWmwzaWVuZw?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-18T09:41:58+00:00",
+      "domain": "The New York Times",
       "language": "English",
       "sourcecountry": ""
     }
