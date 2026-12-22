@@ -1,13 +1,33 @@
 {
-  "fetched_at": "2026-12-22T01:26:14.523142+00:00",
+  "fetched_at": "2026-12-22T08:55:15.906469+00:00",
   "source": "Google News RSS + LRT English",
   "query": "(war OR invasion OR ceasefire OR nuclear OR missile OR \"terror attack\" OR pandemic OR outbreak OR bioweapon OR genocide OR earthquake OR tsunami OR wildfire OR flood OR \"artificial intelligence\") when:1d",
   "source_status": {
     "google_news_items": 35,
-    "lrt_english_items": 4,
+    "lrt_english_items": 6,
     "errors": []
   },
   "items": [
+    {
+      "title": "‘It’s making us laugh’: Russians raise Soviet flag on Lithuania’s border with Kaliningrad",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3148389/it-s-making-us-laugh-russians-raise-soviet-flag-on-lithuania-s-border-with-kaliningrad",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": null,
+      "domain": "LRT English",
+      "language": "English",
+      "sourcecountry": "LT"
+    },
+    {
+      "title": "Taiwan, China and Belarus: Lithuanian foreign minister is keeping busy",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3151197/taiwan-china-and-belarus-lithuanian-foreign-minister-is-keeping-busy",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": null,
+      "domain": "LRT English",
+      "language": "English",
+      "sourcecountry": "LT"
+    },
     {
       "title": "Polish envoy urges Lithuania to buy more of Polish defence products",
       "url": "https://www.lrt.lt/en/news-in-english/19/3151336/polish-envoy-urges-lithuania-to-buy-more-of-polish-defence-products",
@@ -59,22 +79,42 @@
       "sourcecountry": ""
     },
     {
-      "title": "WHO director warns huge Ebola outbreak won’t stop until a targeted vaccine is available - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHpabEc5VmR1M3I4OFAybElEM0hMODZTQ0x0aGNWd0k5UnZyWEZ0T2EwNV96SXJQWG5qTTA0Wldyby1mZzRxbm9McE9PQV9wSy1SUm9NeVhyQjF4UUIxc2Jra1VVYU1kNlRCeklUc1F1Z0UtUlVDMXJ0d0lWRjB4WWtxYWVjcDItbGRzRld0dFR1QlRrS294LUV2WFlUUm1sYmJ6UHJnMlBxcURGLVV0VElpZ0NXQQ?oc=5",
-      "category": "PANDEMIC",
+      "title": "Study: Raising flood insurance subsidies for homeowners would save the government money - MIT News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3dGM3I0cmtXazN3WGJyakdMbXBaSlhrdzZNNzM2WjBCb1dOZHd5dFUwbjlXMmFUenlPSHhySkMtaXJ1OGdvc3R0UGlOZW5TMzlSa2FKa1JUclQzTzd5X2Y0enc3dldFODY3MzFldGpaVGhvWFZtT05GVjdJM0pHQVU3YWlCT2d2S0pfUjgwT19uaVc2aVZ1MnVHN3BMdjVxSVFoakFR?oc=5",
+      "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-21T22:03:00+00:00",
-      "domain": "CIDRAP",
+      "seen": "2026-12-22T05:00:00+00:00",
+      "domain": "MIT News",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Amazon, Vistra, X-energy announce Pennsylvania SMR project - World Nuclear News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTHZ0U3Znck0yMkVNTTUyX0NtbHN6ZmoxN2s3NmVHZ3ZzZUtxQmpXdWhKTzZqRjVITmEtOXc5Y2tBdVZhVzJ4bDQwbE5pNUN3WmtIRS0xaWRJRW1hMmIyS0VTZ2hhenJUdTJNV1NJenB0bFFpbDBvaHFaeDRqOUZDeXJwVEZqVmFqSFdmSHVMY1RWMF9fdDJ6WWRJNVVQTEN6bWc?oc=5",
+      "title": "US passes bill to ban prediction market bets on death and war - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qTXMzODEyWFlTZk9yV1YtV0lTWmNuXzBCXzBYTEltLW8wZmFnUC05VWhZeGMweXdIeW9TdlY5bUtkZFgtQnlfQ2JsMnhOOWdxS2I5NkhNLW5TcTQ?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-22T02:55:57+00:00",
+      "domain": "BBC",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40U0VLcVQ5czQxeTN3R0lzSEhLZVNIaENSTnhhU1lMQ05ueWIyelZCdmRHeks1S1dkUmUyMXVCM0FzTVoyeVFXU01vdGh4Wjd4ZzYxQ3dSS3lMRFZCRzFDelZVdXpVLVVlUHg5WV91OWZ2UGhQY0k1cHpHSUp4VDTSAYQBQVVfeXFMTlhBZlh4MkJndDE2NFpVbzg2d2VGWng0LVZEcWRYR2Jvdkx1S1F0bFBISWxzUldteGwzZEhYTk01UWZTQ1E2WDh2QllITmlUQVowb0lCcDd2T2FqaXNuNTc1cnBRM3ZBVU9PUTZFdURIZWFobWlRTWNtOXQyZGJQRmM1Mzdp?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-22T02:40:00+00:00",
+      "domain": "CNBC",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "North Korea adopts new measures to bolster nuclear forces, Kim says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0JNZHhTai1Yd2EtNUxRNTdaaGE2UXdwbHYtdGx6a01fSnlGTmN3dUVSYnN6VEY3MFA2TzZXMGlCUHo3SzU1UURWOVpWRDJ6RE9tS3k0VkQ2aGtwRzdoVUFfRnFoM3dOZDJjTWUzYWhXelFYVHBWb0puZ0ZWQk9UN2hmWU0tbVdZX1Q1dXBkSGJKbG81cHhhUkFGckdaSG5yNEgtU3kzTGp3ZWh5T3RkYXVKaVItZFVSRFE?oc=5",
       "category": "NUCLEAR",
       "severity": 3,
-      "seen": "2026-12-21T20:29:46+00:00",
-      "domain": "World Nuclear News",
+      "seen": "2026-12-22T02:55:09+00:00",
+      "domain": "Reuters",
       "language": "English",
       "sourcecountry": ""
     },
@@ -89,12 +129,12 @@
       "sourcecountry": ""
     },
     {
-      "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster' - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fUHZUT1ZTNTJfTU81MVk2b2gzRGNrMFlCME01WUJXal85ODFkMmJqM3VFdXYwRlp5WThvM2FhNFZUMUx4WEVLcDNOOGZXQXVmdGkwQ2ZKU1VlZzQ?oc=5",
-      "category": "WAR",
-      "severity": 3,
-      "seen": "2026-12-21T23:29:11+00:00",
-      "domain": "BBC",
+      "title": "Department of War Launches Defense Industrial Base Threats to Industrial & Production Secu - U.S. Department of War (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVS02LUQtNDR2VENCNmZfX0l5bW9DVzhMd2tJR2V3bmZFSVNwMVhHVk5OajNZV3dMX1lyWFZBYWYyNmhITkJyTWVpN1JxYzFScTBOdk50dnJJUDBULXFjLWMySHJfSlVmUVIyX2daTjFnakJjU1NkLTNTMnJYVi1QV3FESFR0cWZkaUxRUVlEOUd0RGRfa1pWLUtPejZka0dZTDBrcFRGeE11VzJ2TEdXLTBjdTR6d1hOdTNMYkE3R0hTZXZhV3p5X0lyaDhtN2I2NGxRMw?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-21T16:45:03+00:00",
+      "domain": "U.S. Department of War (.gov)",
       "language": "English",
       "sourcecountry": ""
     },
@@ -109,12 +149,32 @@
       "sourcecountry": ""
     },
     {
-      "title": "UAH establishes Quantum and Artificial Intelligence Hub to expand research and collaboration - The University of Alabama in Huntsville (UAH)",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHZ4WmV3WGt5YnBHRVY1MmY2YkJlUnY2Nk8tdWhpdlRYY3YweS1kT1c2SFc4VVU1b0ZJZXdZNDlKaTRFTHRrOEhiNXJwVmVWV1BUUlhkaUpHZUhZdnoxdHFxOGFaeDBjVnBFUVpmemlfUE1ZWF9GUk0ySng5X1Q2clNJd3ExUHlJQkpiWExQb1BscVNWYnZKWFZPNEZ5VTZBT2RtMnNQMEUwNWFRS2Nsd2JVT1g1YUE?oc=5",
-      "category": "AI",
+      "title": "Analysis: Russia’s combat losses may be shocking. After five years of war, don’t expect Putin to waver - CNN",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV29STGlzTU1mcmdjaXZPT2pWQmdtOFM2X1RSZU15OVNhenMybVZmd0ppakdrdDQ2YXpva0JWS3JKaU1kdFhfbUk3TmNQb0lNQXdHX0dZZFlaMExRRmxuNDN6ZHQ1RUNReC1TYjBzdncwUWhoZmc2RmQxRWJvbzFVckkyOWcxeXhuMGM0Smw5M2IwQktkNDRv?oc=5",
+      "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-21T22:13:02+00:00",
-      "domain": "The University of Alabama in Huntsville (UAH)",
+      "seen": "2026-12-22T05:01:21+00:00",
+      "domain": "CNN",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Amazon, Vistra, X-energy announce Pennsylvania SMR project - World Nuclear News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTHZ0U3Znck0yMkVNTTUyX0NtbHN6ZmoxN2s3NmVHZ3ZzZUtxQmpXdWhKTzZqRjVITmEtOXc5Y2tBdVZhVzJ4bDQwbE5pNUN3WmtIRS0xaWRJRW1hMmIyS0VTZ2hhenJUdTJNV1NJenB0bFFpbDBvaHFaeDRqOUZDeXJwVEZqVmFqSFdmSHVMY1RWMF9fdDJ6WWRJNVVQTEN6bWc?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-21T20:29:46+00:00",
+      "domain": "World Nuclear News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "The US-China chip war in dates - AFP.com",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tcDVDYU9pYjZaSmE3X1RuYnctcm16emF2SXdDcWZpOFpQWTV5WWZacE93azFmSzNvUkxzT3FERDk3VUtjTmFMdXNaaFhYa00yWmg1Rmw3XzkzNVdX?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-22T07:03:36+00:00",
+      "domain": "AFP.com",
       "language": "English",
       "sourcecountry": ""
     },
@@ -129,32 +189,82 @@
       "sourcecountry": ""
     },
     {
-      "title": "Iran says it targeted Patriot missile defense system at Kuwaiti air base - Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQamlYdkg1bmo2VFI3MlozcWhKZy10MWpRNDA0WVBIMU14NU1tcEMtZTVQdEhpcmxOekF1LVFjZm1YV1NEb2EzVkR5SS1VdG9vVi1YUlo3b2pFb0FXQkRRYlVXLUxwWllrMl9HN0tXcjgtMDktLXpnMjRSOHFIdmRMOG5ST3RqaVR3Q29IMlJJX1kya3JoQWdiWWlnZGlOZ3JNSnN5dVAwQV9GM19qVHFtdWkzMXNCTlZ4bXBqODVHa1dBZw?oc=5",
+      "title": "Russian Offensive Campaign Assessment, December 21, 2026 - Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdW5GQ0VseGw5cEFIajhJY3ppUTR3QVdHeGlNU3lYYkItd3d0b3FFVzgwc09kMktYcXpBSVFsWWJZbldmdnNTVklTMXVoVFdFQUE2eFJZa08tOUpHT1VpZTB0ODRycUpHRERLMWhqNURheWpSMWt3SVlURk1WcEd6WlVCMlRrZ1lybVVjalJ1TVZRRjhqaGhTckJJNUxydVZpamNGTmctcks5eDNW?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-21T23:36:50+00:00",
-      "domain": "Anadolu Ajansı",
+      "seen": "2026-12-22T04:37:48+00:00",
+      "domain": "Institute for the Study of War",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Opinion | Enough With the Artificial Intelligence Doomerism - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZDFacWlYU2laNUlaREZMQ3lmcWRmZHlaYksxNi0zWUJKbURUTVBUMjRqdGlDM09kWUItc21ScGdhcW44M0RIUjBIbTV4b0J5aFZILWxWZ1U2eUxVY0RqeWszemxENGQ0bngtT3I5NmdyMW42cm93aG1ESDU3UDdXeXdzMlh2MS1COWlXTjhCWQ?oc=5",
+      "title": "Bay Area braces for near-record king tides, rain, potential flooding this Christmas - ABC7 Bay Area",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONEVGa3hRbndSR25HS3BHS0RaX3FCYzFFcV9BWnhnaG1UUFl4T0xqRV9RUkxaMXgtcUpveXhoWWNRWVdaX2pMdXd4U1hONDQxdUkyWkpobUZFTEZTMGF5ejFOcVVMTzdxV1VCdXRkVVBlQ3dJQlZjdzV5NjRRTU1mdGlDU1ZONlRuM2Q3aGdyTkNQLVQ1WWRxQ2x2ZmxXbElLbm9tVUl30gGrAUFVX3lxTE5qdERsWFZxOFJyb2EyelBfNjJCcXZoM25YZTUwcl9VQm81emxTZWNIT05PVVdQWmtCU2pjTjJXUlhKaXFaTEE2YlhuNk1WTzhPS0s1WXctUEEya2h1Sm9IQzNyUHR4RlhWTlYyLXlYaF9GYjBFSzIzamprZjQ5dENwaXlsUXRWMTFST3lZbnk1Q2FjUW5XRE5OakFpeV9SWjA5N0syV3dWUHY0RQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-22T07:00:12+00:00",
+      "domain": "ABC7 Bay Area",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Father killed in Texas home invasion by ex-wife's current husband; daughter unharmed, officials say - ABC7 New York",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNDh0SVZsakl4NUo3d2Q3cjdFTU5rT2Y4Yml5VURkWm52eXJQWGkydnZiQmE5WkQ0UU1TbHZRMl8tTkZjQVJJczlVNlYxX2taQ1B4OU1mb05DLU1rVkRQek1jSG5hd0FkWjg4QkY0OWlLeDhFQm9XME44bGlqSmNnVzRad2xnYmRWSVZpdl80SW4zcjMtTm1ad0RnbE1Vcy1keXpGb0J5ZGUxV3JWSWRlUExYMF9hckp1alRUVHFVVTU4Zw?oc=5",
+      "category": "WAR",
+      "severity": 3,
+      "seen": "2026-12-21T21:21:13+00:00",
+      "domain": "ABC7 New York",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "UAH establishes Quantum and Artificial Intelligence Hub to expand research and collaboration - The University of Alabama in Huntsville (UAH)",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHZ4WmV3WGt5YnBHRVY1MmY2YkJlUnY2Nk8tdWhpdlRYY3YweS1kT1c2SFc4VVU1b0ZJZXdZNDlKaTRFTHRrOEhiNXJwVmVWV1BUUlhkaUpHZUhZdnoxdHFxOGFaeDBjVnBFUVpmemlfUE1ZWF9GUk0ySng5X1Q2clNJd3ExUHlJQkpiWExQb1BscVNWYnZKWFZPNEZ5VTZBT2RtMnNQMEUwNWFRS2Nsd2JVT1g1YUE?oc=5",
       "category": "AI",
       "severity": 2,
-      "seen": "2026-12-21T14:19:00+00:00",
-      "domain": "WSJ",
+      "seen": "2026-12-21T22:13:02+00:00",
+      "domain": "The University of Alabama in Huntsville (UAH)",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Rubio Says US Is Not Closer to Ending Iran War as Strait of Hormuz Tanker Attacks Continue - Military.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNODFQNkV6LWZBOXdjMVh6LWRYYkVSd3p1S3E1SkFaQWhMdVBacjVUMHRPU3lSemNydGFuaHdTN0VNcXVqaWVLYUFnSmtlVWRfbVlVeE5sSXVobGRjR1lPRHJnTDRSdEY5Y2Q2dm1TMlBuZjlocTZpVHFxdDZNNE5SZXBmLVAwU29HYTRYa1ZWV2Q4RUNhRmpBR3FBdFdJdm9Ud09tWTBDSGhXdm01QmtrYWp6Y2tzdw?oc=5",
+      "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster' - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fUHZUT1ZTNTJfTU81MVk2b2gzRGNrMFlCME01WUJXal85ODFkMmJqM3VFdXYwRlp5WThvM2FhNFZUMUx4WEVLcDNOOGZXQXVmdGkwQ2ZKU1VlZzQ?oc=5",
+      "category": "WAR",
+      "severity": 3,
+      "seen": "2026-12-22T01:42:32+00:00",
+      "domain": "BBC",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdl9WWlp6TFFVLUh2Q2NFaGJ4ZDFVSGZMMWNYZUJHaVNjRE9nYnNtank3cEl6QUUwdG9VQlcydVk1ZnpJSzdkYUk5NHl4SllkR01hLWNLQW5veEp0WnpReC1jMGpwWVBZUjZxUDByWkJUWDlUMUNNTXowUDYxM0ZDaWh30gGHAUFVX3lxTE1na0kxRHdvT0YzYWJUSS1ITTVkaFhkOW5fejBjX3Y5TkFmR3NPOUNTRFJ2YmpfQmF1NE5PUDF3NEloLXNiSEpiMjlDelVET2xKal9OaDNRYzF6OGFKaUUyRlpJZUxnd3lIMmhLSG9WVExSOVVPM0dHXzZ3NmJNMWNmR0ZiOThQZw?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-22T01:14:00+00:00",
+      "domain": "CNBC",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Iran’s IRGC says it hits US Patriot missile site at Kuwait military base - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVk9iVEpIS3pCejA2bElsVWF6LUpzVU1xdkF6QnBkV0NsWG9tT09Ca2dKS1dQcHJQc2RTTlY5OGU0b190dGhzSHd4cGMzUlNwUEYycGpHMlBSZldnRDNvczFIZjhwd1hKSzBlbTlfb2JQQnFjOHJrSkN3aUpFZE9jeS1zNUthdHpzeXIzMVNnTUgxUmlHZ3duVlVOazNFU2JwTS1IVkphWjdfSFJs0gGyAUFVX3lxTE84MUNtZzlxckN6al9DYXNGVDBOempEaWJUcGlaSGF2SGJEelh4YzNaWWUycUc2NkY2Z2lnTHR1dlVyZm5NSXNNWnpJUlI5b2ZFQXQzNjhJUVZzMjlpLW1DZHRDd21mbFF1WEJ5OFExSkd1V2ljQVlabkZzaXJPYmt4Vm5uSkFIdGlhM3RCV1Q2RFo3Y2t6a0VDVlZpb081LW1mUWhTLUY3ZlExOTRxWVpHVGc?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-21T21:51:20+00:00",
-      "domain": "Military.com",
+      "seen": "2026-12-22T08:26:15+00:00",
+      "domain": "Al Jazeera",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Western Washington flood victims still recovering 1 year later - KUOW",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMk0xNGxqUl9mYzBCZTZlRXdDNzl4NjlaWWNWMFltTXpVRmNqdDNsYzIyNW5kdEUxTjMzZTEyTGFscTJmamFybVE5ZmJlb0JqdlhDWjZ2M3hnNndMeF9oMFRtODVjTWdIQnZVSkV6UXlfV3ZfYXgxRDJXYmt0enV3cmx2S3dNY3pEci1LX0UxeTJfbFZHM2Q2Y1F0dWt4MzBDanZINkpqMWxMQU1P?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-21T23:20:00+00:00",
+      "domain": "KUOW",
       "language": "English",
       "sourcecountry": ""
     },
@@ -169,52 +279,12 @@
       "sourcecountry": ""
     },
     {
-      "title": "On “Fox News Sunday,” Gallego Calls for Reining In the War in Iran, Urges Action to Address Affordability Crisis in Next Congress - U.S. Senate (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOc01SRkF2aTNsLWo5Z0Rfb1pHdGxmM1RYUTZGTW0wQmtYMFA3bjAzc3loTnZLbE9kQ0pCVzN2V0U3NVVJdDJhc2xLRkxrN0NWRlI2WXdESTlvcktvZVdYTUNRQkhMdDRYVDVXMmhVVjl6Q0JTRWhjT0NFRkNObVUyVlFLMy1Ub0F5c05SQlpjXzZOb0dVTkJFdFZPWDljMFFjdVFHRndCakhwN1RLczN5SlpNQWpjVTRkVXl4SWpZNUlOQjIyemFqa2J0TWFYMnZycXBhT0ZRa0VQWHJyemEtYUU4TWR1THdyUmNKaUJrQTJfWE5BNTV3b0Q5ZXdTbHFwVElDVVBmdW0?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-21T20:46:11+00:00",
-      "domain": "U.S. Senate (.gov)",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Samoa celebrates major tsunami preparedness milestone as 19 more - UNESCO",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMkdDSXYxWm1hQzk3VHRXb3hrQzYtdExBdWxqSjNTMm13UlFqXzFTU1BrX04wdXhoeENjSDdsOTQtQlVfWlpMbjFZZGQ5UnpaekVQbnJaeEYwZ21nSDhjUmlqdTE5WWNpc1ozZU1lZm4xNnA0akRoZVJZb0RjNUpTUlBEWkhreHQzWHMwWjJzRXJyU21yR3A4RFlzZTNWbVNEc0RfSmFzcnRGbWVBemRmRnZMdHhFWEJjTEh4ZWo1TE5XdzZBMWpTZDhnMFphT2Vh?oc=5",
-      "category": "DISASTER",
-      "severity": 3,
-      "seen": "2026-12-21T21:03:48+00:00",
-      "domain": "UNESCO",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Stony Brook Graduate Student Explores the Human Side of Nuclear Energy - SBU News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNczJYMUx5S3MzN28yM1M1MGgwSl9LMUtxRHY2QVNIZ0RTRlVmTG5ZbDlLUXRXU3VIQTBnMk5ScGswRkswenpBMm9OM1NfYlRLRlo1b2tPTzU5R0xGakhrbko3cVJsRWd3X3BnMDI1WlhQYUFUejBaMDF4cEZxRUp5Wk0tc3lSLVR3ZFFzRkJoWHlxMV9ueWJYWDFRei1vRl92UEhsdEZnWDlXTVR3bWF3?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-21T18:39:26+00:00",
-      "domain": "SBU News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Dam Week 2026: Seven dams, five days highlighting flood-risk management across the South Pacific region - DVIDS",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObVZoa0FVSjV5M1BwWnlOZTJDUVBLRy11RGw3b3Vjd2RQSnNCQzU2Ny0tcndXczZIWWxVeVRvWFU5d08tRDFMWkEtZmUzNl9hMmlTVGxUVEZ3elQxRXJWdWdScWhDM0thXzB2ZFA2cEVYNHJ3VUFFcGtmUzM1cGNaUnFhUFFoM3dZM3ltZWhrT2VPMXRjcjQzZ2pWU1djdURrNjcwdXRabjVoRmFOSnNkdGJzU3dGY1k4QUQ0MWhkRDVLMmZzSFR3ckdnVFplOHM?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-21T21:43:00+00:00",
-      "domain": "DVIDS",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Flood watch issued for Massachusetts as major Christmas storm in weather forecast threatens holiday travel - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeEpoMEhHSW1ZMDJFLXhHMWdnYVlRYkFoRDFVd3Nleml6Tk5TZjNuaF9XWTdRaEtpU21KRXVHYnZLaHp1Ui11eDFGT2t0dVV5NUxxUFRjUHI1bDdzMTJ0WUJINm5BZktlbVkwQ291eXpIMERhY3h0SlBkeXVqM3VuZ2hCUEdaa21pR3dIQmxoNA?oc=5",
-      "category": "DISASTER",
-      "severity": 3,
-      "seen": "2026-12-21T21:53:52+00:00",
-      "domain": "CBS News",
+      "title": "LEBANON: Six Months into Ceasefire, 95,000 Children Still Displaced - Save the Children charity",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMDBfcVBySEE3bC12MWVXT3g1eXhDeHNyNDhYcE5uTGt5RmFybGtwd0VudDhsT2xWQ1l2Ti1oR3ZMejJqR3BNYUd2RGVrTlNHSEZObktQU0hyRUh5T3dyS2JTaUtLOEtJOVJrcGVOY3hyVVhibVY3eWQtQktKSU1hUjlKTHVzbGNhWnRFU3YxdUc0Vi1tWXZER0dLUUVSZTFYaDJIMEZTMmozWm9vUURrQk8tWTgwYlhhU1o2TlpQdVRXcG5PR2xMS0EwUGg?oc=5",
+      "category": "CEASEFIRE",
+      "severity": 1,
+      "seen": "2026-12-22T02:11:04+00:00",
+      "domain": "Save the Children charity",
       "language": "English",
       "sourcecountry": ""
     },
@@ -229,42 +299,62 @@
       "sourcecountry": ""
     },
     {
-      "title": "Ecuador flash flood leaves 19 dead in fishing town - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZZWR2ZnplbkM2V2dSNnh1TDJfU0RQbWxxNmVZSTczOElSQzZja3h5aGVOcGRPYjBTbS1BWXR2LVFkSUtubHpKSXpaYkpIMTV2MVExeVRkOUE0Y3M?oc=5",
-      "category": "DISASTER",
-      "severity": 3,
-      "seen": "2026-12-21T12:47:35+00:00",
-      "domain": "BBC",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Western Washington flood victims still recovering one year later - KUOW",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMk0xNGxqUl9mYzBCZTZlRXdDNzl4NjlaWWNWMFltTXpVRmNqdDNsYzIyNW5kdEUxTjMzZTEyTGFscTJmamFybVE5ZmJlb0JqdlhDWjZ2M3hnNndMeF9oMFRtODVjTWdIQnZVSkV6UXlfV3ZfYXgxRDJXYmt0enV3cmx2S3dNY3pEci1LX0UxeTJfbFZHM2Q2Y1F0dWt4MzBDanZINkpqMWxMQU1P?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-21T23:20:00+00:00",
-      "domain": "KUOW",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer - The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeU0tV0JCcVNzek5kWTNaS1BweUVUOGt6VFl0a2h3UkwyUGxJeDNzX1ROdE1RSDQzSVFxU0c1UU96Rkl5RXctLXRkWlpZNEZJYWV4b3pTWlJNbnVkdmVnUEYzV1dxS21GVU5oQzBKUWtpVXNqMTBPSnc0SEJkMnJnNUVBOA?oc=5",
-      "category": "AI",
-      "severity": 2,
-      "seen": "2026-12-21T12:29:00+00:00",
-      "domain": "The Hacker News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "The War Room newsletter: Your questions answered - The Economist",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT2VscTFYS3pHbjZNTGtwTk5OWkY3T0JxVzhFZHN3NkVJUENDTThvekJTUEhKdjY3U0lfbVR4Sm1jb3VVd0M2WFdpbjczLWhMVHVBSkx1YlI4X3B4UEdPa2FCTnVURkJRU0ZQRmVKWmxRbGI0LWJjc3dBVjBKY0lia1RMX2pHSXBvaGotM0cxVktWZkpwSlVVbEVKOUd6eUE?oc=5",
+      "title": "Iran says it targeted Patriot missile defense system at Kuwaiti air base - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQamlYdkg1bmo2VFI3MlozcWhKZy10MWpRNDA0WVBIMU14NU1tcEMtZTVQdEhpcmxOekF1LVFjZm1YV1NEb2EzVkR5SS1VdG9vVi1YUlo3b2pFb0FXQkRRYlVXLUxwWllrMl9HN0tXcjgtMDktLXpnMjRSOHFIdmRMOG5ST3RqaVR3Q29IMlJJX1kya3JoQWdiWWlnZGlOZ3JNSnN5dVAwQV9GM19qVHFtdWkzMXNCTlZ4bXBqODVHa1dBZw?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-21T19:31:40+00:00",
-      "domain": "The Economist",
+      "seen": "2026-12-21T23:36:50+00:00",
+      "domain": "Anadolu Ajansı",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Weather Data Should Inform, Not Delay, Nuclear Licensing - The Breakthrough Institute",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeVdGOC1FYi04T3NLZ210aGhjeGUzdDVIcDRsRi1KNWlGbTZlWC04V3BIbF94SlNTX1JyX3ZpZ0tjR3k1Zm9OWEh5WDI0NnRTUkRQekhyNVVwZEkxajNMSnBBNnpXQnhlalIzR3M0SXFTTU9DTGJPM1FaWldlMHR3ZnJERXJ2YXpkallKQmNaa2lmQ3RQTU1TVVM3bDRrUlVzRnV0WmdRUC1FWGtITkN4OFQ3d3ZRUQ?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-21T22:32:00+00:00",
+      "domain": "The Breakthrough Institute",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Samoa celebrates major tsunami preparedness milestone as 19 more - UNESCO",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMkdDSXYxWm1hQzk3VHRXb3hrQzYtdExBdWxqSjNTMm13UlFqXzFTU1BrX04wdXhoeENjSDdsOTQtQlVfWlpMbjFZZGQ5UnpaekVQbnJaeEYwZ21nSDhjUmlqdTE5WWNpc1ozZU1lZm4xNnA0akRoZVJZb0RjNUpTUlBEWkhreHQzWHMwWjJzRXJyU21yR3A4RFlzZTNWbVNEc0RfSmFzcnRGbWVBemRmRnZMdHhFWEJjTEh4ZWo1TE5XdzZBMWpTZDhnMFphT2Vh?oc=5",
+      "category": "DISASTER",
+      "severity": 3,
+      "seen": "2026-12-21T21:03:48+00:00",
+      "domain": "UNESCO",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "‘Reverse Craigslist’ connects flood victims in need with basic household goods - Cascadia Daily News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOREtPWUZZMUJVT0NIRUJ6N0Fma1Q5LV9IWFpPdkU5VlFOS3N6Nm5CWFdYTVZxZVJMR2RMT241RmQxUVkzSWo5VUdIOHprVGxiUERlRFlxbVhkSTFHSUdoTlY3VVl1N0txY1hIdUV6RlhmX3lTNk91NTFvR1dfMll5dzliS3pTcEMwdkRHME1UT19zbDlMVm04MnpXY0VOOVVwckpLblg2MDNGd0JFQWZCX0NaVC1KLXllcjdR?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-22T05:03:30+00:00",
+      "domain": "Cascadia Daily News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "On “Fox News Sunday,” Gallego Calls for Reining In the War in Iran, Urges Action to Address Affordability Crisis in Next Congress - U.S. Senate (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOc01SRkF2aTNsLWo5Z0Rfb1pHdGxmM1RYUTZGTW0wQmtYMFA3bjAzc3loTnZLbE9kQ0pCVzN2V0U3NVVJdDJhc2xLRkxrN0NWRlI2WXdESTlvcktvZVdYTUNRQkhMdDRYVDVXMmhVVjl6Q0JTRWhjT0NFRkNObVUyVlFLMy1Ub0F5c05SQlpjXzZOb0dVTkJFdFZPWDljMFFjdVFHRndCakhwN1RLczN5SlpNQWpjVTRkVXl4SWpZNUlOQjIyemFqa2J0TWFYMnZycXBhT0ZRa0VQWHJyemEtYUU4TWR1THdyUmNKaUJrQTJfWE5BNTV3b0Q5ZXdTbHFwVElDVVBmdW0?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-21T20:46:11+00:00",
+      "domain": "U.S. Senate (.gov)",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Iran’s IRGC says it struck US Patriot missile defense system at Kuwait airbase - The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdHhNbGxJTHk1N0VyWUo4WDMtRUZQa1pUcjI5X3VxSG5ZTG42LTFZR0ZlUFl4WGdHeWhmV2UxN2E2b2Ridy1YS2VYUGExMGlxQldZbGwtREM2b1FZWEJkeWQ5UzZfUk5Od2N4M1lMZWkxS0puVllnTTZQMUczOU9NSlE1OHI5czdsT1FSZlJJUFZtN0J5RHdCX1g0Mlh3VnoxaExJN2ZiVkpWYU1H0gGyAUFVX3lxTE1ublFKVUxnblpVVGxnXzVkTDJQUVhwQXdFR2hjRXJVV2xfQnVKUHZaSGZyT0l4UHZVcHFybHE3ZkpiYndya1d1ZjVDSk9SdjIzX1oybmtRVWJ4TTBuMmZkR1NSV2UtOTJRY3dmNnFyRkVUdEk4NjNMc1ZCNXA1ZnBfY0M4MDlwMGlCbWRwdlQxTFpaNG1RSl9ya2Ria0JHZjdYb281Wk9YUEhQRXJqM3VtR0E?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-22T03:21:43+00:00",
+      "domain": "The Times of Israel",
       "language": "English",
       "sourcecountry": ""
     },
@@ -279,122 +369,42 @@
       "sourcecountry": ""
     },
     {
-      "title": "Nuclear basket GBPL3 is essential for meiotic nuclear envelope reformation and chromosome condensation/decondensation in Arabidopsis - Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wRHJvQ2VrOVA4VkhucHdrbExFZXVoV1JDRmVpa3lXWjFPRzN5QmlZX0J4Y0d4YjZueHF6U3JQNjdWdWhOM3prNjk0WGxsYjR0d0FLbGtaZVZvanMwY2pr?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-22T00:34:02+00:00",
-      "domain": "Nature",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "LEBANON: Six Months into Ceasefire, 95,000 Children Still Displaced - Save the Children charity",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMDBfcVBySEE3bC12MWVXT3g1eXhDeHNyNDhYcE5uTGt5RmFybGtwd0VudDhsT2xWQ1l2Ti1oR3ZMejJqR3BNYUd2RGVrTlNHSEZObktQU0hyRUh5T3dyS2JTaUtLOEtJOVJrcGVOY3hyVVhibVY3eWQtQktKSU1hUjlKTHVzbGNhWnRFU3YxdUc0Vi1tWXZER0dLUUVSZTFYaDJIMEZTMmozWm9vUURrQk8tWTgwYlhhU1o2TlpQdVRXcG5PR2xMS0EwUGg?oc=5",
-      "category": "CEASEFIRE",
-      "severity": 1,
-      "seen": "2026-12-21T20:13:32+00:00",
-      "domain": "Save the Children charity",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0Wm9JaUlEaF9MbktoSm1MRjB5elIzenV0MnBKeFhEMnhIYlRKVGFZZThibDhRVWxYUFhtNS1JSFV5bXFGazZ0eW1ZbUk5TmplSVNWc1RDUU1lREl3UktqcmVlVkptZFVHaHE5cVdOb25IelVsVUHSAXtBVV95cUxOT1JsZmZOQ3RpNVFUNFNPaWN1bW9VXzh5UHliNVVfMXMtcFk0bzRpeGJhZ2ZmUm13OGpIdjZWYXlyZjJOOHI4cmpEVERNYmprdGxkXzI5cHFpUnNTelU5N29PaW41ZHoxdXlfS1NONldELWFFcjBib252Ulk?oc=5",
+      "title": "The War Room newsletter: Your questions answered - The Economist",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT2VscTFYS3pHbjZNTGtwTk5OWkY3T0JxVzhFZHN3NkVJUENDTThvekJTUEhKdjY3U0lfbVR4Sm1jb3VVd0M2WFdpbjczLWhMVHVBSkx1YlI4X3B4UEdPa2FCTnVURkJRU0ZQRmVKWmxRbGI0LWJjc3dBVjBKY0lia1RMX2pHSXBvaGotM0cxVktWZkpwSlVVbEVKOUd6eUE?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-21T05:04:04+00:00",
-      "domain": "CNBC",
+      "seen": "2026-12-21T19:31:40+00:00",
+      "domain": "The Economist",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "What to know about Turkey’s new F1 hybrid-powered missile - Al-Monitor",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR3MydFA1MjFkMWJyaEVISGd5OVo4a2FBc0lObjVvV2UzRnVqVjR6TzUzU3V0UGVGMUR1eDFQdnJjam94a2ZPQjQzTWVZUXEzNUpDSmxaRXRvZlg1LTgtR2hlSmpSaTRtQl9pcndmR0RIOVRqSFhiZkY0elBDcy1ZLTVkRVI0YktqOURwS3dFRWN4Z2Y3bWRrb2c3bEZTc1E?oc=5",
-      "category": "CONFLICT",
-      "severity": 1,
-      "seen": "2026-12-21T21:44:45+00:00",
-      "domain": "Al-Monitor",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Congress Passes ‘Death Bets’ Bill Prohibiting Wagers on War and Terrorism - NOTUS",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUlAySW1nbVpnQ3dYMHRidU5hekc4WmI1OGk4QU1UQkwtX2IxNmw4cHlqM0hiMGI5X2wtZGp6VTBxZHkwcHJHMlo2ajZpN2tiajlkSElOUUw3aFc0TGt1SjhwZ0N2Nk1rQUtyeC1HbmhhZVVPYkV4LUtTYzdMVVVLYUx4cTNjWWdtNjBLbDBsVEtMTkpOMDZmMXUzNTY?oc=5",
-      "category": "TERROR",
-      "severity": 3,
-      "seen": "2026-12-21T23:22:37+00:00",
-      "domain": "NOTUS",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "North Korea adopts new measures to strengthen nuclear arsenal - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZjdKelE2MVM1UjhuNmM0ZVc5LXNNSFFhTXZGbW45SmJjellJTmtUQlNtQWtZcmpPZzA4NmZjU3pNbE4zX1MtcXdpUV9WMkVnN1hmaEppRVhUOTdUbXVXUEhNTVNxcGdhelVXWFV4NHdMTGpnNmFNN3pkdGJtczRFbnpaUDBNMjJOaXoyNWdrWDdwMTVFRTdwZFBwbmpKRmVXblFnaUFn0gGrAUFVX3lxTE9qZWVFWWJWSHItMC1WQjZ0RDE2eHZSWUgzakNRdkgzZzBqTl9DRDlKWDg4Q0U0YW5kU2hGcnlzcF91dF9TY0hteGNQTUlTdkEtNzFEUGtrdURXSmVBb20wX1JtZ1FHU0tBYl9ERHZ4Zzh6ejlaV080YlpVT0EyWkhEMW1iVW1KcnpJYzJ1NzNBMGN4TFVqaU9tdUJMU1ZKeHdEblJES01Fd0RIUQ?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-21T23:50:41+00:00",
-      "domain": "Al Jazeera",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "North Korea adopts new measures to bolster nuclear forces, Kim says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0JNZHhTai1Yd2EtNUxRNTdaaGE2UXdwbHYtdGx6a01fSnlGTmN3dUVSYnN6VEY3MFA2TzZXMGlCUHo3SzU1UURWOVpWRDJ6RE9tS3k0VkQ2aGtwRzdoVUFfRnFoM3dOZDJjTWUzYWhXelFYVHBWb0puZ0ZWQk9UN2hmWU0tbVdZX1Q1dXBkSGJKbG81cHhhUkFGckdaSG5yNEgtU3kzTGp3ZWh5T3RkYXVKaVItZFVSRFE?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-21T22:33:37+00:00",
-      "domain": "Reuters",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "US House adopts ban on prediction markets for war and terrorism - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRU12Q25wZkFJWVZfMEJKczlRR2JyRGtULXRCczZXLXNXaHNvaGNKWk5lTmJuaHBMd2p6a3FmNHk1eGY2bGZ3bmpsMFMySGNlWTdxeFNhbUhJRi12Ri1EaWZzTjlKbHd3anA3WTdnbGJNOXVrbkhLWU1nQTVOTnBmX0VWUm1JcUhmZkFZdFpkSmpia1JiR1U4WDNucG9ld3dYVDlMZXI0dFU?oc=5",
-      "category": "TERROR",
-      "severity": 3,
-      "seen": "2026-12-21T20:19:30+00:00",
-      "domain": "Reuters",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Kuwait says air defenses responding to ‘hostile’ missile, drone attacks - Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPelNRWnRFckRwTllDeVA5bEtQcjNhZnZXWTNCWVVHWmxUaE9YZnZHb2lyRUpEU1NkMUlReG9PcVV6LXRkWWZOaG5rWnpBYmkwT0RTUVVfR3FnazQ1Sl93Q01EbWMzNUhqTjBnYk05Q3laZFVqMk14Z1dFMmJ4ZU5od1ZvQXUzWDlxZ0RmLVdrOFRLWmQ0TVM1MVJEV1dzSG02dFVVdThyMDZGeGxTSmlrUFh3MA?oc=5",
-      "category": "CONFLICT",
+      "title": "Opinion | Enough With the Artificial Intelligence Doomerism - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZDFacWlYU2laNUlaREZMQ3lmcWRmZHlaYksxNi0zWUJKbURUTVBUMjRqdGlDM09kWUItc21ScGdhcW44M0RIUjBIbTV4b0J5aFZILWxWZ1U2eUxVY0RqeWszemxENGQ0bngtT3I5NmdyMW42cm93aG1ESDU3UDdXeXdzMlh2MS1COWlXTjhCWQ?oc=5",
+      "category": "AI",
       "severity": 2,
-      "seen": "2026-12-21T22:22:07+00:00",
-      "domain": "Anadolu Ajansı",
+      "seen": "2026-12-21T14:19:00+00:00",
+      "domain": "WSJ",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Father killed in Texas home invasion by ex-wife's current husband; daughter unharmed, officials say - ABC7 Chicago",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYUZ6WFdkQkZjSWh3ZGVlVFBVZzdMNVhDellnaHRaY1lZbTY5aWU3UFhEbl90Wkw3VnMtRzM5NS1YbVJTTFNVNU1yNkw4WTA5dWU4SFRxTHdYZ1AwbTBDZXoyR01LNWlid25qTTh6MzJJREVFb2VXbmtRcHd1MWxYSWRic3lYdVVELUFRNWVqVzNjM2JTc19zMlA5OWZLTEtKQ3ptb0dEUHpYZXZac0NwTjBRNGdBc0pBWUxRU21fal9zWTJlS0w1SA?oc=5",
-      "category": "WAR",
-      "severity": 3,
-      "seen": "2026-12-21T21:23:57+00:00",
-      "domain": "ABC7 Chicago",
+      "title": "Joint UNICEF-WHO-Ministry of Health Situation Report No. 5 (Syria Polio Outbreak Response), 21 December 2026 - ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTzkzdjFfSTFRN1JwM0VWdU1MZy1OQUt6N1ZoeloycUNTdVdzUVEzS1JWSkNLZkYxcHB5V1U2NWJueUZrUTdOajI1blJnNTBHODcwTDNoT3NyOHVieEFGck5KQmw2eGotSnNkRC1iYWhQdG9MZS0zWnFTS2Q5UjI4bnZiZlIxc29zZTM4a2twbktKVUNVSFg3Nzh1ZFo1MVRJNTJWM2hJVWYwLUtmc0lrUEJTWnlXekRiN3BYZ3c0WHJWUnlZWThmY3VENXMzOGtNTTZCb1U4Zi1IaG15WVlpOXVUOTZlZw?oc=5",
+      "category": "PANDEMIC",
+      "severity": 2,
+      "seen": "2026-12-22T07:07:47+00:00",
+      "domain": "ReliefWeb",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "The NWS issues coastal flood advisory until Saturday midday - Sacramento Bee",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVd0dMMlFmcnljck02SGdMOEp0aHVEVEdfZDd2M1Y3RDY5VWZRUzVvNEJEZ3pibGxvMkdUeldjUlU3aGtZTkQtMmxnOXV0S0k4blVPTGtUaV9QNDRNSlNuLW5vY1ByNUt1NlY2c2hXUQ?oc=5",
+      "title": "Dam Week 2026: Seven dams, five days highlighting flood-risk management across the South Pacific region - DVIDS",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObVZoa0FVSjV5M1BwWnlOZTJDUVBLRy11RGw3b3Vjd2RQSnNCQzU2Ny0tcndXczZIWWxVeVRvWFU5d08tRDFMWkEtZmUzNl9hMmlTVGxUVEZ3elQxRXJWdWdScWhDM0thXzB2ZFA2cEVYNHJ3VUFFcGtmUzM1cGNaUnFhUFFoM3dZM3ltZWhrT2VPMXRjcjQzZ2pWU1djdURrNjcwdXRabjVoRmFOSnNkdGJzU3dGY1k4QUQ0MWhkRDVLMmZzSFR3ckdnVFplOHM?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-21T21:57:09+00:00",
-      "domain": "Sacramento Bee",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "UPDATE: Big Sur under a coastal flood warning from Wednesday to Saturday - Sacramento Bee",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FQVFWbzRaMUdnQmRSY1NZTlVtQ3JkWDhjSTBOZ1ZkcW5rOFRRRUJ0X2FIYXAxSjRBbmt5Mks5dTNPWmNucnpXSWpHcHlqeU1wMUJlRlJkS1Z3TjlzOVFsck1lRmdCRXVKV2c5YndfSQ?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-21T23:40:06+00:00",
-      "domain": "Sacramento Bee",
+      "seen": "2026-12-21T21:43:00+00:00",
+      "domain": "DVIDS",
       "language": "English",
       "sourcecountry": ""
     }
