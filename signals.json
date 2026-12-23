@@ -1,13 +1,23 @@
 {
-  "fetched_at": "2026-12-23T02:21:40.279175+00:00",
+  "fetched_at": "2026-12-23T10:01:20.650304+00:00",
   "source": "Google News RSS + LRT English",
   "query": "(war OR invasion OR ceasefire OR nuclear OR missile OR \"terror attack\" OR pandemic OR outbreak OR bioweapon OR genocide OR earthquake OR tsunami OR wildfire OR flood OR \"artificial intelligence\") when:1d",
   "source_status": {
     "google_news_items": 35,
-    "lrt_english_items": 9,
+    "lrt_english_items": 10,
     "errors": []
   },
   "items": [
+    {
+      "title": "Microsoft vulnerability affected Lithuanian Defence Ministry and military servers",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": null,
+      "domain": "LRT English",
+      "language": "English",
+      "sourcecountry": "LT"
+    },
     {
       "title": "Lithuania bans Russian, Belarusian citizens from buying property near strategic sites",
       "url": "https://www.lrt.lt/en/news-in-english/19/3152459/lithuania-bans-russian-belarusian-citizens-from-buying-property-near-strategic-sites",
@@ -59,14 +69,14 @@
       "sourcecountry": "LT"
     },
     {
-      "title": "Polish envoy urges Lithuania to buy more of Polish defence products",
-      "url": "https://www.lrt.lt/en/news-in-english/19/3151336/polish-envoy-urges-lithuania-to-buy-more-of-polish-defence-products",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": null,
-      "domain": "LRT English",
+      "title": "Department of War Completes Exercise to Bolster U.S. Government Preparedness to Attribute Nuclear Attacks - U.S. Department of War (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ1JOY1F5SkxUNXFXNVN2ZDN0eUFpNXNPSkJsSG5LU1hhLWRTWGVRZVYyOUN6MVJVTEtSVDdWZlg0Rml1cmFHYWtkNU5KOEJPQy1Vb3Q0OWNPZy1ETW5QQVRJU1pnWWtfVU5IaVhjZ3U5RmpzRFU4bUNfYndmM1ZmV05qMFlReFhycGRnOFVfbUNOZkVhYVlkUHJ1SkpLbWxrckJ6bTFWQzg4UmJPVEdHendnUlQ5Y2llazVQVjBaUlA3MkhKc1NlaUEtYUpQQzZWTng4cQ?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-22T17:47:56+00:00",
+      "domain": "U.S. Department of War (.gov)",
       "language": "English",
-      "sourcecountry": "LT"
+      "sourcecountry": ""
     },
     {
       "title": "Preliminary magnitude 3.8 earthquake strikes near San Ramon, California, USGS says - ABC7 Bay Area",
@@ -79,12 +89,42 @@
       "sourcecountry": ""
     },
     {
-      "title": "Department of War Completes Exercise to Bolster U.S. Government Preparedness to Attribute Nuclear Attacks - U.S. Department of War (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ1JOY1F5SkxUNXFXNVN2ZDN0eUFpNXNPSkJsSG5LU1hhLWRTWGVRZVYyOUN6MVJVTEtSVDdWZlg0Rml1cmFHYWtkNU5KOEJPQy1Vb3Q0OWNPZy1ETW5QQVRJU1pnWWtfVU5IaVhjZ3U5RmpzRFU4bUNfYndmM1ZmV05qMFlReFhycGRnOFVfbUNOZkVhYVlkUHJ1SkpLbWxrckJ6bTFWQzg4UmJPVEdHendnUlQ5Y2llazVQVjBaUlA3MkhKc1NlaUEtYUpQQzZWTng4cQ?oc=5",
+      "title": "The Costly Fleets of Retired Nuclear Submarines Clogging Up Docks - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeVFaQW1qSC1QdzhGUW1FeFJnU241ZVVlekZxWHFYU1NtQ2Nsc1ZoUzZXVk9DV2UxR2NmWTAydC1HaE9CQTJ1MVI0Z1JyRzlSazQzeVhfWF9tLXhCUTY2Z3V5a2l0TjdrdWlfT20ta0s4bHZOMG9YQkFnZ1ZLc1VFU3JrblFBdEYwOEhaVEhrSGxudklkb3JvR0ZsN0hYX2dvWXVWb3BmLTRNbHc?oc=5",
       "category": "NUCLEAR",
       "severity": 3,
-      "seen": "2026-12-22T17:47:56+00:00",
-      "domain": "U.S. Department of War (.gov)",
+      "seen": "2026-12-23T00:01:00+00:00",
+      "domain": "WSJ",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Kenya declares end of Ebola outbreak after 42-day countdown - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZTR2TWtnVjZSYl9LVWNleTNaSkxCaUVmWkExUmg0Q3NGSHlkb010eV9jN19CUGktckJwZndsYW1aNjVKM3JFdnhic3YzN3lQWGIyMkR5ZUkwaDBrcDVqUjdIVUpNUF9mWEttc0dqanBPT0ZEQ0xmb21fN2hidzQyRXhscjB1T1pQRWF4RGl6X2htdEVqV1BlY2ZFbG5BcGtzUG1DRVUxVkJDTEdLX0k5ZjdrMk5OWHdIQXRSYTRvc1B6QVVFUjFJ?oc=5",
+      "category": "PANDEMIC",
+      "severity": 2,
+      "seen": "2026-12-23T06:15:37+00:00",
+      "domain": "Reuters",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Russian Offensive Campaign Assessment, December 22, 2026 - Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMjZ1UlhxUy1JbUEyM2xOcXhCczZSTUJ4MzFUQWQ4OW1XcktSY2hQY00tam9fVGlEMURTRUYzVjVwV0hBTG5jMG1jSm5wc1hKWHRhZ1F1MlZpOXNqSUVKTGdidngtakd4dG52MzRUeEpOVjF6YklHTWlGbGtOUGppYjdzblpaRlBPRGx4amNrcUVMUExGR1pzaFl3RXh6SHF3enBMSVItNzFNa0Fa?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-23T02:42:48+00:00",
+      "domain": "Institute for the Study of War",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Heavy rain raises flood risk in Maine through Christmas Day - WMTW",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSGpPSXhDUllRS2ROS0hPakNCX0RFcGExX3pxdk5Zb3pRR0FGT1FObklXZTZTd01vVUlRTVIzcVV3bHZ2bHFUSGRFTWpaRlZFLWpvZjRhWC1ibE9Id0JMMm5aZ01LWkkxMHV2WHNHTGpFNFNRU0dQWDNKSXlnaFg4Z2pIajd6clRnUWliMkNqMFZPWmd5aTVFa0J0b212Zw?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-23T04:27:00+00:00",
+      "domain": "WMTW",
       "language": "English",
       "sourcecountry": ""
     },
@@ -109,72 +149,42 @@
       "sourcecountry": ""
     },
     {
-      "title": "Ukraine claims first successful FP-7 ballistic missile strike - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5",
+      "title": "Ukraine claims first successful use of its own ballistic missile - dw.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUks0akZDWkFlSW1ybmVVMUM5aHllLVZFTGVXQzJjRlYxb094UVk0djRJX1pxMU5rcjFZVzFEUVRTYzk4ZGhBdE16VnRtbjZmVXdCUWQ1ZWZ2THAzZnRTTndaZkJOMmYzUENuUFRjcXMzZGppV2JZYjdyR2dRNU5HaEFpS0ZmcjI5ODhEREtxRlA0d0lZRE4ybjNxOUktQdIBngFBVV95cUxNekJMRnpjT0FuZ1QyWVpMUmxuTGI1aEFZVnFWV0FiNGc4UUtqNjNadV9NR1huczVsYkRiTUE2MjBCTVY0Q3l0YlhJLW1CYnQ3RUpNQUY1SFRXeG5aMHpsWkZ1OUw0UWFKM09MbGdvdC1aLWFkSS1xNnAteXJ3dkZMOFlFX0NUQ3NPWnZZcXBBUkhnSF9UZUdUMHRaVUJuQQ?oc=5",
       "category": "NUCLEAR",
       "severity": 3,
-      "seen": "2026-12-23T01:07:10+00:00",
-      "domain": "Reuters",
+      "seen": "2026-12-23T04:33:19+00:00",
+      "domain": "dw.com",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Heavy rain raises flood risk in Maine through Christmas Day - WMTW",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSGpPSXhDUllRS2ROS0hPakNCX0RFcGExX3pxdk5Zb3pRR0FGT1FObklXZTZTd01vVUlRTVIzcVV3bHZ2bHFUSGRFTWpaRlZFLWpvZjRhWC1ibE9Id0JMMm5aZ01LWkkxMHV2WHNHTGpFNFNRU0dQWDNKSXlnaFg4Z2pIajd6clRnUWliMkNqMFZPWmd5aTVFa0J0b212Zw?oc=5",
+      "title": "Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZTZlVWFlUjYtT0pEU29QbnZzNGV2MWVWQnNzN2tNeWdSMUpqNWs0dExlZ20yZ3kza2R0X1MwcERQdHljWVp1d1A3amJ5by1mdVZVMkZ5Wi1IZ2JHSUpnU08yeG50bDZlVGhYVVZZZ2w2VXZ3TGRkUzZHQUFmRHdORXJUWF8xa0txemFiV2JRVm5jbUN1NXFmUzk5QXRBS1JUbGNqOHIySFYyR3ppeE1RX29XcjlMYUdyQ3pVcEwyMG9RMmE5dFdVVDdZc0piTDNCT0JiSG9GTVZSYmI3cFYtZVc2MFJkeFl6cDlz?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-23T04:59:00+00:00",
+      "domain": "The Guardian",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "UT San Antonio researcher builds self-powered, smart warning system to catch local floods - UT San Antonio Today",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNGhfRlpMZzJGNy1sQlNsWDY5Zmh1cmxNUC0wRzQ2dGpmZ3R0Y3Z5RGtmUkZjdUNfUlBPaFZtd0tILXUxRTdJbDdxNjVvV3Z5eGNXTjNTaGpURjhTbmd1dVIzWXpYS2lSZ0s0NkZNd0ZYZzdwT2t3LU9QWWtoNXJ3TVVMV05BblBoT0ZuV3g1SGViNWtON2xRU2NJdGhSWGszX1ZkVk8zMFc4NzFoamQtOG54NFBGWERkNTd4ZkN3?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-23T00:07:00+00:00",
-      "domain": "WMTW",
+      "seen": "2026-12-23T09:08:55+00:00",
+      "domain": "UT San Antonio Today",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Senate Armed Services Committee announces hearings focused on the war in Iran - NPR",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONGJ2bGxMa1c4LVhycWVoVFdxbmlkaVpnbW5zTG1rRTZSTElid3YySkJ6WE0tSWM3MTAwc0o0cm82VWtmUi1EdjV4cm96SmU5Y2Rwbmd0dWhuUkhFMHVoVElLanhGUWdaT181eVdFODNmUjVTYm1na0h4QmNjTW1JQWh2bUd1a29PQkdycmtvUmJ1dUdvdXd5eVY0VHh3d2FSUjJBZ3dPQ1BDSGFhUHdFbktSX3ZWUWE1ZXVzQWhaQQ?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-22T23:35:21+00:00",
-      "domain": "NPR",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Ukraine hit with strikes in Kyiv and Zaporizhzhia ahead of Christmas ceasefire - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORU4xZ1dRanFSQmRaV1h6cVlLWndEb25QMlZCRksyMGUzanlFNzVlMDNwbFhoSG92S3lwckI3bjNWODFVSFpVMWl1S3pLQnJhM0NmYUZuN0hwSHJoczg5RWF4RGUxcFNqMk56eThhLTdQd1hqdzFaYVlHekdyVXIxYnlpTWM3RHhKRGhJbWdtSHdYQnRaYVc5QXJjVTJ3SkpRTXpEdFRvSdIBrAFBVV95cUxPU1ZWbHJOVEliNFQ4c1ZMa1JqSks2WXJmLWJrWE8tSWt0cUI5MW9aNzliRDVRRDFYYnlvZURGUFhscVFramF2cUc5ZmI4bm95dWRNWV8wbXY2TThubGk4Q0hDYXJCbmhIVFBLNVJXdVpqRmZ3TlVVSzVfcExOR2dwWjliY3FGOWpLUFFpTWtNak43cFA2aWRQZXdGbjRCcGQ2Zlk4UkNaM1NLRTdV?oc=5",
+      "title": "Russian air strikes kill at least 10 in Ukraine on eve of Christmas ceasefire - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03QklpT2dhR2JGa3JHLUdjSEQxaFkzNVFJeHZCRE1QejUtUDhkSnZGejFDRFNSeGtNaDRVTTFkZFFweFQ1S2tHNW1XMU0xMEdleWdqVzBXZkNHSXM?oc=5",
       "category": "CEASEFIRE",
       "severity": 1,
-      "seen": "2026-12-23T00:45:50+00:00",
-      "domain": "ABC News - Breaking News, Latest News and Videos",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "What we know about Ukraine's new ballistic missile - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Rb0YtanhOSk41RnEzalZTUFNGYUJhR2ZPRkFKTnplckVSRnFiaHE3cjByV1E3QWQzRVRHOTZMbGVfM2pPbW5ic3A2QVlyS0s3MjJ0NTZxemw?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-22T20:04:03+00:00",
+      "seen": "2026-12-23T07:21:26+00:00",
       "domain": "BBC",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "BP, Flush With War-Driven Profits, Funds Last Deepwater Horizon Claims - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWEFqVTl1Yk5hMFZ0ZmJ5WklONGFuZm0tQ2t4ZHNIbEJ2TnZvT1Z2SGh2blc2WDBKZk40dGxFRFNYYkN1TUZ6WWRMY2pCRDlTeVdVd1VCeTFPUHRucFB1d2xpMlJtM29pMW5OZXhXQ0hvb1ZDTVBwUHJOVVNHRW9GY2V5clVQc0NPOWxWNE5FdEk4Ylh4TUV6UVVCSFI0VVJGQ3BQai1CbGhfNFozUnlTM2NzdWZuMUhY?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-23T01:00:00+00:00",
-      "domain": "WSJ",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "IASC Gender Reference Group Advocacy Brief: Drawing on the Locally Led Earthquake Response in Venezuela - ReliefWeb",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQT3MtQ2JlRTQ1UUlvUUh4eWM4RVlodXRNSU1MTms5RTVYa0VrdVltMEtjNkE1VTVKVFhnRGNnS1h6TE1TTW1xelZvYmhlaC1RYjdHNnJzMWNYT0ZXbHctQU1GY1FoM0xFekJuc0lJMEp5RzEwajJGTktUV04wdXM2X005TDVyeGRJYy1zck54MXBtTHk0WXhZaVdtLUQ2eWd4VTVBbDFROEpFeGxoN1M1OW9WRGtHNUY5LWJibHM1ZmRtMnM2REduR0x2VWdaamg2dnNCbFZyTWdTa2QwUktPdVZPS3Fndw?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-22T20:44:15+00:00",
-      "domain": "ReliefWeb",
       "language": "English",
       "sourcecountry": ""
     },
@@ -189,42 +199,12 @@
       "sourcecountry": ""
     },
     {
-      "title": "San Ramon rocked by 3.8 magnitude earthquake Tuesday afternoon - KRON4",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV2xMSzBRM25ZZGI2c0g4c2lYek5EdjM2QzhiYXV0My1Qb2taQzdXU0FlR0pMQzk4SGdnX09xVzRiSklXNUFDQU12TGJ0Y0ZrcGJ0SW1CMHF0UXdRYTVuanNNSk13WlFzd0xYS05SYnphcUYybklPZm14aHJuUndWZWs2MWpmRGhxajdWR2Q3d055WmFxcHJmbdIBngFBVV95cUxPb3VlSG5EMzJWci1XMWxaRTZWUURVYmNxc3dnQXM3UGxDbDR6bm5KYnhCR1pBSW41NDBxODluRzZiUVFSa2NMTFU1ZUw2aEh0anFFZ0U0WmZ4TjhxMy1QOU1PS3JtN1BuNjhza2xvSUxlaTByLTd6ZS1rSHo4VDdrUzYyNXNDN2tvTUNwTFlaT1F0Q2tYajhzQ2wtR2VNUQ?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-22T20:04:54+00:00",
-      "domain": "KRON4",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Ukraine claims first successful use of its own ballistic missile - dw.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUks0akZDWkFlSW1ybmVVMUM5aHllLVZFTGVXQzJjRlYxb094UVk0djRJX1pxMU5rcjFZVzFEUVRTYzk4ZGhBdE16VnRtbjZmVXdCUWQ1ZWZ2THAzZnRTTndaZkJOMmYzUENuUFRjcXMzZGppV2JZYjdyR2dRNU5HaEFpS0ZmcjI5ODhEREtxRlA0d0lZRE4ybjNxOUktQdIBngFBVV95cUxNekJMRnpjT0FuZ1QyWVpMUmxuTGI1aEFZVnFWV0FiNGc4UUtqNjNadV9NR1huczVsYkRiTUE2MjBCTVY0Q3l0YlhJLW1CYnQ3RUpNQUY1SFRXeG5aMHpsWkZ1OUw0UWFKM09MbGdvdC1aLWFkSS1xNnAteXJ3dkZMOFlFX0NUQ3NPWnZZcXBBUkhnSF9UZUdUMHRaVUJuQQ?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-22T20:45:00+00:00",
-      "domain": "dw.com",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "From nuclear war-gaming, ice hockey and recycling, Patrick Leahy adds lawmaking to his plate - Nebraska Examiner",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWU1BaHdJb1AwVW5aUzhlTGw2bmxOX2RtcF9DdEZPQWtNNkc5eFlOSmlILW1LVmZoU1pEY01wandDT2ZKY2JDVVZPWkxmbHlKVGp1OUhxTzZpV243NVBRdWxXdXlTbWw2SWZxMml6S2YzcXhxRlFidjdIWUcyaHBUN1ZPV0tTV2tFOUtDdU9kMDBYSjJOOEtGVnhzSUlRREJiUEVCcHZaWmNOdDBiVkp2OWg1LUM1NUxjcFV3VWtHcXB3Y1BxTmNLTzRvOA?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-22T22:23:48+00:00",
-      "domain": "Nebraska Examiner",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "DOE proposes removing, replacing ALARA - American Nuclear Society -- ANS",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWDhqWm8zNDEtVEdRTU9YRFdoS0lSeFJuY1g5ekRjRHFBbE9aVHpQTzZPcDdXTkJhQjNzNnJGZWFZRlBjMWhsdzI5bUNEM19zWmdGNndHMkRXTTlUSVBvMDdSZVhFQTdVTS0tM2E1ZVJBckprS2VZX3pqZXVxZ0lTekRR?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-22T21:52:22+00:00",
-      "domain": "American Nuclear Society -- ANS",
+      "title": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5",
+      "category": "CEASEFIRE",
+      "severity": 1,
+      "seen": "2026-12-23T07:39:44+00:00",
+      "domain": "Reuters",
       "language": "English",
       "sourcecountry": ""
     },
@@ -239,22 +219,102 @@
       "sourcecountry": ""
     },
     {
+      "title": "Ukraine claims first successful FP-7 ballistic missile strike - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-23T01:07:10+00:00",
+      "domain": "Reuters",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "New US chip bill threatens to widen tech war pain to suppliers, allies - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMF9WcmZSZkQySklDY1dnUVBuUWVuVGZ2NmExSFVLWkMtVU5JeURiRU1UeW5YUElpVzh1dkRpZzJ2Y3EyYnZlUU0yYTZfODNrZUxvbTYzQnNjbWNGWkwtWXdQWFFLZXhHTEw4X1M5X005RC13TVFCOTBsdm5JQmV6YzRoUEJjOVJGNERxZ3I0dWQxVms0YlU4ZHFDbFJOQVA0ZjlHaDE2b2trTl9CRmYwMA?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-23T00:48:21+00:00",
+      "domain": "Reuters",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcXpsMVctUmc1Y1JEVlJZUEJsdHR2VXc1a2NkdUI2WFJnRThCTF9WOWthOEs3RFZtRFJlZ2R6MDA1QW9QTklsYlFUVmhQRElWYmZVc1E5MVBubUJyMXNOTlMzQ1dSSjFHRW5hd1hmdHcxcGhNbVBKa2FUNzVaRnF0aWRJaFpEaXhPZHFfOVV5QjREQk5ORFJsZkhBdU9pY1hxbkU0TWkxcW01Y1B1VlpxQw?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-23T07:15:50+00:00",
+      "domain": "Reuters",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-23T08:43:31+00:00",
+      "domain": "Reuters",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "BP, Flush With War-Driven Profits, Funds Last Deepwater Horizon Claims - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWEFqVTl1Yk5hMFZ0ZmJ5WklONGFuZm0tQ2t4ZHNIbEJ2TnZvT1Z2SGh2blc2WDBKZk40dGxFRFNYYkN1TUZ6WWRMY2pCRDlTeVdVd1VCeTFPUHRucFB1d2xpMlJtM29pMW5OZXhXQ0hvb1ZDTVBwUHJOVVNHRW9GY2V5clVQc0NPOWxWNE5FdEk4Ylh4TUV6UVVCSFI0VVJGQ3BQai1CbGhfNFozUnlTM2NzdWZuMUhY?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-23T01:00:00+00:00",
+      "domain": "WSJ",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Texas approves Amazon-Vistra nuclear co-location deal - Utility Dive",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbS1Ib292NzVhUHhJZmE2VFNuajFzVjdKN1lITWtaaUhfUFVEQV81TmJTSUF2aFVxQjR3UFRFZEVfWk14eUNpRklLcXNSV2JmbWlqNnZPazRVYUo1LUJWa0RSZERTWnhobGxjNnM3R01KNHREUk5fb0VfaFBveUpsVnlkMzFab3hiUDVsV0s1TmEtYjZfc3RhWjhn?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-22T16:20:26+00:00",
+      "domain": "Utility Dive",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "What we know about Ukraine's new ballistic missile - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Rb0YtanhOSk41RnEzalZTUFNGYUJhR2ZPRkFKTnplckVSRnFiaHE3cjByV1E3QWQzRVRHOTZMbGVfM2pPbW5ic3A2QVlyS0s3MjJ0NTZxemw?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-22T20:04:03+00:00",
+      "domain": "BBC",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "San Ramon jolted by magnitude 3.8 earthquake hours after earlier quake - SFGATE",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80OHJVWnBNZXFfZVk1bXl6bWVOOEE3eE1jZVVHblFVUFlnZjhFZU5RcFlEdjUtNHF3aWkzSjBWcjdpRWRFbUZiQjJheDFwcjlvVjhLdzNvM09DY3hHUkh6MFh4d2JWUUIzSW9mY2FjNzNrcXlmdVFCNVN1SDE?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-23T02:11:20+00:00",
+      "domain": "SFGATE",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears - UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBwbFdBM1JkS1BKREFpR1g0TTVXVmIzbE1CUUl3MlJtX3YtaVhCOXpXdUYxVkdyV0dZUDZMLU5LQWpvaGxHWmNFbWh5ZUVkRlRQQWQ5MmVSQQ?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-22T17:08:38+00:00",
+      "domain": "UN News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
       "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027 - NPR",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUndYQ1JtTFdTUGRWUTNjUE05SWhQYjdyQW9mT3R4RHJRZ3BMb3c2Z0ItM2FVRmkxTFdGUFhneGxScUNWS0hPZVBhVUNmZmJRamlrZFVfczh2RHdNaFcycEI5NG1wMlJhZy1vLU9RMXhUQkJSNFRmT3RCRHktN01jVE56ZDZ6cmZKV2xNTkZuWVNYQWczMG5aVXA5b25pek8waWI2WlhteEFvbGFQeXYzN0VkdnhvbjdXMnlRaA?oc=5",
       "category": "NUCLEAR",
       "severity": 3,
       "seen": "2026-12-22T13:13:23+00:00",
       "domain": "NPR",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster' - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fUHZUT1ZTNTJfTU81MVk2b2gzRGNrMFlCME01WUJXal85ODFkMmJqM3VFdXYwRlp5WThvM2FhNFZUMUx4WEVLcDNOOGZXQXVmdGkwQ2ZKU1VlZzQ?oc=5",
-      "category": "WAR",
-      "severity": 3,
-      "seen": "2026-12-22T14:06:08+00:00",
-      "domain": "BBC",
       "language": "English",
       "sourcecountry": ""
     },
@@ -269,82 +329,32 @@
       "sourcecountry": ""
     },
     {
-      "title": "San Ramon jolted by 3.7 earthquake hours after earlier quake - SFGATE",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80OHJVWnBNZXFfZVk1bXl6bWVOOEE3eE1jZVVHblFVUFlnZjhFZU5RcFlEdjUtNHF3aWkzSjBWcjdpRWRFbUZiQjJheDFwcjlvVjhLdzNvM09DY3hHUkh6MFh4d2JWUUIzSW9mY2FjNzNrcXlmdVFCNVN1SDE?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-22T23:45:18+00:00",
-      "domain": "SFGATE",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Study: Raising flood insurance subsidies for homeowners would save the government money - Phys.org",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1Z3RmU3NJZ1RKNWdDS09YZTVnUnlxNkNmU2JqM0VWaXF1c0V3R3RWSXo1NnNBWVZpWDNEbmVmdjh3REgybTZrdG0zQ1NwQVRNWnpHUXJsTjctUmpyTEpvLU9zUE5Gb281M1UzUE5R?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-22T22:40:03+00:00",
-      "domain": "Phys.org",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Researchers propose new route to key nuclear parameters behind thorium-229 optical clocks - Phys.org",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EM21Od0lTV29HRGpveE9HemoweTlNSDdyUlQ0UUJiS2p2bmVpT2huZnctNU96YXZxdmNKN2FpNTRlNDNHellBdVVYR1JRa2RWWEpfTWx4RkFYODB6OE5hNWR3czU4NzkwQWg4VHZRWW4wX1FMWmVtYWhCZw?oc=5",
+      "title": "Royal Navy nuclear sub is first to be dismantled at Scottish yard - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iaDYyUnhvMUZZbmJ4YmdzalVsaDI2eTBIeU1IbGZsSVFWa1RoMWpvanZJX1VnaHR2clVKbUpWYzl1dmlBN0d1T19rUDRxVEtscWZjNXVhLTh1dm8?oc=5",
       "category": "NUCLEAR",
       "severity": 3,
-      "seen": "2026-12-22T23:40:01+00:00",
-      "domain": "Phys.org",
+      "seen": "2026-12-23T06:18:51+00:00",
+      "domain": "BBC",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Ukraine strikes Russia with domestically produced ballistic missile for the first time, Zelenskyy says - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbzVxQldtUXZIaFFQX3hINFJTRWxmd3lOa2xtZl9xNXh3UDlDYTVPbDFnOFhjWWF1R2dYellVYVdNdjJodmhVQVdub1d5emhCSG1DcGNfSG53Z1ptdUhjSXhZNWIwTEU5RXdpbzlKLUxtYzE1VEp5TUF0VXlROGM5dzhOaWdMNm9jTFlSRk1LdjZValRuMlhrQTZWUHVYTlRkSlZxcg?oc=5",
+      "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster' - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fUHZUT1ZTNTJfTU81MVk2b2gzRGNrMFlCME01WUJXal85ODFkMmJqM3VFdXYwRlp5WThvM2FhNFZUMUx4WEVLcDNOOGZXQXVmdGkwQ2ZKU1VlZzQ?oc=5",
+      "category": "WAR",
+      "severity": 3,
+      "seen": "2026-12-22T14:06:08+00:00",
+      "domain": "BBC",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Plant uprates expected to add 1,049 MW to US grid - World Nuclear News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTmw5WmZvZTluZmk1ZG5LOUlZTGlnMjJqd09iMVV3cjNnMzBiRkVjZ1Y3dHJpRmZMb21KSk1pSU5JSE1wNTR6emo2U2lpdUwxdWtYemlfTnR4S2lYSGVsOVhTeW5kRU5ITzVzVzZkUDFTazhkREVpM0xEQ3FGeC1qOWNqNWdvel9oZWctYXhZMHZoM3Bvak9j?oc=5",
       "category": "NUCLEAR",
       "severity": 3,
-      "seen": "2026-12-22T17:59:16+00:00",
-      "domain": "CBS News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Earthquake swarm strikes near San Ramon - NBC Bay Area",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU05qMWtCLUNPQUR3cE1Obl9MZk54ZUppbGJiZWc0MDR6T0JOdExNNFFoY1E2c0pxU0NjMjJwbFhwVG54MGJHdElmRmF1WTNFYnM0VHNteVhDMWVhTFIyd3ZmWUpmRnF4MG5XNFk4ZllBV3ZEaDFpalJYQU1aQjdwbmJTVzFodGlFa0pySEVGdWJRSU8yeXZBY9IBoAFBVV95cUxQb1ZjOHZTMWIzZVExYUFJNHdjN2x2MGhkQjFPcEZBQS1YQU5hVkpXNzdWb0hPT280XzBmcVZsSmFkMFVDXzlsbTdBNHllTGdLWjA4bUpabkZEeEtPM3hlVFdQd0pWTlA5VDBQaVUtTU5xd0JDRmZicUxyMC1ZREhHNDhSaHl1ZTFzNzU4X1NMZVN1Rlc3aFZsSGFkWTBSSlp6?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-22T20:06:08+00:00",
-      "domain": "NBC Bay Area",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Preliminary magnitude 3.7 earthquake hits near San Ramon - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ09iYjJuVVhCb1NMcnB2VFNuYzU5Q3Jza3hmMktKWTA5TmRRWnl6dlNRajNQZHJzV0RDSjVtN0h5QTYxYXpUemxmRWJFdlluNFhGeThybmZDVmhvQ2hjM0ZiUFczQlpxa1NCeEZ2WEVQV1NiZlpJLWJIdXBWNnVYQlkza3VXaDJk?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-22T23:32:26+00:00",
-      "domain": "CBS News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Iran undergoes another shutdown amid energy woes, flu outbreak - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS3VFMVREREVsWUdvUUhHSzlnOHJ4QWY5T0lmTGxybHMtUktmbkJNSE4yYmpYdWI0cFAtRlduWmIyLUFHajdEbkNTQTdVNXU3NGZDbUxHa2Zzd1lWWHRjNE5VUERWckItNHN0SWhUbzdPTk54VzN0V3BLbVJCbkhycmpZVVc4Q19ubzE1aXRla0xVN2FxRFdoanU3bWF1VmI0Z21ha01n0gGrAUFVX3lxTE0zc2ZMT2VBMnA2MzdQYV9pUm1uc0ZCcER6QW1WTEk1VjZOelVxU3R4b01ZUHpyLWN2Yzh5LWlBdVJkZmJZdkc3cGRMUzc5cW9ZYmVQdHkyZVhoZEQtRFViV1FKM1pJTGU4VUZHbFZ0WVJra0E5RU1LUWNsdHNEeEdydVEyZGl5MFhERm9nMHI2SkFhZ19CUEhra1BGeHh3Z1RIYUlkWno3Zy1JVQ?oc=5",
-      "category": "PANDEMIC",
-      "severity": 2,
-      "seen": "2026-12-22T13:49:43+00:00",
-      "domain": "Al Jazeera",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Sentinel missile project’s new price tag reaches at least $155 billion - Montana Free Press",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wMFZRcjVDY2pYMDBRNTNMcUJ0cGYzZjFlRENIVGVZa2pzcjlpeHlxQ24tZ0JEU1ZDVHZoSUN1ZFJuWFltRjhYQXRIOU50cEtoUUR2OEJQNTFkWTlXazB0Z2ZPbmoxeWsyblhud1NobGVJUjFMNFI2VFBTVE5JZw?oc=5",
-      "category": "CONFLICT",
-      "severity": 1,
-      "seen": "2026-12-22T19:40:40+00:00",
-      "domain": "Montana Free Press",
+      "seen": "2026-12-23T09:29:42+00:00",
+      "domain": "World Nuclear News",
       "language": "English",
       "sourcecountry": ""
     },
@@ -359,52 +369,42 @@
       "sourcecountry": ""
     },
     {
-      "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EbTlGejk5RTZKTFBnZndvMWRxRDZXZ1dmaUFwVnhZOFhkZlRSZVNRVTZBLTJneS1NVG5TU29oWFhJa09RcEdfWUtBTUdaaXBmdGstUk10aDZzZ0pwdnZoY1NpdzZmMDZ1SWdWUmFnNXF0QV9rU0ZZeklrcw?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-22T18:31:08+00:00",
-      "domain": "The New York Times",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Top Senate Democrat summons Hegseth to testify about Iran war on Jan. 12 - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdnhuWTBsdWNIZDc3OGIyaHNLVDZpcjZzSkx2aEdfbGRSS19ibjYwMGNLYlRSNmxsUUUwMnAzR0hCQlh4T1k2NjJWNHdxVFlCNXNuWmpEOEx1VnlSRGlmanpRdThlZjBTS3hnbUo3clJDbmw1ZUNJR19qaHNvZWlWZA?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-22T16:32:00+00:00",
+      "title": "Ukraine strikes Russia with domestically produced ballistic missile for the first time, Zelenskyy says - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbzVxQldtUXZIaFFQX3hINFJTRWxmd3lOa2xtZl9xNXh3UDlDYTVPbDFnOFhjWWF1R2dYellVYVdNdjJodmhVQVdub1d5emhCSG1DcGNfSG53Z1ptdUhjSXhZNWIwTEU5RXdpbzlKLUxtYzE1VEp5TUF0VXlROGM5dzhOaWdMNm9jTFlSRk1LdjZValRuMlhrQTZWUHVYTlRkSlZxcg?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-22T17:59:16+00:00",
       "domain": "CBS News",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Houston could owe $21M for blocking flood-prone apartments from rebuilding - Houston Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRVcteTdUQUFwNk01MFdnLXFXelRJOGU3Q2xkUUxXVHZOdFU4LW1OLVFONTBLLTVud2FmdkRiWFN2SHUzeUMxWTFWb3lJWXhaaGc3QjFzOWRqOWNTQVhuR092Y1dMUzZKOGxleDhaQnoxLVNvVkEwWXlJaWd4RGlpZC1HU0JrMEhGbTJjSXlGek9lSXk3aHI3aFp3QVU4SWFNRWExUU5YQzlNQXMxTjBTVWpBekprRXc?oc=5",
-      "category": "DISASTER",
+      "title": "New Israel PM warns Iran after Trump says no war plans - Al-Monitor",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeG1hMVhObU1VVWQ1cy16VGlJVE5hUWpQYlJySFE5c1o5RklkbEhEYjJsU0xsVmpwX0ZqVlFXQjRRLTdMcl84dWNwaGhXNDRqNFhLWmFBZUNmLUZReVV6ZGhzX19ZQmJfTWRPeXpWWWdVdkVXUV9kSEc5ekFEUUNVVVk1OTVKZmF2TmNJalRYYXB4dXJrSUEyRXlnOEZMbFA3?oc=5",
+      "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-22T21:46:38+00:00",
-      "domain": "Houston Chronicle",
+      "seen": "2026-12-23T08:45:50+00:00",
+      "domain": "Al-Monitor",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says - POLITICO.eu",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcVcxUmhjb0JkMUFQNXIzdm5KLThjNkdSZmEtYjIwZXJveEdtRlZoRXpVSTgwTnZFbkk3cGFYX3VsWG83WVh3NnBRa0ZDTUxrM0NPeWhoZjFBc09DU0xMNldodlJYOWliQU1mZklJSm5BS1NYbFp0Qm1tREd4QVNvNHVDVk1IOGI3bmZYV1NtaW1sWWlmTTM1TnF0dFJod2NGXzRDNGZyR3FSMzFtRFBqOXhEOA?oc=5",
+      "title": "Dutch state acquires majority stake in EPZ - World Nuclear News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeXZvN2pSV0ZFckxRaWtiVkFVUEpQeTVoNHNURWpBakNhTkttVTk4b3lqSnJnZFlmTnM1WGtDNjhHcF9hV0pzZk9seU5zN1pncm9ZR2ZIQlJqNUMzek5LRFF1YkN5dTAyRG5hZVV2X29NWUttS0RZZDdVRlM3RmxGNy01SGpZLW1tTHFHeXN0NA?oc=5",
       "category": "NUCLEAR",
       "severity": 3,
-      "seen": "2026-12-22T12:52:00+00:00",
-      "domain": "POLITICO.eu",
+      "seen": "2026-12-23T09:29:40+00:00",
+      "domain": "World Nuclear News",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Larger Earthquake Rattles East Bay After Morning Quake Swarm - Patch",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa0dIN3ZCZmIxM3pjVC1wZjNqWUUzUDRIZkFPajRTRWE2bWhoczNvWWQyeUlCY3ZYbmstdHdTdHpXT2lMV0FMRkNETzd4OFNvYnlvdlV5MFFTRk9SNFdVZXBxd3Voem9VdlJqLXd1bjhoX2I0ZG5vVXRiTkwzVE9mcjRmV1hvRjFPWGxUT2Nvak5RT1psSVlpM2dxaGVKcVHSAbABQVVfeXFMUE92Z2V5SHU2UlBJODZUTVl1WXpzZlIzNW9pRjB3dVdlbV9BTFlWUVphaTZLaldOWXM5d0VwU2Z6TVNRMmJFRE1IQ2FpeE9oR1VpQ19SMHcwRUVhRW5lYUN6UjRfTWVwejZ3ZllZNjhWY25GR1BlVG9uSDBXRGtLUUFIUktxNnNkS1FtQm9ObGJObjFnLTVYNWt6X20tc1pBdlNrd3djNHhJZS1zMzdiNkU?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-22T23:45:38+00:00",
-      "domain": "Patch",
+      "title": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3Q2U4TVpPcmZ6LUxOcHZSVWpuLXV2d21MNkdxdDlFVkkyeXNvb3BSZEdncmpYNXZhS0lhekUxdVZoeWNLUGEwbEVYUVJ4SGlrRl9xUTR1eXE3TTJtVWRkaHExT01FSE9YSnpkSmtqOXNwQ2JrOGwyQ9IBfkFVX3lxTE0zRVJ0N3RnTS10SEEwNUpWUHJrbm5VdURBVVV0azIyeXRpWC1RUTM1QmdORE9KalBkWHJCVzhrRlVZeFhnUE1ydnlIRjBnR3hjZmVna05tX3lGdndjQmQwNl9xTnRrLW91TnVsTXFNVUJ1eklVR3VSTHlPa0thZw?oc=5",
+      "category": "CEASEFIRE",
+      "severity": 1,
+      "seen": "2026-12-23T09:36:08+00:00",
+      "domain": "CNBC",
       "language": "English",
       "sourcecountry": ""
     }
