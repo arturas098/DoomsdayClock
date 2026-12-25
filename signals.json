@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T22:56:01.449791+00:00",
+  "fetched_at": "2026-12-25T03:08:03.309976+00:00",
   "source": "Google News RSS + LRT English",
   "query": "(war OR invasion OR ceasefire OR nuclear OR missile OR \"terror attack\" OR pandemic OR outbreak OR bioweapon OR genocide OR earthquake OR tsunami OR wildfire OR flood OR \"artificial intelligence\") when:1d",
   "source_status": {
@@ -69,6 +69,16 @@
       "sourcecountry": "LT"
     },
     {
+      "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands - PBS",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMmdPSXBpWjAwQ3lYeEhpMzRITzA0WnhmNS1JUGgtUTZOeHNOM25IeklVN3pVMGJWUmk3TGhYUFpDVnF2MEJObHlhbHVkSVRZWW90YmFGUVhmZUptVDFlYlJHZF9KNWVoeHA5RVcyYS1vN2dOVG1iLURXUmxXaFJFMEtsOUtRMDhSRW80YnRleGR5TDVZa01iVlUtWDdFbEJRWGcw?oc=5",
+      "category": "CEASEFIRE",
+      "severity": 1,
+      "seen": "2026-12-24T23:50:41+00:00",
+      "domain": "PBS",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
       "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire - NPR",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLUNZTG5UeVFMNFZIa1ZqN25lOFJDZ01KRUVBN3ZpS0c3VGpDYk5TemhZZTBubWpWWVlXV3dJSEU2RXhMLU54SVBjS05kdGd1SDVETzFPWW9zRFNIVUViRlhfNnp0SVpBaW1lVVJiYXdGNmdIU2ZsclM5cnpxVmdUR295QXNXbi10Z2E5SW9UWXU5TEJwUWstbjVsMjRVc3l1SXpHdjZPcFhRR1p1eXVyV1ZucS0?oc=5",
       "category": "CEASEFIRE",
@@ -79,12 +89,22 @@
       "sourcecountry": ""
     },
     {
-      "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-23T12:58:00+00:00",
-      "domain": "WSJ",
+      "title": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2JvQ3NfelBfT1pfSDJsdVRTNnZYM05ZRTNpUk9FMnlKRkxuZGRfX3NneXF3Z1JXVThnNWRyUEhVQ2VlSmtRdGY4ZC11eWlCM252ZVRhSjd5WDZJSnJBSUMxQ2hTeHZTMmo1QTcycXNOeDczeWwwUGRkVmlucDZrRjNMOWR5bEwxNTdwd05zUW5SLU5TbzZOT0pETGZzTldUNnhaRXhSOVktLTBvb1d1RHhmX3d0dw?oc=5",
+      "category": "CEASEFIRE",
+      "severity": 1,
+      "seen": "2026-12-25T01:35:00+00:00",
+      "domain": "NBC News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Pope Leo speaks with Zelensky and expresses hope for a lasting ceasefire - Vatican News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM3lIWkstdElXOTFGUEtxdEtDXzJVZlJINmRYWlYxbkpJZ0xESjk1RDRzTmtJaTNsZjBOZWtyZnp0WHg1N0lYdWRSb19vN3BlYjlnM1pkaF9Md1ZtV1pVdHBZWmg1VDd2S2NyWjB2bWRTV1JHR0JCdVJOME5pbDMtUEpQMFhXNERWYzlCcW41bzRIemhla1h4bWZ0YzhBamRWRUdDQ0RHcHpwQmhmTlczQUVzYUo3dw?oc=5",
+      "category": "CEASEFIRE",
+      "severity": 1,
+      "seen": "2026-12-25T00:49:23+00:00",
+      "domain": "Vatican News",
       "language": "English",
       "sourcecountry": ""
     },
@@ -99,32 +119,72 @@
       "sourcecountry": ""
     },
     {
-      "title": "Pope Leo speaks with Zelensky and expresses hope for a lasting ceasefire - Vatican News",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM3lIWkstdElXOTFGUEtxdEtDXzJVZlJINmRYWlYxbkpJZ0xESjk1RDRzTmtJaTNsZjBOZWtyZnp0WHg1N0lYdWRSb19vN3BlYjlnM1pkaF9Md1ZtV1pVdHBZWmg1VDd2S2NyWjB2bWRTV1JHR0JCdVJOME5pbDMtUEpQMFhXNERWYzlCcW41bzRIemhla1h4bWZ0YzhBamRWRUdDQ0RHcHpwQmhmTlczQUVzYUo3dw?oc=5",
-      "category": "CEASEFIRE",
-      "severity": 1,
-      "seen": "2026-12-24T21:48:24+00:00",
-      "domain": "Vatican News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "House Financial Services Committee Examines the Future of Financial Services: Innovation, Artificial Intelligence, Payments, and Consumer Protection - Consumer Finance Monitor",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPcFRRSWRxSkN3eDhZZnNQUGo0RmpfbUtNQmU3SC1ZZkM1UDhtZmJhd0g1ekROZHJnNUpyeDg4V2ZWeEFna0x6V0lCU1JNOEFDODZHRGFPak56ckdtQ0kwUjM0YXZESlZ6cjdidUhkLVRZc1FrZ01oQ0FRWlhFSzZCSzZocTByX2VHNDAwRGVVcXZjeVFZazB6aVZlcUgzeV82TWtrT0NFTnNHVGg1XzdZZ0VraWo2NWNFcjh0bmc0VktBVlozWXZYOHJCOXRZdlBwSklCRXp6d04xQ2tiTHhtTmI3eDhuODQ2VXIwQjdzVUF3YWsxNzNqYlRCLVRzaE1XQ0w4UjFxRlZqRnBFSEk2bHlJRzNxZ2tBbGNuUzc3N3Q?oc=5",
-      "category": "AI",
+      "title": "Multiple Flash Flood Warnings Issued Across Western Maine - WMTW",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQakpZVm1CT3ZHQXJDSWhraTNMN1djUF9hbm9MRWFWZmNFY1lnSHNRa1RvSlRGeS1fZmVBNGNOb3FqNnRVcDhMYW1oQXh5eXBjT0RfSElqUi1WUWhFNGdoRkhWX3EzTGk1ZThnSlA4RlU4MTRMN244SGEyUWlmWUVKZ2Fpb21LUmhld3RxdklwVDg5X3lHRGx0VUkzcw?oc=5",
+      "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-24T19:14:46+00:00",
-      "domain": "Consumer Finance Monitor",
+      "seen": "2026-12-25T00:38:00+00:00",
+      "domain": "WMTW",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "The Department Announces ORA Director to Fortify Warfighter Readiness - U.S. Department of War (.gov)",
+      "title": "The Department Announces ORA Director to Fortify Warfighter Readiness > U.S. Department of War > Release - U.S. Department of War (.gov)",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcFR2aGJhRERMSzk4VjFTQ0NRNTVIQ1p0dFNsb2NHNXBzdmp3RVJtaE8tcFl6ZFRUVU9JZmFXdnMwT0ktZ1RabjFYenBnS1M2WjBZNUJILXdjTGE5X2xnRVZQN0tKRmQteGw3emhYLUFKdnItcXo0MmQ3aHZ4cUxjcXlIamlkNEFFaGE2bUFrVlVoT3JOajVuLXgtWGNBXzRjVU1VWktFUmZiTXBsNXdTZnJicTh5RlllYUx5SGhsaEJLcFNxQXdr?oc=5",
       "category": "CONFLICT",
       "severity": 2,
       "seen": "2026-12-24T17:14:15+00:00",
       "domain": "U.S. Department of War (.gov)",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Christmas Eve storm bring flight chaos and flood warnings to US - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wcm5uUFpBb2dMbXZGa2dxTEt4UW9tT0oyZ280Tms3TEhsbUpOemxrZmxpSS1PVkUxVEtqNHhpaERvLXBLVmRsckUwbGFmM3REQkYyTjB4ZU9vX1U?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-25T01:21:15+00:00",
+      "domain": "BBC",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Xb2M3MTlzZjZoNFc5QlFXTkhpcDIxTFBQc050QnBtQkQwczJnM2daRUZGQzFfcl80RmZGYy1qLXRXeUF0Y1hmejlfemVQVk5uNldZclZscUpiQ1hSX1FsdXB1MG4?oc=5",
+      "category": "PANDEMIC",
+      "severity": 2,
+      "seen": "2026-12-21T08:00:00+00:00",
+      "domain": "Centers for Disease Control and Prevention | CDC (.gov)",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "‘MAGA has seen enough war’: Conservatives warn Vance could face political blowback over Cuba - Politico",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzaWRMdUdKODJTR21vdzBPeVM3UHlfbXMxblRlVFFIdEpDeHJNaTViZlpWY0Y3dWpfakxOaDN1NE1Galk1ckxtUnF3a1djWFhVcHBrLVY0R1ZEb09qY29HaFRaSXY4S1VybzFRNXpMak1TekkwTFIyMGx6Q1NQbGs?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-24T18:39:00+00:00",
+      "domain": "Politico",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Flash flood warnings, evacuations reported across NH due to heavy rain - WMUR",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcW5PLVEwa1dVSmk2YXN2V1N0LXJOTnlmSzJDX25vWWVNb045amZvQjFQdjlsU3VsX3Z5anktVnQySDZOSWYtU0ZyaHNSUWoxcGcyYjQtTVdBVjNLa3JHZlhVVlowUGFWXzJtRWYzRTh6WHJDTHhwWXVreWFRMmNUcXFjSGdpbjhJd3RnYXlzWHM5NEloLWRtSV91N0dXVWVZdTVid0cxb25Xa1k?oc=5",
+      "category": "DISASTER",
+      "severity": 3,
+      "seen": "2026-12-25T02:41:00+00:00",
+      "domain": "WMUR",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+      "category": "CEASEFIRE",
+      "severity": 1,
+      "seen": "2026-12-24T23:57:18+00:00",
+      "domain": "Reuters",
       "language": "English",
       "sourcecountry": ""
     },
@@ -149,102 +209,12 @@
       "sourcecountry": ""
     },
     {
-      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLVgyRW5PbHNMeVlGWjZOVFB6NzBib1dVNC1fQVhreWZoeklGalBCX1lSem1QQS1JVTlEdEVsQkNOZ004d1NLelFGdGhnNUNyV3NVTUdjaDNmSmRlQnVGYW11c0o1Ul9LUklPXzVsRE9HZ0RkUkg3ZlJTZHl0RHBGRnRrNkZJMjB0QUhMcTYzWElnVElxQVVZbEIyRFNVaUgzSFRScWw4eDIwSDRoVW9QWjNmX3VRMkU?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-24T10:03:38+00:00",
-      "domain": "The New York Times",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Xb2M3MTlzZjZoNFc5QlFXTkhpcDIxTFBQc050QnBtQkQwczJnM2daRUZGQzFfcl80RmZGYy1qLXRXeUF0Y1hmejlfemVQVk5uNldZclZscUpiQ1hSX1FsdXB1MG4?oc=5",
-      "category": "PANDEMIC",
-      "severity": 2,
-      "seen": "2026-12-21T08:00:00+00:00",
-      "domain": "Centers for Disease Control and Prevention | CDC (.gov)",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Did you feel it? 3.0 magnitude earthquake hits southern Ohio - WLWT",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oNVNxbnJuMGluNGtBWm1CQ2FKVnpYVFZvYTJuSzRUTkIzTjFMWDFmSFkyU2xXYTBkcEFvWF95VTFPX05pMHMtY3ZHT1Z1VzUyTUZXVTAxclhIMVRjSjFyWmdoeUc0NXd1OE1GWHd0U2FzeWQzcklIOThwalZWZVU?oc=5",
+      "title": "Flash flood warning issued for parts of Massachusetts - Boston 25 News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc1k0VEdFQURKYVl3Q2gtQVg2Y3BERGZnN2FXc3pYbmlzeW5WN3oxVXlQTUxYS2dRWkNyTXVTeHl1MGlXM0tFdjU1T0xFYy03NmZiZ1lVMVZ4TENBMms1Z2IyYVIwZU9IN0JPSjFGdk9wLVRoQlI4dkl5STBVVXBheEZzZ3VNdUFqR2VmQ09veWE5THdNcEhFSWotNzN3RUJnTjl4akM5V0JWc09UZEJOYmU2VjbSAcgBQVVfeXFMT1BGYzByaURFWHB2MzgwOXRyeUVIbkRIbnBKQ0Y5QTF6Mml4bnpzN2U4eDhnM29lUXVLMkpKSk1GZW84OXlIb0NqWXBBNV9vUGVYc0V1Um4wOUJyNHBLTjBMdDB0VzFwTUVBZXl6VmNWZzY2Wm04RjRDeGhXek1KZXZOcUF3dkNheFNFU2duZ0NySjhUWEJ4UTZISGJ4WDFWVE9MNWQ3M0ZPV1VWNHExdnNSOXhQc2ZhRnViNFNDWFVFMFJiUGNENm8?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-24T13:51:00+00:00",
-      "domain": "WLWT",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Ukraine, Russia both allege Christmas ceasefire violations as truce begins - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbmJRR1FicFRaZU5KNUR1eV92UGRHNnNZX1A4Qjgtc2FrLTIzRXRaanV2Q29NMEYtOFoxaWRYVmlTcmdoR0pUdHRUNTExUGV5T3p1YkRNNUF1clBFQkhaSjhBZjExcWJBeHhnN2NzdUFsbnEyNHBZTFRfMEFUd1ZmamtFdmhVVThSbGVZVXg1Y2MyWEEtblFZNm42dmZJT0YxaDRPc3d3N3pfYkE4M01kXzY0RWNyZTlYYlHSAb8BQVVfeXFMTi1Rd2l6SEJnOFFwR2VpVkdpR1ZQc01JbVBGOVNjNk9Ca2IwRkZ1QU03eGhfdTcyTV9EbF9fRWxEbTBTNWJ1ZUkyOXo0SUg4cEpkdWlDOXFhVmFMeDV2ak5aemxLeDE0M19Dd1dYZkUxaVJSY1V2RmFJVnBOb0RVVW5OeHpHYWE5eWQ1QWtwSDFSb2FQVU04NDlhVC1DX2RXcEdzMFdFOGE0cU8yd0VlVEpYd2FER0VheHc5YjBhNFk?oc=5",
-      "category": "CEASEFIRE",
-      "severity": 1,
-      "seen": "2026-12-24T14:01:49+00:00",
-      "domain": "ABC News - Breaking News, Latest News and Videos",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ld2NtWTdFekRWQV9ZMVhmVk16ZGstQkxBWlJlYlN0dkRZc1FVVUtEWWZrM3NsMWUxYVQ4SnJENkZiNkNjd2QzSnFwOTB5NUFjRkV3WXd4WWZoQ28?oc=5",
-      "category": "CEASEFIRE",
-      "severity": 1,
-      "seen": "2026-12-24T08:44:03+00:00",
-      "domain": "BBC",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Turkiye begins transfer of Russian S-400 missile systems - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUDE3dzFfTHJYeGlOUC1jSnM0b3BRY09nVnVtTl9mWkhkLUNWaFc2cl81LVBZdEt1OVpTUnJmRGx3V1gtUXQyWm9LaTZSa053bFRpV3R3R2lFMmQ4OUNabDhKbGdsc0Nrd19zOGtMaTBJRnJGaVV3TnRNWk1tNE1DVHcwTTF6QTBheUtQRzhQei1RWGlhTlg1by1yYkpOTGPSAaQBQVVfeXFMTTRxb0JJa1BFT3BPMkQtS3h3Wk9vNThaLWRxUnVaeW5tNzl0bWFqUXhmVkZubWVhMDNQbW1tYjZwRFgzY1RRcldBeVFBT3g4b2dvZW9Jc0NDeUZnRGNUNEtrTlA2T2xZNmlOY09PRVRKMTNoWkcwYWI3Q3BuYm5KME1ER3l1WHZVOHp0S1dEeGdvLXlNVEZaaVNDRkdoV0RsLXNUWjU?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-24T17:51:03+00:00",
-      "domain": "Al Jazeera",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia - NPR",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPalRmVEFad0ktVmljeTd0aGhZVVh5TjdZXzUxZFRZdThJX0Fmd0hJMzZhc25PVFM3LVRpTkxOUDJaa1BZcTY4Zk4tMENBblZKM2xnTk04clpnalZmMElwdUkzMHJSWW1COUQ3ODdCUWE3ZVJwdkRkLXFZenZKRHJDQkVsd2FWeWY3aDFzblVDM0JCNHFtU0RXNW0zYVVWWWdJcmhoRXRodW54djhYYjBuVDE1OWpUdTRIRElNcXNDNkE?oc=5",
-      "category": "CEASEFIRE",
-      "severity": 2,
-      "seen": "2026-12-24T11:30:18+00:00",
-      "domain": "NPR",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Video: Opinion | Tom Friedman Names the Real Losers of the Iran War - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNczl3RXpTQkZBLUhfTXFqQXVieF9pTWVPcGVKR2xWdUxselFncDlmVUR2a3ZmVWhqc0loamk5ZExJQTI5VDlxUklxRkhuTHU1YVFiXzY5U0pJWVo4amJGMkZEV0hEMWdJeHNwT3JGcVRuU1RxcG1UeUp0S1BXV3FjNV9QcFItRDJhNzVtQURhZTJxSlMzWWNzNnVKQWhZSTlZUHk4T3NCNGNCMS1RUWc?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-24T10:03:37+00:00",
-      "domain": "The New York Times",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb2dIXzI0b2dYMVFoZktyaDlPRHlsZWNDQkY2X1NSMjhMRVVjU21VenpxN1h6VEx0akhRdXdKYUFWUzhBT09QeVo3TXJBSDcyN3FydUg1ZkFZQWxjZm5FTWZlUVBTdlNFbXBBa0tGb0Yza1BibDhtVWJGTVM1R3MtemdkX0VZbWsxS19IVnJXX2ZYbmNtQVZhSGZVYWhNWXBma3lfQUJOQVVlb1FrZ3kteGpiQWzSAboBQVVfeXFMT25Ld2pJd1hVZXRrWXBjNHBQRlQ1eFNFSmI0OGx6UHpaZ3JlaWFsb29yM3BDQlpkWElfNVlHXzFpYk1hTmVrMWpQYk5zTnRTeVdNUHRlcHF0NHp1QWFkVmpLcjJNOFFCM1VFb3Z1VlllaUxzZGgwcnZNd3czQWxsS3ZHdE92MHd0SWd1YkVHZUo1cGI2ZUVEWnBFMTllOHFTcG1KYUE3SERNZnpSYXFNNjJ4MXp6QWNTM1J3?oc=5",
-      "category": "CEASEFIRE",
-      "severity": 1,
-      "seen": "2026-12-24T10:47:42+00:00",
-      "domain": "Al Jazeera",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "What’s an FP-7, Ukraine’s first locally produced ballistic missile? - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdGlIVi1oNkthS0VRTVBLYjUxd0c2a1hvY2VzeUNJUi1ZMlZ0VDhNNnIzNGFqTy1kODA1T1gwaERDTXpDa3FwRnd2dHF5VEZ3akJTU0lRY1ZOMnY0WUEtSzBiWVVZc0djZmt3MktvUUJBX3VLajVHYmZTTEliTV9acDNkcElGci1OV0ZsVmhaTS1weVJBVng5NDl6NW5QUFI5dEhibHhicnBnNU9ucXBF0gG0AUFVX3lxTE5qYWZuSDZIMDE3NlNIZnlvUk5VMkoyc0MyTVBnaFV5R3NKeEhDZDJmVUJIdEUtYzBNUE9BSWFnWVBMSjBucVNrUnNLN2V5VnZaRkVPMkhLNjZuNW1RZjNGN1ZJaU84aGRDSW5yTWVydzJwbkMzWVdGbHEzR1RScVJXa0Q3Ylhwc1dWRHBTWGFvTjh3UmFsTWgwaVphMGpPOGVxX0UyUTN0QmFxSE5IWHdUdjJEZw?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-24T10:49:16+00:00",
-      "domain": "Al Jazeera",
+      "seen": "2026-12-24T22:14:20+00:00",
+      "domain": "Boston 25 News",
       "language": "English",
       "sourcecountry": ""
     },
@@ -259,22 +229,22 @@
       "sourcecountry": ""
     },
     {
-      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-      "category": "CEASEFIRE",
-      "severity": 1,
-      "seen": "2026-12-24T19:10:33+00:00",
-      "domain": "Reuters",
+      "title": "Small fixes helping cities like New York recover faster from heavy rains and floods - NPR",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSWMtNXF5QU13TWktOHlhT1V6SnlUOVVfSzh5LW5jSXhpT29SWFl0dnlGQ3l1UjZJN1B3RmFKb214RUlwTDZRMk9HLXFQQ0tYdF9RWXo1eXNJRTdtaU9xQkdUQmhxRzVCRUg5Z0IzaW53M1hpQktuUU9SYWpHTWNzeUk0VTlhUndVSnh0YnczbDBxaUJYc3VKTDZFOGJEVXlpUTdReHRyWXlPREcyOUdzVTNFLWo3Vmt1cGcyMGpYczFiYWx6?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-24T19:39:49+00:00",
+      "domain": "NPR",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Flash flood warning issued for parts of Massachusetts - Boston 25 News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc1k0VEdFQURKYVl3Q2gtQVg2Y3BERGZnN2FXc3pYbmlzeW5WN3oxVXlQTUxYS2dRWkNyTXVTeHl1MGlXM0tFdjU1T0xFYy03NmZiZ1lVMVZ4TENBMms1Z2IyYVIwZU9IN0JPSjFGdk9wLVRoQlI4dkl5STBVVXBheEZzZ3VNdUFqR2VmQ09veWE5THdNcEhFSWotNzN3RUJnTjl4akM5V0JWc09UZEJOYmU2VjbSAcgBQVVfeXFMT1BGYzByaURFWHB2MzgwOXRyeUVIbkRIbnBKQ0Y5QTF6Mml4bnpzN2U4eDhnM29lUXVLMkpKSk1GZW84OXlIb0NqWXBBNV9vUGVYc0V1Um4wOUJyNHBLTjBMdDB0VzFwTUVBZXl6VmNWZzY2Wm04RjRDeGhXek1KZXZOcUF3dkNheFNFU2duZ0NySjhUWEJ4UTZISGJ4WDFWVE9MNWQ3M0ZPV1VWNHExdnNSOXhQc2ZhRnViNFNDWFVFMFJiUGNENm8?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-24T22:14:20+00:00",
-      "domain": "Boston 25 News",
+      "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb2dIXzI0b2dYMVFoZktyaDlPRHlsZWNDQkY2X1NSMjhMRVVjU21VenpxN1h6VEx0akhRdXdKYUFWUzhBT09QeVo3TXJBSDcyN3FydUg1ZkFZQWxjZm5FTWZlUVBTdlNFbXBBa0tGb0Yza1BibDhtVWJGTVM1R3MtemdkX0VZbWsxS19IVnJXX2ZYbmNtQVZhSGZVYWhNWXBma3lfQUJOQVVlb1FrZ3kteGpiQWzSAboBQVVfeXFMT25Ld2pJd1hVZXRrWXBjNHBQRlQ1eFNFSmI0OGx6UHpaZ3JlaWFsb29yM3BDQlpkWElfNVlHXzFpYk1hTmVrMWpQYk5zTnRTeVdNUHRlcHF0NHp1QWFkVmpLcjJNOFFCM1VFb3Z1VlllaUxzZGgwcnZNd3czQWxsS3ZHdE92MHd0SWd1YkVHZUo1cGI2ZUVEWnBFMTllOHFTcG1KYUE3SERNZnpSYXFNNjJ4MXp6QWNTM1J3?oc=5",
+      "category": "CEASEFIRE",
+      "severity": 1,
+      "seen": "2026-12-24T10:47:42+00:00",
+      "domain": "Al Jazeera",
       "language": "English",
       "sourcecountry": ""
     },
@@ -289,22 +259,72 @@
       "sourcecountry": ""
     },
     {
-      "title": "Russian Offensive Campaign Assessment, December 23, 2026 - Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR2U5cUUzemRSNUIyN3k1NzNYaFpHUzJMM2xyQ0FHQXVTLTR3VHVOeUwwLTZjQ2lDOUlzMWJJWVFCUkx0bklPMEZHTk1nYldXMkJIT3FXRklSRVA3b2ppb2RBb1Eya0ZTTlZ4OURPLVJnVDF6SWxkSDJ0T0xFYVhhNTlJNkI3YzVCX2syWlptMFRCSzJYZ0plajZPSTNzZWN1aXJYeFhkeGtqNUdw?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-24T02:33:03+00:00",
-      "domain": "Institute for the Study of War",
+      "title": "Ukrainians doubtful of lasting ceasefire, but it provides a glimmer of hope - CNN",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2OWktTklMNWhZY2ZrTVdwTERLS2xjR0lLSFhtcHJGendDVjg3eG4yZnpmem5RWlRqbnJwZXlIdTl4d3hvYWlGVVd5TmF5Tm5JMjQzbG8wTWdHcXdRSkNfNHUzSERvOTBDaE5Za1VselFHS0RFUFNGc001VkU?oc=5",
+      "category": "CEASEFIRE",
+      "severity": 1,
+      "seen": "2026-12-24T15:35:45+00:00",
+      "domain": "CNN",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Bethlehem celebrates Christmas with hopes for brighter post-war future - Courthouse News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT05IOFQxcGEzLVhQOXFiSWR4NGhMckR5T19kQ2w5Q2gyNjFjZ3k3N2JKTU1BU044RkdqSWRWMlRFMnVySldIWUtEQ2NzWWU2XzlsUi1vcVMwS2FwdjVSWGQyeUlRcWxocmt0Tnl6MHJraUJKQUY5QlExWmppdkZsNmRfZVJWcnRMWV9iazZjSEhmYXUtd1FialU0bEttSWVrMTNmTg?oc=5",
+      "title": "Christmas ceasefire brings brief pause to Ukraine War - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPay1OdnRhU1pVeE0ybkpMQTJqMkZ4dXZrVGFTZGpnNGlVZWpzNGlaWDc2aE1tSXd5eFBlc1FDYi1IYXdjM2tDMHNMWVY2V3JvWjhvQXVMYXBqOUQ1akVfcFl6MDM3alh4YU9fUHBZaThZaFhpOWYwQ21qRTQ2Z2hUenduNDRhalNMOW15NGpKWHh1ckM5eWFLSEx1MExMUW5FU1lYRl9qMDd0cTRoTnc?oc=5",
+      "category": "CEASEFIRE",
+      "severity": 1,
+      "seen": "2026-12-25T00:17:29+00:00",
+      "domain": "NBC News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Ukraine, Russia both allege Christmas ceasefire violations as truce begins - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbmJRR1FicFRaZU5KNUR1eV92UGRHNnNZX1A4Qjgtc2FrLTIzRXRaanV2Q29NMEYtOFoxaWRYVmlTcmdoR0pUdHRUNTExUGV5T3p1YkRNNUF1clBFQkhaSjhBZjExcWJBeHhnN2NzdUFsbnEyNHBZTFRfMEFUd1ZmamtFdmhVVThSbGVZVXg1Y2MyWEEtblFZNm42dmZJT0YxaDRPc3d3N3pfYkE4M01kXzY0RWNyZTlYYlHSAb8BQVVfeXFMTi1Rd2l6SEJnOFFwR2VpVkdpR1ZQc01JbVBGOVNjNk9Ca2IwRkZ1QU03eGhfdTcyTV9EbF9fRWxEbTBTNWJ1ZUkyOXo0SUg4cEpkdWlDOXFhVmFMeDV2ak5aemxLeDE0M19Dd1dYZkUxaVJSY1V2RmFJVnBOb0RVVW5OeHpHYWE5eWQ1QWtwSDFSb2FQVU04NDlhVC1DX2RXcEdzMFdFOGE0cU8yd0VlVEpYd2FER0VheHc5YjBhNFk?oc=5",
+      "category": "CEASEFIRE",
+      "severity": 1,
+      "seen": "2026-12-24T14:01:49+00:00",
+      "domain": "ABC News - Breaking News, Latest News and Videos",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Magnitude 3.0 earthquake rattles southern Ohio - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTU9OVEV3S1RYcVh1VEp0WWo2eXhrSFRjRXlUMDBTRm9FcUl4TUZuZXdnU1VxUW9sNU1KLWU4SGxQU1Rjbzkzd2hhVzBqNmJqRXlpNjFuM29kX2Z1Wk5kT1dTaFVLVVgxQzhXdHFwTFRvTWQtVWZ2OGo3X0M2cE5QWURYRlVaOXlXZW00YjlOVjVZWXdRT0UweU1BMXd1YXRfbEVPamp0VlhMM3dKSGlMT2NodXd3aTVfcmtIeVVuUnJFX1h0QThaMUZxaHIwTzQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-24T11:30:00+00:00",
+      "domain": "10TV",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "What’s an FP-7, Ukraine’s first locally produced ballistic missile? - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdGlIVi1oNkthS0VRTVBLYjUxd0c2a1hvY2VzeUNJUi1ZMlZ0VDhNNnIzNGFqTy1kODA1T1gwaERDTXpDa3FwRnd2dHF5VEZ3akJTU0lRY1ZOMnY0WUEtSzBiWVVZc0djZmt3MktvUUJBX3VLajVHYmZTTEliTV9acDNkcElGci1OV0ZsVmhaTS1weVJBVng5NDl6NW5QUFI5dEhibHhicnBnNU9ucXBF0gG0AUFVX3lxTE5qYWZuSDZIMDE3NlNIZnlvUk5VMkoyc0MyTVBnaFV5R3NKeEhDZDJmVUJIdEUtYzBNUE9BSWFnWVBMSjBucVNrUnNLN2V5VnZaRkVPMkhLNjZuNW1RZjNGN1ZJaU84aGRDSW5yTWVydzJwbkMzWVdGbHEzR1RScVJXa0Q3Ylhwc1dWRHBTWGFvTjh3UmFsTWgwaVphMGpPOGVxX0UyUTN0QmFxSE5IWHdUdjJEZw?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-24T10:49:16+00:00",
+      "domain": "Al Jazeera",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ld2NtWTdFekRWQV9ZMVhmVk16ZGstQkxBWlJlYlN0dkRZc1FVVUtEWWZrM3NsMWUxYVQ4SnJENkZiNkNjd2QzSnFwOTB5NUFjRkV3WXd4WWZoQ28?oc=5",
+      "category": "CEASEFIRE",
+      "severity": 1,
+      "seen": "2026-12-24T08:44:03+00:00",
+      "domain": "BBC",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Video: Opinion | Tom Friedman Names the Real Losers of the Iran War - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNczl3RXpTQkZBLUhfTXFqQXVieF9pTWVPcGVKR2xWdUxselFncDlmVUR2a3ZmVWhqc0loamk5ZExJQTI5VDlxUklxRkhuTHU1YVFiXzY5U0pJWVo4amJGMkZEV0hEMWdJeHNwT3JGcVRuU1RxcG1UeUp0S1BXV3FjNV9QcFItRDJhNzVtQURhZTJxSlMzWWNzNnVKQWhZSTlZUHk4T3NCNGNCMS1RUWc?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-24T19:19:11+00:00",
-      "domain": "Courthouse News",
+      "seen": "2026-12-24T10:03:37+00:00",
+      "domain": "The New York Times",
       "language": "English",
       "sourcecountry": ""
     },
@@ -329,82 +349,62 @@
       "sourcecountry": ""
     },
     {
-      "title": "Nepal flood death toll reaches 4,568 as hundreds missing declared dead - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcHEtQzhkRFNrY1lZTWE0cXZidll5eWFvRUFoaUp6T3JDRlUzMS1LWVB6c2FEREY2cEZZR2pobWt2OEVBdlRyd1Q0VXdRWGt0VE51STYtVmdwUjlrLXdjWXBqb1FDYmt4Ymp1UDg2anJ5QlFuNW8tajBFMFh5Z0xfdnc4UnhBbENyQnc5UlY5VlhtSFFySEx6SS1mZjhUamZ5QTVvb2ZYM0xPSjdvdVROLVRiV0tSRHNsTWxoSUdfSHE?oc=5",
-      "category": "DISASTER",
-      "severity": 3,
-      "seen": "2026-12-24T04:19:43+00:00",
-      "domain": "Reuters",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Russia bombards Ukraine ahead of Christmas ceasefire - PBS",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRkltdm9YY3M0bmNEX2xydlpKZWdseUFGS0NTNGdiTXRiYlh2S2ZfNDJPanFLUkJFUjltbGJhSmI2YzdVNTdUalktSUZCSkNBZXQ5TTlFNXI3X0RUZEpxRHNqZEM4a3dCWTJGV2Faa2hjelQxNVRBZDh2dDhzTmVfUE5mbllrZmxVb01mYzdGbw?oc=5",
+      "title": "No Christmas Ceasefire in ICE’s War on Immigrants - Austin Kocher | Substack",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wNjdTS0dKSU5CMmk4bXFKaTJIaUFVYmZxMFZmZ3Q1a2tVa2EyOTlDOUhLMGUwRlhWSUhweDNIa1RveVZfYkU1V0Q1dnNIS0FldlR3SWdGQVFtVVYtZ3RBRXNaMHNiRk5nNjF1cnRmUW5vU2Fod0tNVzFB?oc=5",
       "category": "CEASEFIRE",
       "severity": 1,
-      "seen": "2026-12-23T23:50:00+00:00",
-      "domain": "PBS",
+      "seen": "2026-12-24T19:57:14+00:00",
+      "domain": "Austin Kocher | Substack",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Small fixes helping cities like New York recover faster from heavy rains and floods - NPR",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSWMtNXF5QU13TWktOHlhT1V6SnlUOVVfSzh5LW5jSXhpT29SWFl0dnlGQ3l1UjZJN1B3RmFKb214RUlwTDZRMk9HLXFQQ0tYdF9RWXo1eXNJRTdtaU9xQkdUQmhxRzVCRUg5Z0IzaW53M1hpQktuUU9SYWpHTWNzeUk0VTlhUndVSnh0YnczbDBxaUJYc3VKTDZFOGJEVXlpUTdReHRyWXlPREcyOUdzVTNFLWo3Vmt1cGcyMGpYczFiYWx6?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-24T19:39:49+00:00",
+      "title": "Christmas Eve Travel Challenges, 2026 Holiday Spending, Ukraine Christmas Ceasefire - NPR",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLWM3OGFWMGhEMUZIdW5MLUdsQmxpbnE0dGZqekxWTmY5X2tMSWwzYVk1OThQUlNaMnhuNTFzdW1qS09QX1VsTERSdXNEWER6a2t0RDgyWWZUVDBkb1ZlMmczM2xwNGxXTnZKclpkdnZhalFMMUJ4YnpuSnRmRW5SN3Vjc2RpX2Z3ZGpzVzFFaDlOc1MyME9jWGNnVjJlV1JMd3NpTEVwRWNoRDYxMF9SOXZzazNPSzJ6Q2h2MnUyaGpSS2Mw?oc=5",
+      "category": "CEASEFIRE",
+      "severity": 1,
+      "seen": "2026-12-24T10:36:29+00:00",
       "domain": "NPR",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "‘MAGA has seen enough war’: Conservatives warn Vance could face political blowback over Cuba - Politico",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzaWRMdUdKODJTR21vdzBPeVM3UHlfbXMxblRlVFFIdEpDeHJNaTViZlpWY0Y3dWpfakxOaDN1NE1Galk1ckxtUnF3a1djWFhVcHBrLVY0R1ZEb09qY29HaFRaSXY4S1VybzFRNXpMak1TekkwTFIyMGx6Q1NQbGs?oc=5",
+      "title": "North Korea’s Arms Pipeline to Russia Dries Up as War in Ukraine Shifts - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWVDZldBOGFfTlN0ZHRTOEY3amxDUEx2ak82b1Y4UnZNU0xVaDNsY1NSN3Z2SEtzV0JkbW1fbFotbXRfbmxoMUVEYmJvYkR1WVVZVGJpMEx1cFYxOHVhYmVramN0M2pPQW1QOWJvX2JmdGdwM0xDRzVOZkVJQnBseUZFdjVGeGJ2OC1DNWE5RFBDbXY2Zlg0ejUwS1A1NHRid2lyakRWU0s0ajFnR3ZJ?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-24T18:39:00+00:00",
-      "domain": "Politico",
+      "seen": "2026-12-24T23:30:03+00:00",
+      "domain": "Bloomberg.com",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable - NPR",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUHhBTVg0cktLOFFZWjc4UU80SXJkd3NoU3JhNTRSTTFtcFpwVVVHUnBiMld6SGdvNXNjcHVqQ3VKTURCVUFsSlI3NVl0ZkNsS29Eci14T2dYbnpacm1ZLVR3UF84VklPbzM3MVFkblM4SGhDeUFmZHA5cndYUVpadTBGUlA0cjBieVdHUjBGZmxta3BLbVYtN2hFTlg5Z3dPejV1V3lR?oc=5",
-      "category": "AI",
-      "severity": 2,
-      "seen": "2026-12-24T10:00:00+00:00",
-      "domain": "NPR",
+      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLVgyRW5PbHNMeVlGWjZOVFB6NzBib1dVNC1fQVhreWZoeklGalBCX1lSem1QQS1JVTlEdEVsQkNOZ004d1NLelFGdGhnNUNyV3NVTUdjaDNmSmRlQnVGYW11c0o1Ul9LUklPXzVsRE9HZ0RkUkg3ZlJTZHl0RHBGRnRrNkZJMjB0QUhMcTYzWElnVElxQVVZbEIyRFNVaUgzSFRScWw4eDIwSDRoVW9QWjNmX3VRMkU?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-24T10:03:38+00:00",
+      "domain": "The New York Times",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Bishop of Kharkiv: In times of war, Ukrainians draw close to their priests - Vatican News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdWVJS2NraEhSMmNYQ0JLTkhmSzlkMkVoTktPTkhEM0xEUk9QTlRsNVBlbHJoY0xzRzZoZEdvcHI5NEMxZVlQZGxqTURDUDFfaVVYbDBIT2Q4aEg2Y1UwUHo3RG1BLXI4TlhBMVM4akN2SEJISHkybjBpVHdpdkNuNVotOThYNTRhOFp6ZDJrLWU2dTRHZl90NU5xTC05bFFwcUhRWlJ3?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-24T11:16:15+00:00",
-      "domain": "Vatican News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Death toll from Nepal flood disaster rises to 4,568 - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbGo2T1kxRFV2Y29TcEI1SlZ5VXBKVU81TW1xell4Q1NSd2UxcEJUSTEwSWxjNVVhazNQdHU4cVAtdHZqSXBRWHlSRThxcFBaSjktdHRpaWszbVJCMDlQRXlUOWY5MWRWUFQxZzF6UmZCWGw5dUswRmVCX2FGUzI4Ynphc0M3cWpLOXBxS1pieFR1M043LS1v0gGcAUFVX3lxTE1mVmNWUW5zODdzb285YjV2amM0bWdpZWlKUHgzUG05bE1oci13a0M0VFZ2VmItMFM3Yk1TVEJOQ3c2Zk9meEZfQlZRLW9lTEx3czU5aEVfaVJlODZRUVdnRTYzdjZSM0dQbXUwc1MybExYdGdIdk03ZWNMWTZVSEhUUXlLQ3kyTHFVRHZaM3lVSUlyWnpSSHZ4VEctVQ?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-24T09:08:47+00:00",
+      "title": "Could temporary ceasefires lead to lasting peace in Ukraine? - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbDZpbUZWS19OVHlIUnBYYURYTzJEVENaU1hvSXlLTXowZHRRLVcxNGhTdmREVzBKMlFVMjZEeEV5WVgtdGNoUHFJX1J1MXpldnNzdjR2VmVNQ0lObUFaR0V3dmNSdmt6Y3QwQzBxaWtmWFZFUWV4cXl2amJhZGF5OFNnMHh2dnktdmNXelRwX2QweEpNb3Q4NlhjN1ppcW9XN0RvZlBFeUZucWZ0WjZiMkhhTnVqQdIBuwFBVV95cUxOeFpiMFBieVZnZHRmWmVpWHBKWTVHUFE2enBkd3A2RzgyT25QelptOUU4NU1YM1NBWXdMYVhvLTl3THoxRmNTV0RrXzIzTHRaTjg2UVR2SEplQ3lGRHJYQm1WN1d1U0tYUzVITGZtOEVLWTU4SHNyc0Vocnl3dDNCRy1jeGdBNWxrS1dkX2FNRnA2T1BwRTJUcUtFQXhOQTJDNW55d3VLdnUtQ2hrVkhTN3RXRmNFcW50VUNZ?oc=5",
+      "category": "CEASEFIRE",
+      "severity": 1,
+      "seen": "2026-12-24T20:19:59+00:00",
       "domain": "Al Jazeera",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround - AFP.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ1FHcUxwQU5qRl9QNEdsMFRlTmROdmhCSWpvNG5GVVFObGI5SGRvOWlOLU1uaGRhVjFtM2EwaHFUdUpPUEkyWXdGYUZaazJIWk9nYkNxLWo3eHpHbFJnQ1ZUbjFURHpuaWJKcV9ITVpSYnhnSklVSXRMelRIRF95S0RiRWxtQQ?oc=5",
-      "category": "CONFLICT",
+      "title": "Clade I Monkeypox Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IZXZGczIyczRIMklCMW1aQm1obU53WjlJYUY4bEVBRXJjMHBCcVRtdy1fVk1ZNWg4R3B3ZDNwREQ4TXdvVEw3M1dDZnA4Q0ZPeUtDajBFUGcwTVRObklzbWhzbHM5UQ?oc=5",
+      "category": "PANDEMIC",
       "severity": 2,
-      "seen": "2026-12-24T12:07:41+00:00",
-      "domain": "AFP.com",
+      "seen": "2026-12-21T08:00:00+00:00",
+      "domain": "Centers for Disease Control and Prevention | CDC (.gov)",
       "language": "English",
       "sourcecountry": ""
     }
