@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T01:55:03.974381+00:00",
+  "fetched_at": "2026-12-29T09:37:39.733359+00:00",
   "source": "Google News RSS + LRT English",
   "query": "(war OR invasion OR ceasefire OR nuclear OR missile OR \"terror attack\" OR pandemic OR outbreak OR bioweapon OR genocide OR earthquake OR tsunami OR wildfire OR flood OR \"artificial intelligence\") when:1d",
   "source_status": {
@@ -79,6 +79,26 @@
       "sourcecountry": ""
     },
     {
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hd01YZ3ZZY05wVnJKcVRhRy1oMUZyM3Q3Zm9PTGt6cXM1cUZ2X29BY0ZfUXhDLV9nNndaaEk0NDQ4eER6UTl0MHlmcEhYTUJMS2l6ZW1qb001Yk0?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-29T01:41:10+00:00",
+      "domain": "BBC",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Russia's Putin admits Finland missile incursion, blames technical fault - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-29T05:19:52+00:00",
+      "domain": "Reuters",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
       "title": "Trump: Precision Strike 'Successful' Against Cuban Drone Threat - U.S. Department of War (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRaZnQzM0gzXzhaMXEtN2dIT0JPa1pLdDFsQm9NdUZubUVOZE1EVldKWml1VGdJaS1MT0tLODU0azJ3ZVFMQmw4TF8tMlBsWDNRRWRpelZQalpYMFRzNUVkWVJPNk81NGt4aWpONVQ0ZDI4Y1pxTDIxbGY0WWhqYzV0SS0ybEZBaVJBeDFBZ1BxeHVPdUtVSE1iaVVxbE5TUlpMLUw5V0QwN0VLQjZKMEN6RHdpdlBwZFdaZHcwalc?oc=5",
       "category": "CONFLICT",
@@ -89,22 +109,22 @@
       "sourcecountry": ""
     },
     {
-      "title": "Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services - Consumer Finance Monitor",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOSjlFQXA0c0xMZk9zOUZ1Q0RMS2tCV2JpWEYtTUV4R1RZWVJVU01wOVNEVVRhQnlpNHY1ZmVxMklCaDk1dlhhT1Z5d2R3SjdOUjlJNlRFejBnVnJKaUFubDhKc0N6LXNFYllsMW9IU1ozdV9ROC1RS3I4UW1CYXdKNldrdzNITzVKNUF2cXVqVXBEUnl6amRLdHVBdWRDbTRKU1lnbUU0UVVQSmpjbkdvTEs1TUs5a0JlN1VaODJhWnREbVZXdk9zYkR1SnhIdkZBWURveUJFWUlqblBCSWhMMlUzY2FFamNjSkczV1NwRUg3S0hsaVlfS1pJN1h5c0hhT2lsZGc2ampwbldqcHdPRFduMHZSVWxkazBCNXJTWHA1UQ?oc=5",
-      "category": "AI",
+      "title": "Trump’s war on Cuba is impulsive, ill-conceived and disastrous | Moira Donegan - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xM2xxbkhxQk5vcEFBSW5MMDkzZnJmUVZjdS1pcXNkRTFVVXZISUE4dVhfa1pNUFQyRUtXVTZqREFBbS1HWWU0T1NTNTBTUVd6WGZQa20tSGdGMUhLSTFreFdVUU1UTjlUeFlLdlZuV1VaeXRxOE1J?oc=5",
+      "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-28T21:25:45+00:00",
-      "domain": "Consumer Finance Monitor",
+      "seen": "2026-12-29T04:52:00+00:00",
+      "domain": "The Guardian",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Jeffries says House Democrats will advance Cuba war powers resolution next week - The Hill",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONTJfb3VCa2RtaVhXNUNLUTlKVm5iYTlTRTdyYVJUWGhMcWV2M0E1UjdhckFFMllvUVYtOC14b3YtejJOVTBiNlVJNU9PY2llcThtNzRBekZNYW8tRGlHQm9hTVlmZWV4SnZYNFdPQlFWMXdiU21fMmZLTXRVYXJZMjExY9IBiAFBVV95cUxQVkxFSWdPdkx1TE41S0VhRE5wM002RzdyXzhiV1ZOMHUtMldSRDV1MWc1S2duM29qLVIwaUFqa01zZy1iUlBVeXpzNENSeGFHWnBPM21nRC1JMW1uVV94c2k2QTUzaFRiaXpyQmZQRFJSa3dzazNnTDFGcnZwOE91eHhPTW9nQVNn?oc=5",
+      "title": "Most Read Cogs of War Articles of 2026 - War on the Rocks",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV283SlJEV3R0b1VCT0ZkZEo0a3A4UVVtUXVFZlc0SjAtRkJOM0xQMmtpSVZBZlhjTWhWUmFVWjRBOV9pS05pdzh4NnBuSkJxRlRKTkVrQ2ZrZGZJQS12cGJkRVYxU0hlaWhXRWN6dGE1QVVmcms5dmE1blZkeW1hb0NjWQ?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-28T21:21:00+00:00",
-      "domain": "The Hill",
+      "seen": "2026-12-29T09:02:12+00:00",
+      "domain": "War on the Rocks",
       "language": "English",
       "sourcecountry": ""
     },
@@ -119,22 +139,12 @@
       "sourcecountry": ""
     },
     {
-      "title": "Putin admits Russian cruise missile entered Finnish airspace - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXQnI4NUhYTV9uWFBoTUxMekdxN3pCdDlXTURHRVdOZTZKd1pZbFZhQ3J0STFKU2w2MEdRVmJtYjROdjVRX2FneEIxX0QyOHRueXZyemlhSE0taWc?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-28T20:03:17+00:00",
-      "domain": "BBC",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUGo2MmlqZ1pDSEJFdGE3LUhsREtTYmdWdE1RTDcwbHpSQVVWYWdJaWllWS1oQndBN3liUWtDVjZYZ1pYU01HSWU5WUpIVm81WVBjZWthQWsxNk5BZ2E1a2tJUmlZT3dTYUhVUWR1Zm9uQ1FUVlZ1aElOVXEtN3ZPRVFWX2E5bU1xeWZDYS1rYmYydkp4Y2R1ZW5CdkJEWnVab3pr?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-28T17:03:00+00:00",
-      "domain": "WSJ",
+      "title": "Cuban president says US attacks constitute attempted ‘genocide’ - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYURSODRUUktqTVM3aTVCLTBMb1NLUWtQRHRvWU52WjZ3UDF6Qlc3SUZxX0lmVVRXcjhqWU4zNUZPejVGOV9SbEVmaE85MzlIdThMQWg1clpwN0k1NDVXRDZSTXA3S3dJdWhCSzh0UTFkUzNDQTl5Q2xWa2NHanBHWWR4Z3ZMYjl6TWpFdUE2Uy13amFTQUQzRWlsWdIBoAFBVV95cUxQNkh1dXZnMlFFSW1sci13R012ckhYVzBJdVV6TXpHcE51d1J1RmV3YnQ5dldoWE82Z1laOEZNU1dhNEh6NW5vcklwaDF4Nlk3UkhyQU1FTUhucl9QcGRnUEZDZXNid2dwOUx3Rk0wRmFpYlN6RWRfWXNoMkpURE1GS0dWdTNKaEV5UllLMW0yVk9aQkswbnIzRjREbWVSbmRl?oc=5",
+      "category": "GENOCIDE",
+      "severity": 3,
+      "seen": "2026-12-28T22:44:00+00:00",
+      "domain": "The Hill",
       "language": "English",
       "sourcecountry": ""
     },
@@ -149,62 +159,12 @@
       "sourcecountry": ""
     },
     {
-      "title": "Putin 'apologizes' to Finland for Russian missile incursion - DW.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPckFZM25qN3N3LTZmcXlTZl9lZGRFZm1SbXVaX0lRS2hTSTR5UXZlQWNRUk4tQlpvR3lscXdRZVhrcEd0czBZWW1YYVhkTl9TVk85NTEyTnFqSnVXWWhYQ3Y3LVlMUkZVRDd3Q2RIQ3NyLUNUcXRqc0pkbnc1LTM1bk1BY21NZk5uZFdsWTBiS2xzclBK0gGUAUFVX3lxTFAzYkZvTXBIbWUtc2dFd0tZMDkxQmVsQVVIa3h0bVJfcGJzeUZGdWNoWDl4alJ2ZUExTGlmWjk5ZUhZakdWNUJTNHRrNEVwYkJuQW5icHBSc2FVVXVfdWtzYXZKcFpZZUszSjl4MlF5Z0c1eXNkVDVHZmdqUmRaNnpIbEMtbExkY1cwS1l3WFFUamxxRFo?oc=5",
+      "title": "Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUGo2MmlqZ1pDSEJFdGE3LUhsREtTYmdWdE1RTDcwbHpSQVVWYWdJaWllWS1oQndBN3liUWtDVjZYZ1pYU01HSWU5WUpIVm81WVBjZWthQWsxNk5BZ2E1a2tJUmlZT3dTYUhVUWR1Zm9uQ1FUVlZ1aElOVXEtN3ZPRVFWX2E5bU1xeWZDYS1rYmYydkp4Y2R1ZW5CdkJEWnVab3pr?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-28T19:52:37+00:00",
-      "domain": "DW.com",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Russia's Putin admits Finland missile incursion, blames technical fault - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-28T18:01:52+00:00",
-      "domain": "Reuters",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Putin confirms Russian missile crossed into Finland last week in ‘unintentional’ incident - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcmN5bkg3eEZ0S1B4cjRMeTcxTXZoTmRua3RMakQ3NWptU0VFRVhrQWs1YlJqcmRGZ21CeV9pdFRBdzBiYnFLanI5RWVDQlNybV90bUdzTDZRNjU1aEN3MWZzblJsbTJ2WkZLcm5lVHlWU0NidWIwR29CMGlaTmxhZkZKaGJqUXlSeWdUbWtKczRPbGF3dHRhcElCTEpTRkFPb0RlY1F6aFBsUF9QSm1uNzhhRTA4LU1xNEdZ0gHAAUFVX3lxTE1KZGV5NWNKNTNGLVJuY3FscFJPZkxIaHdLTnhwbFdZbWpCZkQ3eGYtdDl5OUE5WkZFaVV2VFQ5VjNIRDZ5N3dpMHppY3RjVDF6RlJwc0pBQ3p4WE5DdGJqTG5qQUx6NDNBOHM4YnVubUdna1JhX01XOWtuMjJLN0hiVEM5Yk4yQlQ4d2VxSUtzRkgxaUU3eFdaWHM1QlBHaUxGVDVtbHJiSXZyZHBPelRiYVMxT0J4ck82NmY2ejBwZQ?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-28T18:29:11+00:00",
-      "domain": "ABC News - Breaking News, Latest News and Videos",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Central Florida Zoo to reopen as Seminole County awaits more flood aid - Central Florida Public Media",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUkI3Mkt2ME56alprdWozbkhGTVFXSk02WjdXVDV3QlhOZW9uQWpXTG9ScFJWWnRNRjJOM0U3bEYyTkt3eUg5aEVUeUE0UDVuLXQ3NEJ5N242UXRhbzZPOHd2Y0czeDh1MV9LaHBySHNERHRNQnI4VzNsYTZYRlBpYUd5N2Z5NkppQXllbHd1MWJhNlhwaXZQYjdkYUx2SU9EOU5GRVBPR3R0OGRqYTE3cEVlby1KNW9yNmc?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-28T21:25:00+00:00",
-      "domain": "Central Florida Public Media",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Seabees Complete Drainage Survey to Support Naval Command’s Flood Mitigation Planning - DVIDS",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMUFjcnpXNE9Qc2V1WERzb0JQY2dkVXVNQ1ZaRXplbTBEb3FmM010dGNvTGxxUE1wM21RbEV1WURRTEtnR3o5Nk1qN3hCRnpHSGRhUGEybG5UOVVJNy1OV0o0TmZ3a0szRlRmQ2pXMjJlT0ZEcE03OEJDT25NMFA5QS1LN3dfTmF4Q1RnekktZ1JEOEptRUNnUDhkZC1tUHYya2l1bU9YdF8xNmNIZXdpUWxSN1BmNDhHSmc?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-29T00:02:00+00:00",
-      "domain": "DVIDS",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Trump’s War on Cuba: The First Test for the New Congress - Mother Jones",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdVhXSWdTQWhFQkUwekJMX2tuZ2hNUmkzRmpidk1MXy1VLVhGWm4wWHJCS3ZybWRpd2FGc1YyUXpkMHBJeWljMjJGLWhiX3NTY1UyeHhQX0g0WGdidENHc2dLTWNsRWk0YVkyS0JZRDk1Ym41UWxxVHlqeWJpUllGVHdLeTA1Z0NkSTlBWEdVTQ?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-28T13:46:54+00:00",
-      "domain": "Mother Jones",
+      "seen": "2026-12-28T17:03:00+00:00",
+      "domain": "WSJ",
       "language": "English",
       "sourcecountry": ""
     },
@@ -219,11 +179,51 @@
       "sourcecountry": ""
     },
     {
-      "title": "Cuban president says US attacks constitute attempted ‘genocide’ - The Hill",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYURSODRUUktqTVM3aTVCLTBMb1NLUWtQRHRvWU52WjZ3UDF6Qlc3SUZxX0lmVVRXcjhqWU4zNUZPejVGOV9SbEVmaE85MzlIdThMQWg1clpwN0k1NDVXRDZSTXA3S3dJdWhCSzh0UTFkUzNDQTl5Q2xWa2NHanBHWWR4Z3ZMYjl6TWpFdUE2Uy13amFTQUQzRWlsWdIBoAFBVV95cUxQNkh1dXZnMlFFSW1sci13R012ckhYVzBJdVV6TXpHcE51d1J1RmV3YnQ5dldoWE82Z1laOEZNU1dhNEh6NW5vcklwaDF4Nlk3UkhyQU1FTUhucl9QcGRnUEZDZXNid2dwOUx3Rk0wRmFpYlN6RWRfWXNoMkpURE1GS0dWdTNKaEV5UllLMW0yVk9aQkswbnIzRjREbWVSbmRl?oc=5",
-      "category": "GENOCIDE",
-      "severity": 3,
-      "seen": "2026-12-28T22:44:00+00:00",
+      "title": "Millions face flood alerts from Virginia to Maine - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUWJ0NDNLRThEdFgzY0dtdHpQVnJZWkc1OTNGRm8yWC1ZdWNQbTZWaTltY2lRdDk3RUVJODZLQV9RdHlTWDRzVmIxcFpxZS1JUC1lbk5jZ1hJem5rY1pZU01aeWxkanZ3Z1RXTmVrV1g3N3JQM0hpY3g4T1RGbXAzR3VpMFRNeElxc0FIdVZRajd2cHZZMzlncTkzMlAwNkxsQ1FtenpzVHY?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-29T00:15:26+00:00",
+      "domain": "NBC News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Putin admits Russian missile crossed into Finland in an ‘unintentional’ incident - NPR",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JN1JqdkZxalV5LV9DdDRPNkJ2cFhtSVZ6WWstbW1qVVM1SjZrM0xxT3J5T21IY0sxMl90WHJDeU0xSFE5a3NfMXFLLXpNVno3eXdvZ0swa244YVBXeW1PN2ItVDM2dDF4dlB0WURMdkpkLWc?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-29T06:29:50+00:00",
+      "domain": "NPR",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Putin admits Russian cruise missile entered Finnish airspace - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXQnI4NUhYTV9uWFBoTUxMekdxN3pCdDlXTURHRVdOZTZKd1pZbFZhQ3J0STFKU2w2MEdRVmJtYjROdjVRX2FneEIxX0QyOHRueXZyemlhSE0taWc?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-28T20:03:17+00:00",
+      "domain": "BBC",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Ukraine war briefing: Putin admits Russian missile entered Finland in ‘unintentional incident’ - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS1V6NnVQWVlUeWhDOFNDMlh0bFFmcHJObWVGU2dHVE81TUlwdVg0a2NTcWxTOU1zYmN0bThiZGRyc2VTTHZVQkplUUdvVjE0R1ZFbkdQLW5FWXloTnFpeC1PWnpwZXpjM1R3akpqWFg3Q3djd0Flc2tadEE1RlFBQm9zdHhsZVZtNjBRR0JYS29DM3RJdFlUcGttczdCbzNxek9WR2t3?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-29T01:04:00+00:00",
+      "domain": "The Guardian",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Jeffries says House Democrats will advance Cuba war powers resolution next week - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONTJfb3VCa2RtaVhXNUNLUTlKVm5iYTlTRTdyYVJUWGhMcWV2M0E1UjdhckFFMllvUVYtOC14b3YtejJOVTBiNlVJNU9PY2llcThtNzRBekZNYW8tRGlHQm9hTVlmZWV4SnZYNFdPQlFWMXdiU21fMmZLTXRVYXJZMjExY9IBiAFBVV95cUxQVkxFSWdPdkx1TE41S0VhRE5wM002RzdyXzhiV1ZOMHUtMldSRDV1MWc1S2duM29qLVIwaUFqa01zZy1iUlBVeXpzNENSeGFHWnBPM21nRC1JMW1uVV94c2k2QTUzaFRiaXpyQmZQRFJSa3dzazNnTDFGcnZwOE91eHhPTW9nQVNn?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-28T21:21:00+00:00",
       "domain": "The Hill",
       "language": "English",
       "sourcecountry": ""
@@ -239,12 +239,72 @@
       "sourcecountry": ""
     },
     {
+      "title": "Putin 'apologizes' to Finland for Russian missile incursion - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPckFZM25qN3N3LTZmcXlTZl9lZGRFZm1SbXVaX0lRS2hTSTR5UXZlQWNRUk4tQlpvR3lscXdRZVhrcEd0czBZWW1YYVhkTl9TVk85NTEyTnFqSnVXWWhYQ3Y3LVlMUkZVRDd3Q2RIQ3NyLUNUcXRqc0pkbnc1LTM1bk1BY21NZk5uZFdsWTBiS2xzclBK0gGUAUFVX3lxTFAzYkZvTXBIbWUtc2dFd0tZMDkxQmVsQVVIa3h0bVJfcGJzeUZGdWNoWDl4alJ2ZUExTGlmWjk5ZUhZakdWNUJTNHRrNEVwYkJuQW5icHBSc2FVVXVfdWtzYXZKcFpZZUszSjl4MlF5Z0c1eXNkVDVHZmdqUmRaNnpIbEMtbExkY1cwS1l3WFFUamxxRFo?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-28T19:57:52+00:00",
+      "domain": "DW.com",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Putin confirms Russian missile crossed into Finland last week in ‘unintentional’ incident - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcmN5bkg3eEZ0S1B4cjRMeTcxTXZoTmRua3RMakQ3NWptU0VFRVhrQWs1YlJqcmRGZ21CeV9pdFRBdzBiYnFLanI5RWVDQlNybV90bUdzTDZRNjU1aEN3MWZzblJsbTJ2WkZLcm5lVHlWU0NidWIwR29CMGlaTmxhZkZKaGJqUXlSeWdUbWtKczRPbGF3dHRhcElCTEpTRkFPb0RlY1F6aFBsUF9QSm1uNzhhRTA4LU1xNEdZ0gHAAUFVX3lxTE1KZGV5NWNKNTNGLVJuY3FscFJPZkxIaHdLTnhwbFdZbWpCZkQ3eGYtdDl5OUE5WkZFaVV2VFQ5VjNIRDZ5N3dpMHppY3RjVDF6RlJwc0pBQ3p4WE5DdGJqTG5qQUx6NDNBOHM4YnVubUdna1JhX01XOWtuMjJLN0hiVEM5Yk4yQlQ4d2VxSUtzRkgxaUU3eFdaWHM1QlBHaUxGVDVtbHJiSXZyZHBPelRiYVMxT0J4ck82NmY2ejBwZQ?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-28T18:29:11+00:00",
+      "domain": "ABC News - Breaking News, Latest News and Videos",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
       "title": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack - NPR",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLUZKN0o1ckY2TEIwNVV2V2FUZFBFWHVWZnd3SG1Ob2NGQXNzWFVEZ2NnRG5zWXFXR2p6a3VGSmQ2UllucHdYNGFyNHZnMGNpVWdCMnVOMTBjTzF0VTFSQjFoSUYxQnl0a0o5aEI3TDdOVmVmY2tkbERXZnlNMmx1VWZZRTRYQXVJd2hHd0laLThDX1A4RF9iMUtCOEFmTW5lV3hlMXVCc1ROZTNGaUdsaHo0bzN3VlowWUlaQmhaUi1Gdw?oc=5",
       "category": "CONFLICT",
       "severity": 2,
       "seen": "2026-12-28T09:49:18+00:00",
       "domain": "NPR",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "El Niño Could Bring Heavy Rain, Flooding to San Diego County - San Diego County News Center",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN09vM2hOaDRVSUF0cnNadjE4UU9ZRmUxVEZpMC01ektPYklxdUdYUVdMVHpxQ2hqMVE5TnF5eTl6T0FOangtSFZ1YzNwM19BdnFrR3RVbTF2RmFRMTZjRGpITGtJRnZXbEI4c1E5ZjRNUkM5U29LTms1RlFjY0gyZFBMZlcwU2hmaUFycFJFV1dRYTRkWVN2YtIBngFBVV95cUxQZFVYc0xlMkpheXZOdW92LXR0OXhiM0Y4QVBSMXJLNHNQZm9oUVdDejVoT244TGo5V1lXZHdhZXI0NHE2d2tKRWtNSTVNTlVfel9PTzhOdmotam9CbGNPQVpkanhURWpmNmZMRGZaQnp0YmgtOHlUZEpBc21HQnE1VEpaZDhuSEg3SGVrcmIzcUlVNUlxUFhFV0p4WFBfZw?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-28T22:38:32+00:00",
+      "domain": "San Diego County News Center",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "We asked military experts what to expect from Russia's war in Ukraine in 2027 — here is their outlook - The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHZoRFZuNGdFeXFWd1BmV3hxZTNNRVdaOXFNeUFlZ0ZXZXZLaG8zYUNic1V0NnRvT01LUmJJUUNqOW8xVWdid2FWNWQ2OUltd2tNbHdXUnVGaVdvMzVUMTg4emxTQnplMlJIUkZEMUt0MUtfbmd5VTFoZUUzeE9mbE0zTlBVU3k5NnpBWFZJN05iV0hldWYwaDI4WlV4SmttWG1kbmpSWGhIRTI1bzc3TG0xNl9RTkw1WmJINURnR213MHFJU2c?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-29T07:18:16+00:00",
+      "domain": "The Kyiv Independent",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Cuba strikes spur Democrats to seek limits on Trump's war powers - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-28T21:41:01+00:00",
+      "domain": "Reuters",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Russia's Vladimir Putin acknowledges missile crossed into Finland in rare admission, blames \"technical malfunction\" - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbnNab2VKeERvcmlfWDdXZzgySjYtVmRzbXZVU2kzenpPd2FYZjdoQ1hfNlVPREtoczBxM2NYYnB5b3BIMVVkSWNkU2c4bVNXb1hYZ0NZM2dUR1ZGR1VFc1daNHpZRC1RWENLS1l4V2NtQWpWLVpaSm91SFY2SGxoQ3hVUS13Z3ZZb3c?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-29T08:19:35+00:00",
+      "domain": "CBS News",
       "language": "English",
       "sourcecountry": ""
     },
@@ -259,122 +319,32 @@
       "sourcecountry": ""
     },
     {
-      "title": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident - AP News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-29T00:07:00+00:00",
-      "domain": "AP News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Pennsylvania measles outbreak update as of December 28 - Outbreak News Today",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVnZSWWU5R3dSelFNTHRSZ0xjeWgtcmlYVm1WeFp0YkFnUUFMZ3h5XzY2VVMtUmJfLWJDbk93bjRpaHpJWUl5cVdRQzZGRDJmelVjeWpBaVdnR2RiT0pfUXphOWZoOENucnl2RzU3VEluQjRWcllPUmd0QlNwbm15UUwxaw?oc=5",
-      "category": "PANDEMIC",
-      "severity": 2,
-      "seen": "2026-12-29T00:26:16+00:00",
-      "domain": "Outbreak News Today",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "President Stubb in telephone conversation with President Putin - www.presidentti.fi",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdVliWFhpWUpIT1VZREJMcHl4czgzYVN1LXltYldCbXlrZk5sc1ppNW5rX1lDTTRoOVJUUzVlcnVINHRoOS15MFdHc3lMaG1BT2JBSDdpNTQySkZuSlloY0NaYkRTelh0R19LVE4xNHN4M3U1Y1RYdzIzTmRpTW15blRmWVZqcG9mT3BjOFFKSzdJc0xJckxvdA?oc=5",
-      "category": "CONFLICT",
-      "severity": 1,
-      "seen": "2026-12-28T15:35:00+00:00",
-      "domain": "www.presidentti.fi",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "NMCSD becomes first Department of War facility recognized for safe use of AI in medical imaging - DVIDS",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa2cwQTFLWFp4d0ozaWJRa3F6RWNYemJDWVU0RjZsSTZ4WFZwRVhPZVhURWhrUUFFQWpmWmRXajVEYk8wWWFJdUhlWS10U1FPd2VXUTNzb0xlckRPaEFDNVdDTUREZV9tVXM3NGFRU0JWeVp3S1QwUmFrZmN3R1F4bk5OaTVzNS1nUU1DdnJxNXFSN3M4ZjU2VHFDVWl3RGZzZXdsVktzYUVJb2FjQW9PY1I0a2Z1XzhOOUhN?oc=5",
-      "category": "AI",
-      "severity": 2,
-      "seen": "2026-12-28T21:43:00+00:00",
-      "domain": "DVIDS",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Ukraine war latest: Putin confesses to missile incursion in call with Finnish president - The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU3kwUUFpX0F2bHRQWEc0azh6U1RaODVMbGxDMUZqUVpheHM2cnF3OFdWaGQwRGl5OXdpNmsyQUNvZVVrVzdqM0xBNWwtYlVjSUQyVHRmLVJmYmZWSlhUdUpqd3d0d1M2eWMxd29NUGxNaWtRczF6NVloU25YWXVWRTJpR2xFRU1SVjdiUDF4TmhlUDl2UTlIZUdNWlBEaEZ4VzdnXzBQdDVYdXRkbVNhS2lYUTh6QQ?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-28T19:17:30+00:00",
-      "domain": "The Kyiv Independent",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Opinion | Trump’s Cuba attack is a war in search of a justification - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0RxVjB6Mnlqb1pqOElrNllhLWdpU1phcFRMTE1FbDVfZXpRLXIxRUdwV2xlV19kalVycldMalhvYzNKNzJRX29Cek1EU3hQbHMtQ0F2S190Y1ZTa1dsQlFVall2Q3ZScExQYnF1UFdKM0dMZkZGeVpfZlJOdnhBcFlhc0ZVMlViUm5SUm1NUnVjNTBkbnlkWXlDS2tueVU?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-28T11:09:28+00:00",
-      "domain": "The Washington Post",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Top Democrats Respond to Trump’s Cuba Attack by Arguing About Procedure - The Intercept",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeTVydlZUMlAxeHhqZllfaThPdmxKQ21FRDBpeF9pSU5fcmdRWXA2dUlGdmRtbHJZQlNOa2pyZTItaGIzcUdPTGdZTEdmZ0JSck5idGlxZXFkTmFMR3d0a0E5ZU5lRkd6ZTVPd2xSbmFwa3pqcm02eUhnMnhFNnViYm15OA?oc=5",
-      "category": "CONFLICT",
-      "severity": 1,
-      "seen": "2026-12-28T18:06:53+00:00",
-      "domain": "The Intercept",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland - France 24",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVlV4Sy1rMl9qZXFkT1Q5NjZUcEZGZlZvU05HbkF1ZkFqZ3FmZ0ZoVGNnUHo3bTJfNFBNYU5HTGF1bVhhdXZNT1hmTGRqY2ZDRlFEZjdZalJvdnZvdzRqd3p2U3U4Y2JzeWlRTXdRZVloZ193am1RUHV0Ump6ZHVrb3ktZjdFT0FBdTAwOWlacWl6V3l6aHVwaGhOaXc3VEM0bHBTMGVNMUU0OUstMGNNVmY5ZHFkaW5xWGZ3Yi1OdW5mTXl1?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-28T16:27:24+00:00",
-      "domain": "France 24",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "New York weather includes heavy rain, strong winds and coastal flooding from nor'easter - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZjhrakhGelVYZ09RS2RmT3VoZVNEWFUyUWVlaXp2OXFhTWIwdi12Zi14R2N0SWV0T3NfNGtyd1pHd0NBVkxtc2c3RDUzVnhRRFh5aXZHTVAxaTJuY1JpQjBkaTFQVVJEN09uOElEUjZoT1UwVDFrVzVZVk05WEkyZ0c5LWt0ZnhyeU1VOFhSdHFSbFdCeDNVQ0RRaHdVUFFDN3c?oc=5",
+      "title": "Severe weather prompts flood, high wind and winter storm watches in Madera County - ABC30 Fresno",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT3RlcVVudkhBWTJPMVB4N1V6c0U4bzh0em9FYWNWd3BVeTcxTUMybUhNeWdya1U3d3dUM2dyM0RjM05qeHNBb1JNZ3hTN1YxdGxwOGlGeVhyeFh3M1E1QXZteF8wb09OQ0thejVJclZJVHc5UXFMVm5LQkRQYWUyUkRTX3puRDdESG5QWEh0ZWJka0VwNk1LWWRwMTlobEp4QjJhTkl0TzZFd9IBrwFBVV95cUxQSm5aQk5VZ245WVVuemZmT01NUmhZaTJ0Zm9CNjRkblEyeTg0OTczWV9oMXVTMFJOdFRMX1dsRWNreFVWVVNvRkt2VmFnUlZHdWlYZVJRM1BCaTFpT19hcHpWOHd5ZFpZOFZKRm9VRVkwTWg5dVpTNk5NeWs0M0xQUGtubUF3RjJ5bng2VWdUX2VtM0xkZFhVYk5GNHQ3UlZPeWRscWZ3YXhETl96VlEw?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-29T00:29:01+00:00",
-      "domain": "CBS News",
+      "seen": "2026-12-29T04:59:20+00:00",
+      "domain": "ABC30 Fresno",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "The Crosswinds of the Iran War: Ukraine Between Opportunity and Neglect - Columbia Political Review",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PQmc4Y0k2LXd2OEhfWmpUVXlSN29rZndpeU9oUmFfak1DZ2hMb24tZks3ZWxtd2pLYTVaVm9aRUlKVzZhV1M2OGZoczhRcEstS2lfdHdid2hycjdIU3o2dHpERjNZLXhmZmIyOVE3UVlDV1ExaEtJWnQ0aw?oc=5",
+      "title": "Burundi Complains to Russia Over Recruitment for Ukraine War - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYmx5enBUYU44cjU2bVh2cGdXLW9sMTBiMnBoai14bFZZaDV6Z1I0czFRaVAwN1pxZHpvSEFHdnBFeHJGYUJVSWluWlFrbWp3TWFSVEV4VVJ3ZDVWbE1INmlMbzYycXpoRnk5ZDREZGhsc1RXZ1RicEp5ckI1WjJkRGhBZjR5SEdLQ2c5aHVVUmNfRkpza1o3SkdGaTIwcC15enYycWtGelJHU2xWaGFWSA?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-28T23:30:31+00:00",
-      "domain": "Columbia Political Review",
+      "seen": "2026-12-29T07:12:00+00:00",
+      "domain": "Bloomberg.com",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Wildfire Smoke Paralyzes Airway Clearance - Respiratory Therapy",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY0V1SDhzQzJMLUY2VFpxVmZLcXRZRWY4VnRCdjI0N3puNjJFeXVSbmQ1dW8xaTcweWpncGJZOUhEWDZSNERObUNFcGY5UnNJTVY4RTg4dUFoN1NsSUtOcWtCZkV5Ml9vM1B2QXB2VG9TNXp3MFh1T09mU1NldURHVHFRMHNOU252c1dTSUNJLVlqOUV4clUyc0ZGWGprc1pCeDB5b1ZTX1JoaWFYV0UtdGxISnJUbFJ5YmhjRkRqbXpjNTQ?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-28T19:58:11+00:00",
-      "domain": "Respiratory Therapy",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "After civil rights wipeout, Harmeet Dhillon returns to culture war legal group - Democracy Docket",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcnd0dnhWdnhuZE9aelp3MGRRNHFEWGxfY3dpOEtEQ3NuaUpsQ0dKelRmS2JtRzNpdDJmX1hhMTJCX2VpejlROGRRMUFKdmpDazh6SFVKXzBHSkkzWjhqdF85TWQzUEw2YXg4dGVSYjhKUFZNZ3lSeUQ2cnBfV1dUeHp6eFlreFdQOXVPdmQ0RWZ4aGdQMGJuMUtEeEdVY0NqTHZuS1lnZkZCUFoxUF84Nzd3akRoSTZkenF3c1Vycw?oc=5",
+      "title": "Newspaper headlines: Trump's 'Cuban missile crisis' condemned - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zYU1YMklYRVpzSGNuSmFVMl9Dd0QyRTdLQnhoNG5pWEV3NjNLbFZqRElqaElxdjZlTkRiUXV0MWlyM2JmcHFYQlNvbmRjTFE0NGRrTEZocmJzLVU?oc=5",
       "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-28T20:37:24+00:00",
-      "domain": "Democracy Docket",
+      "severity": 1,
+      "seen": "2026-12-29T06:13:22+00:00",
+      "domain": "BBC",
       "language": "English",
       "sourcecountry": ""
     },
@@ -383,28 +353,58 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM0VTWVl3cUwyYVJIM1pUU0VVQmdiWjdQcG0yY3A3NVhIQlRBWUtCMy1VZ2QzVVphdWlrckI4MjlPX3lRSWhQLVBKSG1ublY0VTEySU5UZV82RXhUYVBuUHVzSmRqTEltVmJyc1NxRFdrVlRjaDdWdGlTeVhCSjBXR0xlTng4Umw5VGtBdWFnRWtHS1ZEUHpRUV94UHlHZHdaV2pCTjFJcjNrWU8wdDJoZV9Ub0NHbEpoV1VsbGdLLTJKckhYX0pHZWJR?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-29T01:01:15+00:00",
+      "seen": "2026-12-29T03:15:15+00:00",
       "domain": "WJAR",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "UPDATE: Flood advisory active for San Mateo and Santa Cruz counties early Monday evening - Sacramento Bee",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ycUl5LThObkpkeHlaRVBMREVTWlVicXNVdHhiOWlXZlBqS1RCTlRjcjVwT0EwcDBnTkotenIxWU9xTG9jS1BBNHNfVUltdmthbkJpSlRwRHVvWlI2RjktdDd3d1p0TlQ4MFc2WTlYYw?oc=5",
-      "category": "DISASTER",
+      "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBIR3BzcDJpdlFiMHN0dHdPUlRXU2VhTE5fWjEtQUtlUjBycjNIRnVGdTBIMUxCQU9KLVU5ZmdmaXJnVDh4TmIzU2pWVENLN3l1Nm8wTjM3RHN5U0V1bExKc2E3dUc3TWFackZRQ0JUMzdOX1c3SGNfMlpSUk1pb3JldUpuUkxvZnE0VGdnNzJYX3J0QXdtX0NJOWF1clNoMmtDa1prZmVnMDJaUWF5LWhQTWRPS2I3WmVnV3I2aDVudjVxbVNtdQ?oc=5",
+      "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-28T23:29:08+00:00",
-      "domain": "Sacramento Bee",
+      "seen": "2026-12-29T04:13:32+00:00",
+      "domain": "Reuters",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "San Antonio Cuban community reacts to U.S. missile strikes on Cuba - KSAT",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTUNLT0JCblRtZEpXeUpIRkt5LW9NaHlsa2FDLU9XRlQ3SXVhbklnX3dpdTg0eW5XYmgwOFN2UUtYYUdyTHJwS1dpREg3NUNHazNGOUt1YWtiT1Z6cjh5NWRDYXJKX0tmSlk3SHd1MlcyRlFabnBvMndHVmtTdVVXT05XYjI1MjVkY2pTdmJlMXRFSEhnRl9CV1RqeTFadFU3NUw0a1Q4MzFrQ1Y1?oc=5",
-      "category": "WAR",
+      "title": "Exclusive: Trump warns chip bill could lead to World War III - Axios",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJR2pDNEdLOGNzbnRBSEpuQUlDcll0Um1STGxaMnpkemZUazJOWXdScER2bzl2WHBPMmZtQlJQS3JyQlVfMWozMmhjWEdxRjJxdm1JWmpLVjQ5eTkxVnczNGlkOHAzYWcwUUM1bw?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-27T21:59:04+00:00",
+      "domain": "Axios",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXBVNGFheU5CWHE5ZHdVSWo5SFAxT2docUlRaE5kME5jdlBxX1lRVEVKZm82a3FpTF9TUU9YNUFQemJXei1RMzA3MDh5Tk1zbFZNXzNVMVJWejNVZ1Vtb0wta1VuRnFGcXA1Q2ZUUWdJZzM4MHdMNGtlYTY3WkctVVIyNmNTZmNkSnFnS3FKZFMyWEdtWlphX2ptb0VnUHNaeWtzc9IBqgFBVV95cUxQYlc5dkJnMGRjaUtQbkJZTDhJUm5oZjZmZTJrLXFaYkJEVnpnUXBEQWtoZXR4SW9UckhXWm1BdndaQmdGWm9CT0F3Rmphekl1Z1ZtY3V5M1FjOTU1Yy1vMk9pb2p5WTFMZnN2ZzBtcXY1bnp5MnFIODdqcmV3cTlQY2RGSWt1RHJFZlVQc1cxZHE5b0xCVnRUeVJ3dlpCejAyWFFXWWp0QVBKdw?oc=5",
+      "category": "NUCLEAR",
       "severity": 3,
-      "seen": "2026-12-28T21:53:54+00:00",
-      "domain": "KSAT",
+      "seen": "2026-12-27T13:42:06+00:00",
+      "domain": "CNBC",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "What goes up must come down: Navigating home elevation after a flood - Cascadia Daily News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWGJMZC1HektTZ21vQnN0YmEzYVhXanBxOXNBd3ViTzB3VXRMd1VpVlFXQkNrV3VzUm5TcTFXem9ia0pDckVXRFdPNENRWmRtdWxnTmdqUC1iMzJ4akswLS1mMjFibWhFdG9FUnJ6R0pfTHkwSlRRWjlHcEExd005SThyOUhhYnlGZHZKdHR0NFIyMzVyZWNYVWVneXo4c2hxNVN6SVo3akdkMWRXYlFj?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-29T05:06:25+00:00",
+      "domain": "Cascadia Daily News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Ukraine War, Day 1,769: Putin — Our Missile Entered Finland’s Airspace - EA WorldView",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV19kU2pzR3M2RXB5eUtaeG9qblhTZGtlZFBPdEplU3ZDbm1lU2N1MnA5VW96eGEzemI0UUNZQng0cTgySEVGY3VCcTJYMXRVdUNYUkZVUkFsNUVCSlNwbnYyaEoxZUFwZ09JWlZwREZFMVgtT29YdnZmcjNmZGRQOGxzRTRVYkZzRWxLZDhSWGQ?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-29T06:51:39+00:00",
+      "domain": "EA WorldView",
       "language": "English",
       "sourcecountry": ""
     }
