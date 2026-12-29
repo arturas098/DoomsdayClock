@@ -1,13 +1,11 @@
 {
-  "fetched_at": "2026-12-29T18:02:37.805491+00:00",
+  "fetched_at": "2026-12-29T23:39:30.328412+00:00",
   "source": "Google News RSS + LRT English",
   "query": "(war OR invasion OR ceasefire OR nuclear OR missile OR \"terror attack\" OR pandemic OR outbreak OR bioweapon OR genocide OR earthquake OR tsunami OR wildfire OR flood OR \"artificial intelligence\") when:1d",
   "source_status": {
-    "google_news_items": 0,
+    "google_news_items": 35,
     "lrt_english_items": 9,
-    "errors": [
-      "Google News: HTTP Error 503: Service Unavailable"
-    ]
+    "errors": []
   },
   "items": [
     {
@@ -71,34 +69,344 @@
       "sourcecountry": "LT"
     },
     {
-      "title": "Lithuania’s PM says Russia may move some forces from Africa to Kaliningrad",
-      "url": "https://www.lrt.lt/en/news-in-english/19/3147264/lithuania-s-pm-says-russia-may-move-some-forces-from-africa-to-kaliningrad",
+      "title": "Congress Must Reassert Its Constitutional War Powers - Brennan Center for Justice",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2hiVmhWVTI4OTQxdExYOXRkcW5TbnRKRWFnb0RuS094VGoyNW1Oa0hLM1drbnF4LWplT1kzSTVpRFpQbXBuUU5aTXJTbTJFdW1FY2JHMHRRdUNBOGNlVWR3Nm9VZ3REYUV5Zzh3RjFUR2liRlVCTnQ2a0VmTmc1bnhzV1dQTi1acnQ4MHRiSFJfOTdXOHFTLUE4c1NneWdFRW9FaVVCbWNXSHJy?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": null,
-      "domain": "LRT English",
+      "seen": "2026-12-29T22:37:03+00:00",
+      "domain": "Brennan Center for Justice",
       "language": "English",
-      "sourcecountry": "LT"
+      "sourcecountry": ""
     },
     {
-      "title": "Lithuania must maintain diplomatic contacts with Belarus, foreign minister says",
-      "url": "https://www.lrt.lt/en/news-in-english/19/3147125/lithuania-must-maintain-diplomatic-contacts-with-belarus-foreign-minister-says",
-      "category": "CONFLICT",
+      "title": "3.1 magnitude earthquake strikes off the coast near Redondo Beach - NBC Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUG5vYktVZWlNMjU0Y01LTWIyNUJZTU1Hd29hcG9janhlYWVlSDV3SkpOY0NvSnYzRm9CemIzcG82TXdxSG9WclFnMnVUVmFsMVcyZC1RSWU5aWowM0t4dmxnZWxTUC1VcVRDVzVRc3NjV3ptUTVPZUhEWEJZS203MTYxYkxRT2JVSDdKd08xci1ENzdDOENtQXlrS1pZdTB2OUZRNnhSekE2RWxlQlVDYmVUc2FqUdIBvgFBVV95cUxQeWtwM1lWMTEzeEpGRy1NTndaNTJncC01eElmRF9FVmZLQ3BGWUxlU2RmcXFCYkxJVFBIb1h4NC1YaHJwbjR2bmpkUE1wMFAtZjRPcFVrdVB4NjlWZ3ppdHlJaGVtQ2hJLURkM1kyTFVJUmtycENBX0ZNamlRQmc2N0FtRVhUT1ZrUFlKRzNOUDJ6bVozUEpsak9SQlo1RDZFS0tWakd3REprV3NrNk5nbU0wZ3BRVEppV2tQOG5R?oc=5",
+      "category": "DISASTER",
       "severity": 2,
-      "seen": null,
-      "domain": "LRT English",
+      "seen": "2026-12-29T14:37:30+00:00",
+      "domain": "NBC Los Angeles",
       "language": "English",
-      "sourcecountry": "LT"
+      "sourcecountry": ""
     },
     {
-      "title": "Russia is baring its teeth over Kaliningrad. Don’t mistake that for a bite – opinion",
-      "url": "https://www.lrt.lt/en/news-in-english/19/3153177/russia-is-baring-its-teeth-over-kaliningrad-don-t-mistake-that-for-a-bite-opinion",
+      "title": "Putin admits Russian missile crossed into Finland in an ‘unintentional’ incident - NPR",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JN1JqdkZxalV5LV9DdDRPNkJ2cFhtSVZ6WWstbW1qVVM1SjZrM0xxT3J5T21IY0sxMl90WHJDeU0xSFE5a3NfMXFLLXpNVno3eXdvZ0swa244YVBXeW1PN2ItVDM2dDF4dlB0WURMdkpkLWc?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": null,
-      "domain": "LRT English",
+      "seen": "2026-12-29T06:29:50+00:00",
+      "domain": "NPR",
       "language": "English",
-      "sourcecountry": "LT"
+      "sourcecountry": ""
+    },
+    {
+      "title": "House Dems target Jan. 5 Cuba war powers vote to rebuke Trump strikes - Politico",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY3ctSTFRYWN2cVhnR2JHTVNRODNHdTN0QWVNbmdYSWNFX1NYOEFPM1ltdTdqNXM0UFRoS0cxOGJhRUJ1Y3NzcVF3dlVWU0lVQWw5UE5LVHNtN3lHZmE2aThuOXB4WWJRNXYzT0dsLWlWNnI5TnNvTXBRN1hUTjZoMXlR?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-29T18:34:00+00:00",
+      "domain": "Politico",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeUstRGpNOXEyMGtyVi1kSFR3cGRiZUpBeDB6NW1TRW11RGRUZHhtVG5xTkNvZnlfWUZmbWFCZDl2azk4YWtoRS1KRkpUSXgwUzJRQjBZMXN4TjllUTdPelVJcURETW9hd056dXZBUUtGQS04dlBOcEpYWWZ0VXdyelJBdlZpY3A4ajhhZE9TSVQtSFM5dm1ULWFPREk1V0pGZ3lNazZ3UF9oSU1SanREZ0JR?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-29T20:42:37+00:00",
+      "domain": "The Washington Post",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "North Kona wildfire has burned 1,150 acres as firefighters continue Tuesday to protect homes - Big Island Now",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLTdGLWxJeW9FYWZZM2ppb0wtTW9seWJaaENNQVFDNGhXaXRwcDR3XzRmVi0ySFZrQ2MtQ1ZPMjVua0VUdTZfUE01MWV2UVdZUjM2bnBTQUZrTXpEaXVjOURTU2VtYWNySlhiSjA2WUJybUNaOXZnNVBvQ2VKeFNOU2psY0FoMTkybmVocmRXRHdHVklxRldPdlBrVU9NSkxGM1N2Tk51bUd6blNVeHEtYWlQNkZxUXc2SUlJUFR2QnNBdV9NZG5wejJhTTIxcmFFeGc?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-29T20:47:55+00:00",
+      "domain": "Big Island Now",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Europe must act to defend against Russia’s escalating information war - Atlantic Council",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYTQ2WG5OSDJlM1JfYzBMX2t0NXktYkk0ZHZXN0V6YWZlOXN2VVNNMW9nS1JJSTgzeC1UWWE5OFg1TnVDNXF2NlBROVZiZkQ3bGFGZE1pX1ZPY0dtQk50VlA0ajFrUEQ5TmVDOG9NbVl0c1BWWEVJdHp3eEhzV01PSk5sOG05czZRWEF0d1FjVnFOckxDWngtblFrTDRhdFRrUzBITHJhc1N4VEJzZ1E3YTUwYUNtR25XU0pHaQ?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-29T18:19:00+00:00",
+      "domain": "Atlantic Council",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GRGtWVl9zVUllWWhqQXByXzZKMlQwR1pjbTdoSENYSG9pTGlMVHY4YjVBb25yWXpHbU1ja0h1VUNyaHRWV0pMVThodGRVVkY0Y0RtM25UU3oydk5lLTR3QWdBVEYyUFZpNEJzSndqdw?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-29T11:31:00+00:00",
+      "domain": "The Guardian",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Putin’s rare admission raises new questions over Russian missile incursion - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdV96WkppNjRlSlB2Zmx6V01GS1RTbEMyTDRhYVRYUVRUakw3QW9wYW9oSTF4TnJXd082TG4yTUdiS2ZJbVB4NU0yenVydGdBeUxFR2sxeGh6V2RTa2oxMlRhTjBFX3g4bkVRU2dXdjktQWJrZU1oZG1aUzkxOFF0b29iMXpRcXhzaklXcWQtS2NRYlExMUdHdjVXMWJqdUVudkx1b0NGeFotQ1JGUkR6QTd3?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-29T13:23:51+00:00",
+      "domain": "NBC News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Nearly 2 Million Orange County Residents Expected to be Under Flood Watch - Voice of OC",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTTU3Rlg0X3BkMExjUWpZOUE1UXpIVGtweVA5enliZ1NQalBKTXIxdzFUdUZJTFg4OEhfN0UwUmJnLWtMZ3RUTTZzY1VGcllydm45R3BiSmxTa2VpeEU3Uk5hNVRuUDNnQnlZUkI4djQ3UU9nNGppQ1ViSGdEdmdVMVBfYUlYOW5UMDBSaHF6bFY3THBuQkpQUHIyM05NVFVzU29TbV81aw?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-29T19:18:02+00:00",
+      "domain": "Voice of OC",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Putin Apologized For Missile Over Finland. Here’s What We Know - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMXNFYk53NW95eEdhcGNOSmR0YUczMUUzRjRvZzNwUzRxcTdtemNwTkNaTWdjR2lYVWpwZ1dXUFg4SHZEaDZBMWVBYlRoQjh2dGQ3NS1kakoweHlvZlNJd2pnZ2VCMUhiOWFXT01wYWFJbUQ5c3dzVnAxcnJJSWxsX09lM0RoNFg2YS1UTzdQOHRiM0E?oc=5",
+      "category": "CONFLICT",
+      "severity": 1,
+      "seen": "2026-12-29T19:02:12+00:00",
+      "domain": "The New York Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Ebola deaths near 7,100 in DR Congo as healthcare professionals work to stem flood-related cholera outbreak - CIDRAP",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQODJMclA2TFpnWnkxQmxrMFNLVk9faVJ5QmNtLTNsbVVnMExCUzZjRnpxV2Z4dHBSY3RhdWE1VzVHdkhhYmZFU21KMEpEOGl3eEVKN09zc1g1QWVjVENUZ3dEV3pZSnQtNHlrUzFpcEhRamdMRk0tZUJGM0YtZnNpam9GMkR4bTV0a1h1bEI5R2kyVElWLWpxb204SDJBVVFkcTBweHotdUwyS3VjM2dDT0Z0VThyblczeXVTekhn?oc=5",
+      "category": "PANDEMIC",
+      "severity": 2,
+      "seen": "2026-12-29T20:34:00+00:00",
+      "domain": "CIDRAP",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Most Read Cogs of War Articles of 2026 - War on the Rocks",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV283SlJEV3R0b1VCT0ZkZEo0a3A4UVVtUXVFZlc0SjAtRkJOM0xQMmtpSVZBZlhjTWhWUmFVWjRBOV9pS05pdzh4NnBuSkJxRlRKTkVrQ2ZrZGZJQS12cGJkRVYxU0hlaWhXRWN6dGE1QVVmcms5dmE1blZkeW1hb0NjWQ?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-29T09:02:12+00:00",
+      "domain": "War on the Rocks",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "This algorithm can detect underground nuclear testing - Scientific American",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWFY4V20yd0xPUGIxOGpXZG9OUWdyYmtzeFFsTkh2UVVfZ09EUkVvS2JHa3Bmd0F2b29PVW1TMEplTU0xdVNyX3FRRWtZUkxRcGhDTkZoNFE2Z09vNUJPbmZqY1lSekNuTDJzV1ZHVVFXN0VHMzRiNE81VjRIdlM2RkhaeDM1QklLbVEteTBQZ1BfeEduWVRPOUtqSmZqQQ?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-29T19:00:00+00:00",
+      "domain": "Scientific American",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Flood Watch and Wind Advisory in Effect due to Widespread Rain - City of Santa Clara (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9seUpzR3pPc2FYRFoxZU5lRE10elRVekdpdnUwTmVvN2FLb3pxdU5wdEsyV3ZwX2d6aFVrTUNva2xfZ3c3T0ViV2w2MFEwcVY4SXZmTDZPQkRzbG0tbHh1a2FQVnhPbjlNTWt5STF0OFpIMlk?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-29T20:40:19+00:00",
+      "domain": "City of Santa Clara (.gov)",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine? - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSDk2ODVpUFo5Rm9VUl9KSldVV0x4UUtZWmdJbzRyeFZsNGdubUVpTERkN1FFbWlmaXVOeFNOVWhBaEwzOUVXX0gyYlVqRktRZWc4dGJhMlc1UXhUUHdQbTdjcDVfQXFGeHlBY2ZSenB0SUs3dEMwZENZNEZCTUZXSmNKVzd5NzBXRGxqS09JVGpqbkp0TnFLdThLczFLRFp2YWfSAacBQVVfeXFMUFBRdUY2Vmo1bWtmZm54V0dMb2ZrYVRlT3h4Z1FnSFQ2V0xWT3RWTi1peHRZWXZQX3NuSWZxWS1PX2p1YjZUSV9Pb3hUYThTT2pIOUJWejN4U0VDVm1LYlNWcHdVTndDUVBUY1BwRFNWc3Y2ZEdUQ3liSkFrcU52R2JYRWZzWktqZGJlTXhRRzZxUm41RXliSzZtcWFxNTVEQ19GbFc5eFk?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-29T21:47:09+00:00",
+      "domain": "Al Jazeera",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Why an Air Force officer left the military over the Iran war - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUzllVlhvOTk3SXFtajdOYVBDN1ZhUGxrTGExS2J4cm80d2dsNFlwMk5FNHlLNjFlWVBjMWZ0TW5ZRy1PTFlsLVRBeWdhNjFrdll5aWt0NWRSa2lYU2NGTTcwcGNwdlhCbW1TVVY2UE16ZF94TzJlNlhNWkV3ME1OOXVtNVgtbUxJMXM0cHV2V2tIcHlEX3JjNnVZX1VhWnRWYklzNw?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-29T19:00:00+00:00",
+      "domain": "The Washington Post",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war? - NPR",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeHhBSnhxb0ZQdWxCdDFSd3c3ZUY0T2dPaDNESWRfQ3B5UkVUYm1UOGNkSjAyN01PSmU1bnVzcFVwWTg4WXN6SjZVRlVMWmI0aXNNSkhRTDVvTVdPbERXRjNRMUZkM010czFkWUxxVjFQOV9VN0laZzl3aVBZcHcxWXdkMkFycWFqS2ZOTG9GNXhrRnZVT0g3Y3FoU1JpVVplWUpFTGlRc3VQY2JRQTdndzRwWXgzYmd4NWxKcUgxUQ?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-28T19:30:58+00:00",
+      "domain": "NPR",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Trump blames Democratic attacks for failure to reach Iran deal - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYzBJaGJtemFjakZCd3ZEX3MzdFd1a2J3YTB5bXBWQXYtVjZWMVphMW5fR1pzV2NjSjJuazZ3YkR0Umt1VVgyWkZjdVI0SXgtZHFQUFlSVkpaWnF1UXEwOVg5NWlKM2VtLThGXzRoVVNvRnoyVHYtUnltanpnc1laSV9RVlA5a3lEYVZ1Nm1aSFViM1J3emNYUDZn0gGfAUFVX3lxTE1JZXlBdUJwSER4RDZaWG40SHBIUEl4TkRhN0VBelMyV1dZc3ZsdTZBbUhoNmtDUjltVy15SVVVeFF5Z3B3MzJySU82bHBqaGJEWkVUTXZnbGdRUEdyUDlIcUp4OEVVRzVIR0lROXZQZzl6RjVyOG1rUW1tS29jcE9rMjNVdWNxbjdpSFU3S19QcTcyZlRGd3NxcTZwWmhFbw?oc=5",
+      "category": "CONFLICT",
+      "severity": 1,
+      "seen": "2026-12-29T16:22:00+00:00",
+      "domain": "The Hill",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Video: How the Rush to War in Iran Led to Deadly Consequences - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaGpzOXBqY0tZOUN4NlFhTWhEUVRmQ1ktVFFNLXdCUlJoRW5UbGZFMVFhaG03ZFpNTW9qZE8tV0JWNlNhOWJyQ19adG4yNWlGT3dEcENWS1NFS21pMkE3NmdIZG83TG4zbzYyVEFXUGRFcGpONmk1Y0Z5cG12UWpMR1pEMEFZdHJwOFhTVnQ2ZTJOaDdkQ25DZlVXX3V1MWVhUDBvYXZmYTFrNkk5?oc=5",
+      "category": "CONFLICT",
+      "severity": 3,
+      "seen": "2026-12-29T10:01:52+00:00",
+      "domain": "The New York Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "The chip war has entered a dangerous new phase - The Economist",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM0hHZkF1SGZLRUR0STZaMUhRQmNEYmV5MkM4WDYtcFZ6NGlxMjkzc0RsZTdSbGhTOWx0THZuZ21YWXljd25OcVlUbUFZR3JJQ0RkR2RaUklfd1NnOUQxcUdPWWx4M0pTWEtiMWpXT3AyVlhFNkxEcjlTTzV1bThobGdGb3lSNGJDbExVOGsyN2R3VUl4d0xJ?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-29T18:33:47+00:00",
+      "domain": "The Economist",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Bay Area storm: Heavy rain, damaging wind and coastal flood warning - NBC Bay Area",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN0lyNVhkRXRlR0pNTmJJZDNhSi14TWpxamxNZnhKZk9fZFpxd2RONjlzR2ZWN0lONDAxREx4c01ZX054MDhTWGJyLUpWYzkzRU9oMHEwcUtEUnp2a2E4Vnk3SnMtLU1GdXBUTzEzUUVPczJvU3JmRlF5Z2ZzZzlCNDZUOURUWUNvZ09kRDYzbTZDbV9zb3VldtIBoAFBVV95cUxNb05iaktub3FrbHRJMmw1RHFTbG1MaE5URlFSd3JMa2xLcGJxekoxbmtxclJjYS1wSFFvWVNDd0xEUm1uOHNyVE1zaWEtZDhfb0R5ZzhHS2lrQnJ0V0hDRElubnFSdkxKZldSQldfMFhpWXMzNXFqdmJWQm4tWlQwaFZtZXprS19JLXpNSVRRZGVpdWxpREE3eEhvR3Zjb0pP?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-29T14:39:45+00:00",
+      "domain": "NBC Bay Area",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Putin insists cruise missile that crossed into Finland malfunctioned; analysts are less sure - CNN",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVX3BQLVdzU05UT2pCUnNiaVZpQ3F4VjkyXzhUOUowM2dXRW1VbXpvejBUUlNhaWE4c1FqOUVmd0hnRW1PMGRlNnVwbERhMS1IbFlEamxQbVd5elgwY2hnRVY0cXNJdmRDNTdDX2FDYjRFS1paeFVudlJfaFRLUQ?oc=5",
+      "category": "CONFLICT",
+      "severity": 1,
+      "seen": "2026-12-29T10:32:50+00:00",
+      "domain": "CNN",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "From Taboo to Talking Point: The Nordic Nuclear Debate - War on the Rocks",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYTlHeXdXOVJ5aFRNX0FhNkN4QWJQWkNCaG9JRkxnbmotcmp4Ti1FUnNDMXpWd0tBWGJDZTROZnppanR6UHppczBTMm1MWi1IQldpYjZYRFRFX2xwWUxGQlFsbnFCRFBXN2RKU3FCNXQ5Zk1VUFBKVlJPR182SXUwMmJySDl3R0U?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-29T18:32:12+00:00",
+      "domain": "War on the Rocks",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Ebola Outbreak Passes 14,000 Cases as DRC Deaths Top 7100 - Contagion Live",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcWJVdEZDQk5QWlJ5SnlMeHZ1T1pOYXdPa2RVaXdrbUhpaXREUVdoaWNXN0V5Q01ZS283N0U2dm9LejlSU1FWdUVyQll4OE9IWEhseWY0OFY4dHk2aVNDU2wyamRhdUlBLWNKS2wtQmVVenJHbzVXT21Nai1yU0lEcHdVNTJMcFNsc0MySWlVUktJbUlkLUE?oc=5",
+      "category": "PANDEMIC",
+      "severity": 2,
+      "seen": "2026-12-29T22:24:36+00:00",
+      "domain": "Contagion Live",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Wisconsin's measles outbreak continues to surge; more 3,000 cases now reported this year - MPR News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWGlVMmlhZHBMX2RQekNhemZpNmdreWU5c3RhN1hmaVBlWlY0NVRtWFJZWXZodFowVGQ5N2lNcEllYjJES05pNFNNcWRKNDk4ZHBxMVhzdGxWblFIT05JRXFsMnRZekVnTDJNdVNncXM5MU1GdVpTb2g4VzRUdmxXcUlZbUpBTV9sQUJCSlRoMGtTV1lvRE5ucHd1VF9LYTVyU2VyWWo3ODhPVjNUMnBHNEdGeUR4bFJvUGZSVk0wYzE?oc=5",
+      "category": "PANDEMIC",
+      "severity": 2,
+      "seen": "2026-12-29T21:57:00+00:00",
+      "domain": "MPR News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Historic Nebraska wildfire season nets more than $4 million in aerial firefighting costs - Nebraska Public Media",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQXctTHlyTEJKZDdDX3I3bXpqRTRJZTUxYUEtdVZSOS1WQzFHeEVNenJWZUxNVWhzQ0pvYmxjdHpkM2xXNENsVXBwdl8yTFpjdVhFaFA0X1RMaWMyNzBEVk1kZUMxUHYwbTkzdU9HUWlrUDBHOWd4VkExb2FCRjFqWjVsR2dhR0RQQ2xYQlFEUExBVU9oNjUwWXJVYVVkVUw4aGgxd0NSYTI2Q2JZbFF1NnZvdDRjNFkwNElKLWE1eDV5ZXdfcUJ0YWZVMFhHZlZ5MjNDeFFZN3FEUQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-29T19:11:44+00:00",
+      "domain": "Nebraska Public Media",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "94th Army Air and Missile Defense command releases name of soldier killed from a non-combat vehicle accident in Jordan - DVIDS",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWEMzdHFlQlkwUzhVTEVaVnBBMmZYVWpHTjdUT2FsR1pEZEhSVi00cDI0bUlmY1ZjRzZ4Ym9SamVVVFB0Z0VnazRzOHpkOVMtRWZWa2JWREJpY0xQMHZRSFVrR2dzYUxWbjVwazZEYVJDcDk3Rk1FX1JfT3QtSG41dVNVRGlveTdhMWhvSkNiQmZVZWxQQnVOVDh0VldaMWlFY25ySFRTVXliX3FnaVFBMWt2U0tyc2J0WWZ5eXRBZzF0aFl4ZWhNVHBCQzVjYnRabVo4a0Y0YndNQQ?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-29T22:31:00+00:00",
+      "domain": "DVIDS",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Klint Kubiak recaps Week 16: 'In the NFL, it's a war of attrition' - Raiders.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYVZ3cC1sZS13ZllSWFJBRHNjVW5jTjZqZ2l0QmV6cUk1R1U0RUszbzVULXl6UDctQk1HSUp0ZkVLVUNydjFMSXBlUE40OUFjOENpWEVLeTF0bEtzdVMzQlMtdlhkQmxIV1Y5MjhydHBuOGhsR09mRF9yOUpUY0FhV1l3NU9FRGt6V1g3U0ZPMA?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-29T21:21:36+00:00",
+      "domain": "Raiders.com",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Mayor Alameda says Kona wildfire about 20 to 30% contained, but homes no longer directly threatened - Big Island Now",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdnRDXzR3ekFsTXliTm9hM2Nsd2szeEhDM01GNmNxQUV1TUFqX3dISXVYUWowNU5MVk94cThSSkptODVBZnZlVG5DdlpNUkV1Sk5jS2RYclFIZXg1OGdGM0JKR0xtQnJQdWxKWDEwRjJVTXpDUENsY1dhXzhic0xfamYyM1MyeW5uUVhzUjBPZXRvU2lyeWlSUHJzRVd1WjN1UFVZWDcyTzJaNGlBT2o1UXhoU2NIVm5iX0xpU0h2WFMyX3JPbEZ2Q2JOb19yb2M?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-29T20:03:30+00:00",
+      "domain": "Big Island Now",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "The Iran War, an Army Deal, and Alice Huang: Our Top 10 Investigations of the Year - Kharon",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTUZtdHBvOWRrQ1pxendpSkF0blRpQ3VFMTZZR3BCSmRJQmw5REpfZGhGLThMNVN1WlloTjJyUTVZQ3NsNWhvRG1mdzBicHZvdHJlUkVqVTBZckhNTk15cWI1bldzUW82S3p6RVFUMXN5UmpqQldiUGNLYjR1OE5rYg?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-29T20:46:16+00:00",
+      "domain": "Kharon",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Preliminary 2.5 magnitude earthquake strikes near Gilroy - NBC Bay Area",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRlB1TkdUQ0lmUFgtYTR0emtiOGJ5a3JROHFQQmd6bkdEcllLel9qSGEzS1lIVjBFTTRsb1pXckthaU9XdUU2MTctbTdReE1tMzVOcWtBb19GTW9kRHpwYWVrQWg0VnNsWVpnVVpycXN1OHdDYTdMMEROWjNVVDdCcjJ0TzlYZVR5OFHSAZIBQVVfeXFMTlRncGQ4eGdzaTdiQlg0TXBYdEQtekg1eTNMWlJ1clpRZnNRa0VXUUlEQzlFY3lmY3JRRHZjeDltX0U4bzNZaFVfbzdOaGljdktwdHV6X2NEUW55WVhMSmxQcWZmN2ZfR3BLb2xNV2NGcFVHeFd6Z2NwNWlXc2JQYkhuVkhDa3A2QWpFQmlYYjVOZHc?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-29T20:03:04+00:00",
+      "domain": "NBC Bay Area",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Russia, Ukraine to exchange 1,400 prisoners of war on December 30 to 31 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdnUzYkRneHduRm40RmFmbUNFazBqSjJUUUI5LVVBLUxqbEZNU0E2eU1tZHNlSmNmR2VZY2J0TU1KWTZTYkpFeFAxSDF6bU1OSmdoUmxHU3RDM2lYSVdtQzNOWndEai1vWU5ySXZjVjBNU3hfVHZUV042RWR6SVBDWDhDa0RONDVZa0U2T0VxdkVyT1FjR01uY291WkhHT0pfcGtndnRCUFZvdw?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-29T17:02:07+00:00",
+      "domain": "Reuters",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Ukraine war latest: Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says - The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxON2FXWHZzd3BacUFrcklQU2RQN1RqUHNaLUc2OWhnN3VndDNMejdaS0M5WEVaUGgtZkNsdll3bFVPc2dfV2F4bHhVVWxKNWZYTExqeUNqM0doenIxWWF2eGxQVFV6akJ4OXU3dFhrS1V0Q194NHhsQlBMZnV5RWx5ZjRpOVRIYU5tWkpzYnRfQTBrQk5yWDFkMnRVRDhpOHUxeFFNa1E2eWgtY1hKcW1KWk5Sa3FRMkI1MlFvQkI1Rnoxb08wNnVoTE0xUmlQdmF5bjBv?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-29T18:54:59+00:00",
+      "domain": "The Kyiv Independent",
+      "language": "English",
+      "sourcecountry": ""
     }
   ]
 }
