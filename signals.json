@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-31T10:57:02.799766+00:00",
+  "fetched_at": "2026-12-31T18:46:15.592222+00:00",
   "source": "Google News RSS + LRT English",
   "query": "(war OR invasion OR ceasefire OR nuclear OR missile OR \"terror attack\" OR pandemic OR outbreak OR bioweapon OR genocide OR earthquake OR tsunami OR wildfire OR flood OR \"artificial intelligence\") when:1d",
   "source_status": {
     "google_news_items": 35,
-    "lrt_english_items": 10,
+    "lrt_english_items": 9,
     "errors": []
   },
   "items": [
@@ -39,16 +39,6 @@
       "sourcecountry": "LT"
     },
     {
-      "title": "Lithuania’s record defence budget fails to deliver on promises",
-      "url": "https://www.lrt.lt/en/news-in-english/19/3159124/lithuania-s-record-defence-budget-fails-to-deliver-on-promises",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": null,
-      "domain": "LRT English",
-      "language": "English",
-      "sourcecountry": "LT"
-    },
-    {
       "title": "Lithuanian PM backs Finnish president’s call for talks with Putin to end Ukraine war",
       "url": "https://www.lrt.lt/en/news-in-english/19/3159076/lithuanian-pm-backs-finnish-president-s-call-for-talks-with-putin-to-end-ukraine-war",
       "category": "CONFLICT",
@@ -69,22 +59,42 @@
       "sourcecountry": "LT"
     },
     {
-      "title": "Magnitude 3.2 earthquake strikes in the ocean off El Segundo - Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdDhheURQbGVwd2pGdklrNXQ3bVY5MW91X3R5bDhuY3NkY1BOdFVJRWhkU25sWnN6Y0JualpzWFBtRXJuelZPajRNOVNEWTVCLVNpakNuZGs4N2ZUUS11ZVFmdmpZdzg4WEFTaGFOby1QTE1URHVvVTlVeWNPd2dfR3E4dURPeTFaYTZMRlY5TGJjb2VjdWRzaGlPVGJTQnM0N1VXZ2ZwNzU?oc=5",
-      "category": "DISASTER",
+      "title": "Lithuania’s PM says Russia may move some forces from Africa to Kaliningrad",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3147264/lithuania-s-pm-says-russia-may-move-some-forces-from-africa-to-kaliningrad",
+      "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-31T05:29:00+00:00",
-      "domain": "Los Angeles Times",
+      "seen": null,
+      "domain": "LRT English",
+      "language": "English",
+      "sourcecountry": "LT"
+    },
+    {
+      "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-31T17:41:57+00:00",
+      "domain": "Reuters",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "3.2-magnitude earthquake strikes off coast of Manhattan Beach, USGS says - ABC7 Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQXJMbmdpTFNraGdiZ0l5VGlHRHVudkVLQzhMY0NnM3lUaWxVWm5ueHBzeEJoUjJWODhLZUI3YURNRndGYTZGVHJGQllkUF90U25IUS1DckZyRHMtVVZYMks1a3hxMkx0WUVVdWFhbll5ZHpIVk9GMWhuSDFhbGJlMEhEYVpfRXBHMVJsc1daWUFqbXlCclRfb3RwcmRSZUZxa0E?oc=5",
-      "category": "DISASTER",
+      "title": "Russia-Ukraine war: New year ceasefire appears to hold - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
+      "category": "CEASEFIRE",
+      "severity": 1,
+      "seen": "2026-12-31T14:55:56+00:00",
+      "domain": "BBC",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdHVTTFUyY3FmV2VqNDlmME9JeXNhUnFHYm4wZXpMNWxmM19sbjM2R0VIdnpUZVo5Q1JXaHVMSzRFVHl6MnBSd19qZkxBZHQzOFBqdUV4QWJNcUJmVVhwQXZGeXpobG5WRkVGV1VtcUFtemxtWVcycUtpT1JiVzVpdmVyVG8wUlgtMW92TVRTSkhoLWlDMVE?oc=5",
+      "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-31T04:52:31+00:00",
-      "domain": "ABC7 Los Angeles",
+      "seen": "2026-12-31T15:08:32+00:00",
+      "domain": "The New York Times",
       "language": "English",
       "sourcecountry": ""
     },
@@ -99,22 +109,22 @@
       "sourcecountry": ""
     },
     {
-      "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcGd0U3BaWkpvQ3hVcFo2T0xEanZURjIyVGdneEdnSDRXY0Z2QTZ5RG0xRHB2ekNWWk5yRnV6eDF1YTdCdU41QVRQNW9UbEdqd2h0MUc1WURvZk1WNmE5V0tlem9iaXVSVkxSVmxkMEVDaFg2dmgwQV9kN1RsRlNpanNSVkVFZjdGeTVta3dVeWZmWXhxT2NVXzdKMS1CTTFQTXVVNjctZmhLUzFaR1F2TFNPMU5tS0FZd0JRNUw2d2NFLVF4?oc=5",
-      "category": "CONFLICT",
+      "title": "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Xb2M3MTlzZjZoNFc5QlFXTkhpcDIxTFBQc050QnBtQkQwczJnM2daRUZGQzFfcl80RmZGYy1qLXRXeUF0Y1hmejlfemVQVk5uNldZclZscUpiQ1hSX1FsdXB1MG4?oc=5",
+      "category": "PANDEMIC",
       "severity": 2,
-      "seen": "2026-12-31T06:15:14+00:00",
-      "domain": "The New York Times",
+      "seen": "2026-12-29T08:00:00+00:00",
+      "domain": "Centers for Disease Control and Prevention | CDC (.gov)",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Russia-Ukraine war: New year ceasefire between appears to hold - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
-      "category": "CEASEFIRE",
-      "severity": 1,
-      "seen": "2026-12-31T06:49:42+00:00",
-      "domain": "BBC",
+      "title": "Magnitude 3.2 earthquake strikes in the ocean off El Segundo - Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdDhheURQbGVwd2pGdklrNXQ3bVY5MW91X3R5bDhuY3NkY1BOdFVJRWhkU25sWnN6Y0JualpzWFBtRXJuelZPajRNOVNEWTVCLVNpakNuZGs4N2ZUUS11ZVFmdmpZdzg4WEFTaGFOby1QTE1URHVvVTlVeWNPd2dfR3E4dURPeTFaYTZMRlY5TGJjb2VjdWRzaGlPVGJTQnM0N1VXZ2ZwNzU?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-31T05:29:00+00:00",
+      "domain": "Los Angeles Times",
       "language": "English",
       "sourcecountry": ""
     },
@@ -129,42 +139,12 @@
       "sourcecountry": ""
     },
     {
-      "title": "Flood, avalanche warnings posted as California braces for year-end storms - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkdGTjJ5R1pTLUpISFFLUGIydy12dlpGSktfT3VLUWt2VERIU25UWGVPTm1hMGN5QXp0M2p1dmRhRWt0R1lQYjhMdFBBYnVDVC1fNlh2dXlZVVFKTERGVGVfMmRQSWJRVURnemwwemZ5VkkyMXdlQXJjc0l4a3hycDd5VkhTYU9Sb3drRWswck9udXY4bHE3NjBGdWFoOUlDZ1Qyb1JWQmdjV08td3NzNDM5cnpPMmpONjJmai0wSUs3TUc1Zmc2THVR?oc=5",
+      "title": "NRT Global Flood Products - NASA Earthdata (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlM4aGtsUXJCX3hBTkpPeTVKUEJfaHpkdC1STU9LQlpNQXoxb2podWxEN2MwMnhnN2ZRM1ZCUkhoSHBUcjdObFlEX2hOWEduZlMzc1B5U1dyQWExSk1pNWtobjM0c3J3azA0M1duVkZ6Vm00aUk4U2luYlI1djYxMEJIaGNfTnotWEllNF9LSWxtREcxX2FGVFdmX0E0WGpE?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-31T08:04:55+00:00",
-      "domain": "Reuters",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-30T18:00:00+00:00",
-      "domain": "The Washington Post",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Iran Update, December 30, 2026 - Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa1EwTXdkc2NjZmlXRXZuUkh2Nk9FOExNWmRQYXBydXRyQXpMY2FrUFdIeWJZWjFETjZCMG5DTVJyN25aTU9oQnJjSEx2UV9iaXNQUDNHV0J6am9GODRkVi1hclNFeWlta09zYXhqMnlzbnBlNDhULTcxbkRyR3ZZSXlIZTRhUQ?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-31T02:38:15+00:00",
-      "domain": "Institute for the Study of War",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Congress Must Reassert Its Constitutional War Powers - Brennan Center for Justice",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2hiVmhWVTI4OTQxdExYOXRkcW5TbnRKRWFnb0RuS094VGoyNW1Oa0hLM1drbnF4LWplT1kzSTVpRFpQbXBuUU5aTXJTbTJFdW1FY2JHMHRRdUNBOGNlVWR3Nm9VZ3REYUV5Zzh3RjFUR2liRlVCTnQ2a0VmTmc1bnhzV1dQTi1acnQ4MHRiSFJfOTdXOHFTLUE4c1NneWdFRW9FaVVCbWNXSHJy?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-29T21:13:37+00:00",
-      "domain": "Brennan Center for Justice",
+      "seen": "2026-12-28T19:32:24+00:00",
+      "domain": "NASA Earthdata (.gov)",
       "language": "English",
       "sourcecountry": ""
     },
@@ -179,72 +159,32 @@
       "sourcecountry": ""
     },
     {
-      "title": "US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says - Military Times",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOC11UlFySUFMVXQ2cGV4X1dRMl95ekdBdjZxVmhhd2lUZ013THdsSXZnSUlPbHRDSjNBVjl3MXJ6WXJLQl85UVQwQkx4X09NZ1puZVVCNFFLZmJleDdIXzI1ME0wWjhpc2NObnFTbThHUUUwenlfd3dQaWNBdENFdnZGanVWMzNURE8wYWcxdFh2S3BTQjlycThrcXB5YVBMQm5tcm9SVDd2bk91MjVIbko5N29vWXR3RnNWeko2c2JvZ1RnRHR0SmlFNEJnM0FubWRTNXBvTUdRUlhUQjZUMV9qRzk?oc=5",
+      "title": "Quick takes: FDA probes Listeria outbreak, NIH to begin vaccine-injury study enrollment, WHO releases MERS details - CIDRAP",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYzdfVjZacnAzb0NIcllYZG5ieHFuQklmQmNVMnJnYUJNNnFkMFdsWDdjc1I1ME9QRlpTMHVQUmJiclZpUEVtaDhyRzJXaEE2Tl9EbGJGOXBNRHZmak9ZLXJCTWxhczk4bmJFZGJEakVXdVVIbmpNVWV6cm9tTVV6T1lLOU44UkRrTm1ucUUzQ21yZUV0SUliTG4yeVpnN3Q5cjZiX0pjdE5xc2x3NWphTFA5X3F1RmM?oc=5",
+      "category": "PANDEMIC",
+      "severity": 2,
+      "seen": "2026-12-31T18:20:00+00:00",
+      "domain": "CIDRAP",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Outbreak Investigation of Listeria monocytogenes: Soft Cheese (12/26) - U.S. Food and Drug Administration (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX2JubEtmT1k5MGZTaGUxVXhsZV96TWJZMnp2dnlZUjFORGczV2FsMGFZZVlWZjloU0MxUXNDZThGUjlkbnQ2VHRlb0k0MG5MVXlHSnAtYldMd1ZoT2t0VFNOdUwwdEFzY3FxNnFheC1kVENmY2NFVkF2U3ZUWFFDN1EwVFZCYnFSOFkta1hhRWtzbWNPLUhPRTh2LXRraFY2aHFLd19UZHhjX0RoakZ1dDl3UUR4T2taOW5aR1IxZm80QQ?oc=5",
+      "category": "PANDEMIC",
+      "severity": 2,
+      "seen": "2026-12-30T00:00:00+00:00",
+      "domain": "U.S. Food and Drug Administration (.gov)",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Why Putin finally admitted that a Russian cruise missile entered NATO territory - France 24",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMHNpY3NoMURZbFpWekhkZ0ZyTk9kdEdjcFJmUDJ2RVIxdFg2OF92ekRQSWp1SEJ5eVpCdjJVRkR0dzBFWW52ZlE1WEZ3UTB5WkZxeXhxbW9oemhiaGRlUjRwMDlyZkxEQThaWXp2TkVJcEN1WjRBYmxyNEtoSnpJRjh4dTlfUWNiOE4xYXFTRmJWMU1fZUdiOVFqR21hY19vbi1takREVUZ0dlEzMVRCWWd0Sl96MEI4a1YteG9WSm0?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2026-12-31T01:47:56+00:00",
-      "domain": "Military Times",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "NRT Global Flood Products - NASA Earthdata (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlM4aGtsUXJCX3hBTkpPeTVKUEJfaHpkdC1STU9LQlpNQXoxb2podWxEN2MwMnhnN2ZRM1ZCUkhoSHBUcjdObFlEX2hOWEduZlMzc1B5U1dyQWExSk1pNWtobjM0c3J3azA0M1duVkZ6Vm00aUk4U2luYlI1djYxMEJIaGNfTnotWEllNF9LSWxtREcxX2FGVFdmX0E0WGpE?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-28T19:32:24+00:00",
-      "domain": "NASA Earthdata (.gov)",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Iran ‘ready for war,’ has capabilities that will surprise adversaries, foreign minister warns - Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM0hOR1ItNWlMWmsxLWNSZG83WkxrZlE4dWd5a0Qxb3QtYS1hS01XRy1hOUZBRy1kbGpqa29sMUFqcWM4dkppS29UYVhFZ2t1YVE0RTZqM2pSeVo2U3cyYU5pcm1Oem1LRDY4TE5DbGRaekdlNjJaR21scmhnWnNndGZUVnplaDlHTkUzMjVWZHo5Y0lfOE1YelhkSUJHajNETzFjNzJDYzBnTlZla09tNE9sYTQ3MUZEc2l1aEVrc0NPdWZmMVpjR0dRZW1VblMzM1BV?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-31T09:05:54+00:00",
-      "domain": "Anadolu Ajansı",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Trump signs ban on war and death bets on prediction markets - Axios",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXlOdXdoZXpYRlRhSE53UWZ1S1RCSE1Hd0xhalYxSnFFaGdjanh3eVlGRDRIZkRrTlF4bDA0aDRYYzVKRWpZdWlNcDgtM1pUT1h1azg1aWhhVThiTXlPN3dPNTZ0bzJQLTV5WVdiZi1VY2FSeG9IeXJ0YndYSmN5cWhR?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-30T20:23:34+00:00",
-      "domain": "Axios",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Analysis: Is 2027 the year that Russia’s war in Ukraine finally ends? - CNN",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUXJsRkN2QXZvYi05UTZvRUNWN19XUHB3Nk9kUUFBRkJiX2RIZ3hoYzA2VjFFQjhxMlF5UXZhNGcydFByM2I5bHRzaDFoNTJ1NzNPUnN3OXh3anVLUXV1WmRYdFVmd2dYM1RTVWptclp6MUpCZnJOME1BejVzTnVvX0NrQ3pNR3pQMkE?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-31T05:01:20+00:00",
-      "domain": "CNN",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5",
-      "category": "CEASEFIRE",
-      "severity": 1,
-      "seen": "2026-12-30T22:35:02+00:00",
-      "domain": "The Guardian",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFl1MDY3Z2k1R2d6NERrS3dVRXk4ODRxZ1o1WGFNZV90TjJQdHpHaV9BWFc1T3BqZmNJNnlrZmVaS1R1Qnh3SmJ4N2xSS0w0d3BEb2otNGRueW9ZZmFQcERSdEkzZld4UWVpMlRMcTk5LVh5Mzc3WTc4RVF4NDBaYkpobkxjcTNmODVIOFZ5bjlpLUlJbzFfcnJUalJBVTBoWFZUOURVUHdPSEJQ?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-30T21:52:00+00:00",
-      "domain": "WSJ",
+      "seen": "2026-12-31T16:26:03+00:00",
+      "domain": "France 24",
       "language": "English",
       "sourcecountry": ""
     },
@@ -259,12 +199,142 @@
       "sourcecountry": ""
     },
     {
+      "title": "Are the US and Israel imminently returning to all out war with Iran? - analysis - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FQkx5QldOX09GUk9hVlA2TVdiUFdkMzVibWU5R1d5S2hpYVJ4RlNZcXM1Y0Y3MEJVRFMyRDdhdThoaDNjRkNJLW11Y3Nldzc1Wkw4Yzk3WUI3SExC?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-31T16:26:01+00:00",
+      "domain": "The Jerusalem Post",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+      "category": "CONFLICT",
+      "severity": 1,
+      "seen": "2026-12-31T17:40:14+00:00",
+      "domain": "Reuters",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORjRzQjlYNThwcnVlT3FXS2dDREp5b1JZczE2VFNJR1lzYjlGTXFjbkFtbXlucldzYWZWN1RvWXZHY2hTeDRtQjlxbEtWZTVjdkpWY0VGek1KMGRWZHkyRXZJc2lkeWRQOEp5aWN0c2RnX2lrQ21PMHZvMmhORXU5a1ZPa19TSVJMSDVkNnRIM0NqelBoS0Y4WFJKU1F2QQ?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-31T05:01:22+00:00",
+      "domain": "The New York Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Dangerous storm arrives in SoCal, triggering road closures, flash flood warnings - Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pRXlHM2dJNm51YVZwcFNYRVpKajRpc3lyNHlWbE9PLWMzaE84TG9ZaUtXN1NWdmhjdmRVRGc2aHY4anVhUTFSalJYd0VDMzVMUERGR2ZPbFROdHgyUDVnZ3d1UkZPdnNNZEpuM2swQmJSNE1QNV9ITVBxZXZhdw?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-31T16:40:00+00:00",
+      "domain": "Los Angeles Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "How Bill Mauldin's Cartoons Captured the American Soldier in World War II - The National WWII Museum | New Orleans",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR1ZSMzVZOU5tNXdoaW1sTWNZTXNkRG4yVGdGZUNqUWxDbEtfUjBpQnZiOFJoRW80ZVBwVm5oS1pKYXN4dW1IZm40LWJ3MXVJRDNtN2pjcjAyOGhCUUNxMEpxczlaZUkxUDRiYng0bDB2a1pkeVM0V0lmZFZoeW5YcEx6bURTVDR1VlV1RWRpNTk0VnNjR3gySE5odTVReldjUy1PN2NSTi1yNXFyUzQ2RnF3?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-31T12:00:00+00:00",
+      "domain": "The National WWII Museum | New Orleans",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
       "title": "White House sends war powers notification on Cuba to Congress - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNllxY2k5ekMtY1hCMUdneS1lUDVHX25qTVpySFZPeC1laTVrV3R2MVJET09aRFJZZThpWE5yc1Y4QVN2ZlFGbnNwV21pYVJrYmVXbmhfSzNlek96eWYxN2V3dm9kdTQ0RG12aG8xUG9yNVd4YWl5S0VSWnVRc09uNW9vTWdyU19VUC1uSVBpNTByUVFTYU54MUpsbU5lSzl6NEExamhn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNllxY2k5ekMtY1hCMUdneS1lUDVHX25qTVpySFZPeC1laTVrV3R2MVJET09aRFJZZThpWE5yc1Y4QVN2ZlFGbnNwV21pYVJrYmVXbmhfSzNlek96eWYxN2V3dm9kdTQ0RG12aG8xUG9yNVd4YWl5S0VSWnVRc09uNW9vTWdyU19VUC1uSVBpNTByUVFTYU54MUpsbU5lSzl6NEExamhn0gGrAUFVX3lxTE5KOHA4bTlEVUZ5VVpmUWtybWszcGJNZzUzTkNQZ2Q0MXRldWVqbl9mV0oyRGhaQTBIV3dkMll1UU1mZ1YxOFJhNWVwRDBzOEF0TnEtWHdIVVRLN1dQUVFINGVDa1JQOUFsalBVSDRTYjdWQjg3MkFYRDAzWEIwSGVqNzdsSGdFaTkyUTd0bmRlXzFaWWlCWFA0b2pWNGxPdV90OXR5T3ZJT1hxdw?oc=5",
       "category": "CONFLICT",
       "severity": 2,
       "seen": "2026-12-31T01:28:31+00:00",
       "domain": "ABC News - Breaking News, Latest News and Videos",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Flood, avalanche warnings posted as California braces for year-end storms - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkdGTjJ5R1pTLUpISFFLUGIydy12dlpGSktfT3VLUWt2VERIU25UWGVPTm1hMGN5QXp0M2p1dmRhRWt0R1lQYjhMdFBBYnVDVC1fNlh2dXlZVVFKTERGVGVfMmRQSWJRVURnemwwemZ5VkkyMXdlQXJjc0l4a3hycDd5VkhTYU9Sb3drRWswck9udXY4bHE3NjBGdWFoOUlDZ1Qyb1JWQmdjV08td3NzNDM5cnpPMmpONjJmai0wSUs3TUc1Zmc2THVR?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-31T08:04:55+00:00",
+      "domain": "Reuters",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "FDD's Richard Goldberg breaks down Iran war latest as reports say Trump mulling new strikes - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN3Q4aEc1MUl6bi0wUGtyZXExdFB3QWNUYWpyNXVJVm04Y015NWlJeUh6RzJxcnNDenhZalZQNjFSWmZxTlB6bDlOcmdTUzB4ajV3bXJyVE8tZkpES2dLenJJZmYteFhoQ0Q5Y29iNmkxT0xaSW1kV180QWVRc2hKQVlkTUhwRUZpcXd0bGE0dVBtdlpNRS03Vi01VUhGSUJkaXhmbERzSEZMVmdzSkhJT1NJYlNXQTlnTC1faEh1Y2tuQW42ank0dGFlUkphZw?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-31T11:46:58+00:00",
+      "domain": "CNBC",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "California storm is a New Year's high risk flood danger for L.A. - The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRjBuRVNiSEM0UEF1TWh3TlZCajRWN3JNNktXbWRackhhVzFDSWw1Z2VuandvV3VRZWgxd1diaFJrWVNaYkNySWNEZ2hRQi1kQk9hNEVJcTFURjQ1UjROUnNRb3VYN05VYTVHd2hWd0tfdWhWMU8zSkxCLUQzNjZSaHdMMmppd2M4QXdDOVpMOGZGQQ?oc=5",
+      "category": "DISASTER",
+      "severity": 2,
+      "seen": "2026-12-31T18:08:30+00:00",
+      "domain": "The Weather Channel",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
+      "category": "CEASEFIRE",
+      "severity": 1,
+      "seen": "2026-12-31T17:40:00+00:00",
+      "domain": "AP News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Lockheed Martin Tests Ramjet Missile For Army Maritime Strike Program - USNI News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLTJEdjFHYlpRTURHQzFuQ09TVHlyZkgydEgxNVZISjRsTzV4LThtN2I0Q1dHQWtITExFSjBMeUx1TTM5czJsSGYxWlBvNDFMbTl6b2dzWmNoWWJwa0NjWnRqX00xejBWNXFQaEQ4ZElGVlJBaE1uYzhVSFBwX0RnY1NDR0Z0dmhjeENmNDJ2cjB2UFliQXcxdG5aOVNkZFhYRWxJbw?oc=5",
+      "category": "CONFLICT",
+      "severity": 1,
+      "seen": "2026-12-31T15:41:00+00:00",
+      "domain": "USNI News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "China pursues ‘launch-on-warning’ nuclear posture, new Pentagon report says - Military Times",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPV3plSHYtbG02Zk1fX3hsMVE3NExCaUhQZkhfb2thSkNNZWVIZERkRlhFUUVlTnpSQzEyZldNcXBhTlVsc3RZNUlQQWNWU1BGYzEtcjBWTklmd2NaYVpRZ0taaW5TcHRwNHZXOTA1VWsxVEpkUHNXaTU4Rm8wRWZaeE40UzVZU0U3MmtQSDFFdjAtU2tTWG9VRGNXMVpUdVFxTWt2cTdJLXFLMUd2aGJ0MThVQWtEQncweTVpbXhweWZJSDhQTmFaYjZKWjZjeTdSWjZn?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2026-12-31T14:44:49+00:00",
+      "domain": "Military Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Russia and Ukraine trade ceasefire violation accusations as POWs exchanged - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWlhUZGJBQ3F1MlpsbjZ1QWktNl9ZUGs1NHlwTEZmM2RNZVdzWU4yRXh4NExTMDlrOTVhQ3ViOGpHQmd5bXJfeXJuRXVZWFMyZzVELWhqSWI0bElOZTdjT3Z1WTVDbmZERWZ1SmpaWmhOMWZLMzhRYzdERWNzQ0FzREZfMmYwSmZqMUFMM19yRHNhQTJUSnBJeWlGT01VZXdMVkJ6SmZZbWtQM1dnUEJ0NFFObw?oc=5",
+      "category": "CEASEFIRE",
+      "severity": 1,
+      "seen": "2026-12-31T13:26:42+00:00",
+      "domain": "NBC News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Analysis: Is 2027 the year that Russia’s war in Ukraine finally ends? - CNN",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUXJsRkN2QXZvYi05UTZvRUNWN19XUHB3Nk9kUUFBRkJiX2RIZ3hoYzA2VjFFQjhxMlF5UXZhNGcydFByM2I5bHRzaDFoNTJ1NzNPUnN3OXh3anVLUXV1WmRYdFVmd2dYM1RTVWptclp6MUpCZnJOME1BejVzTnVvX0NrQ3pNR3pQMkE?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-31T05:01:20+00:00",
+      "domain": "CNN",
       "language": "English",
       "sourcecountry": ""
     },
@@ -279,12 +349,52 @@
       "sourcecountry": ""
     },
     {
-      "title": "Magnitude 3.1 earthquake rattles Tennessee along New Madrid Seismic Zone, an area with a seismic history - FOX Weather",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT21xb1lZUy1YRmM5UkdEN0ZXdWpTcHBhLVdXdUg5OEJSSkRYSG5vY3FtSmxQeTIzODd6UGZ4emoyNjRJbjY4TEV1Zkg0bkVYb0k3d1ZVb09QUVJfWGZaNFhWcjVFdm1CSmFEUU5PMmZTTGR3eEtNallqb0wycTYyTk5ZdzMwN1lhQ0HSAY8BQVVfeXFMTTVDX1p4MDZONkRDdXFxQmh0SmQ5WkVaUUdQZFBuUW1Rbm9icEJGeC12YlJzcTdHeGFyX1JYcWFZdS04WkpULTZQQ0pHTGlGdnlGN0I2a2pwYjFUekNaWDVMRzgwTG9nSzRxQTJ1OFVnNWszdTJJRjQyajh3TXl4NmtqenYzRHNpZUNFLVRCZkk?oc=5",
+      "title": "Bangladesh dengue outbreak 2026 - Outbreak News Today",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HcnZXUHZ6QVVLZjJ0MElWT09yTUQ0bk1tWE1udUtRREhyNjE4ZTdueUg4OERITk1BdGUweTBILVBiZGpIX1hvU1doc0ExX1RVYTJFTVFhUTlMcFB4bUNOYTNwWGpqeW1hRmtmTmpmMDNiSmhyNHo0RjBFX0M?oc=5",
+      "category": "PANDEMIC",
+      "severity": 2,
+      "seen": "2026-12-31T18:30:11+00:00",
+      "domain": "Outbreak News Today",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFl1MDY3Z2k1R2d6NERrS3dVRXk4ODRxZ1o1WGFNZV90TjJQdHpHaV9BWFc1T3BqZmNJNnlrZmVaS1R1Qnh3SmJ4N2xSS0w0d3BEb2otNGRueW9ZZmFQcERSdEkzZld4UWVpMlRMcTk5LVh5Mzc3WTc4RVF4NDBaYkpobkxjcTNmODVIOFZ5bjlpLUlJbzFfcnJUalJBVTBoWFZUOURVUHdPSEJQ?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-30T21:52:00+00:00",
+      "domain": "WSJ",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Military Police Hone Emergency Response Tactics in Germany - U.S. Department of War (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbm5aWjhVRzE2N3VERzFHZndRLUpJWmc3NTcyUjg2anR0cWlaX05zamdRNnZOUW1vUFdGWEtSSXI0dXRPWUJKN1FndS1xTEpnU0N3OUVINTZqV053QUw1aGxYNzcxeU5EVDhUQXRkdW5sR1A1ZEdvNEtOZG5aUEIwQmlBQlUzODhKTHE4OThNc1A5eFBjUUptZmcxUE15WFRrdmp6WlI3Q0F3YVVfcmJYRWNtaWgtMm94SW9rZEFR?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2026-12-31T17:48:45+00:00",
+      "domain": "U.S. Department of War (.gov)",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "San Diego County on Flood Watch through New Year’s: See projected rainfall totals - FOX 5 San Diego & KUSI News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wWVRhS3dZTmFIN3RHcWFYXzJYTW5KeXBTLXFFdzlNT2FQdnVwdlJjbmU5OXI1bUkzYkxGSW1pc0VDUXZmdnYxTFMyS0FubzNFMTFrTXNidnEtbW1RS2ZCaE81Rms1bnZOTVJxY2NQS0xFSFHSAXhBVV95cUxPV2tWVGFMbTdKcU45RDRaTGJlMlJXbVdfVE1Pd0hNTjdQQmJFMkU3T1JfdTJHbkdNS3NFb3hBcG1SRGZaVWNXcjZGa3FZMU9lWU84OUJkZ0x0Y2ZWanBWak5UWG9tSXdyV2JqRk9rblBjeDFidF9WMXY?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2026-12-30T20:46:00+00:00",
-      "domain": "FOX Weather",
+      "seen": "2026-12-31T04:33:18+00:00",
+      "domain": "FOX 5 San Diego & KUSI News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Ukraine and Russia swap more prisoners as New Year's ceasefire takes effect - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOamEzZllsN2d6cGx4TVFPV2dvV05SWnRZeXVpcE1XNzJZUS1saXBDb1d3M2MyQk1TS3djX2dob29oU1NvY2c4bF94RVNYS1Z3NnBUSHBNSWJIZGtweHJfREZiVnZZak1UOXN1Unp0QTVHb2N6b3lreWFZWHlBdVJnZzJzMzR4X2tnbVdFbUNR?oc=5",
+      "category": "CEASEFIRE",
+      "severity": 1,
+      "seen": "2026-12-31T10:47:00+00:00",
+      "domain": "CBS News",
       "language": "English",
       "sourcecountry": ""
     },
@@ -295,116 +405,6 @@
       "severity": 1,
       "seen": "2026-12-30T23:40:09+00:00",
       "domain": "PBS",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Sonoma Co. Resident Floated 5 Miles in Car Over Flood Waters, City of San Mateo Declares Local Emergency - KQED",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcTF1N05faDNrOXdndGUwOXhNMjhXRWRCZVVuSmVDVVZWMTZSbGd4QVhRV2NmM1djVHpXdktlUG9ZdVZZSVJFSXViRFlaX2ExVThTVlhOZ3dyekhyRGFiMGhOUnBEWFpXVG1OaGpFVlpnRUM5TFdJUnVEeU8zQm9zUm9TaDgyTC1uTnUxQVNMYlR6X0lXVHhaY1J1ZC1uYXNHbkZTalJfUXI4bXFPNlRaVjhwSGVoclpoZlA5SUZtSGpzdw?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-30T21:52:39+00:00",
-      "domain": "KQED",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Magnitude 6.8 earthquake strikes off Indonesia’s East Java province - Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUWdxRF84bS15RWdfM0hBZS1jQjNxMGdxOHE3LVdDWTc3VkxBLUd5OXc1dlhRVVp1NTU2LW1ocG1XcVhhSTNiUFhhcUlYMmtvM1c2cW9MZkFnODJZbUh0UVlqVVNSTEJSOWY5dF90MlBIeEJhSHV4bEhqd0FHY3ZXZEhIcnMtN0pyVjh1c3FaVkZ3Y2Y0YzBLWGZtYTFfNFJqODNmZnNSeWI1MTNN?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-31T06:02:58+00:00",
-      "domain": "Anadolu Ajansı",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "El Niño-Fueled Storm Brings Heavy Rain to County - San Diego County News Center",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTFdVMXFWUFI0eG5Sb3VISVVlU2JRYXJseHVVa0xGZVZ6T2s4d3BjM0hLS1RnbGNfR0R4YjRCNGsycG1EMlZib0VkQnBPbGhsNXZSVE1QYmhWdjRMM1JqZlo3VHVpUURUUVlFeFluNk96cEpJRUdVSU5uLVBaRWZTWFoxVVdwekhkSHfSAY8BQVVfeXFMTTlMZW5XdEtOaG5RaEoxY1pzbENmMVpreXlhOWdUV3UxdjM5TTY2N0hYTVlaSjBCWDRsOWt5VW5HeHlXb01UczVfUmFLWGpVbk8xYU5Vckw0VkZPUHd2OVhmYUlfTGVhRlhKUlgwTUQ5R0tKdTlacUIxUlNmM21EQnNFdWJuYi11MWRGUEpkMUk?oc=5",
-      "category": "CONFLICT",
-      "severity": 1,
-      "seen": "2026-12-30T21:16:07+00:00",
-      "domain": "San Diego County News Center",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Ukraine war briefing: New Year truce begins after prisoner exchange and deadly strikes - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON2xUeVZQYU5IRXBBUHNFR1FZTm8xM0dHOTVUWWRfZ1RYalpfOVJVeVVYZnBoeG5VMGtIMHVLTC1Qcm1qVzJieVZpQ21ZLWRTWl9Kd1pqMGlrcjF2dW9fOVV1eS1henEzRmFzNlVyTFdSX2dnMFB3bHNUMjR4bHRJVFFoZ2lWWElBeFlnUWVzdER6enVvcTYtLTZUWQ?oc=5",
-      "category": "CEASEFIRE",
-      "severity": 2,
-      "seen": "2026-12-31T01:39:00+00:00",
-      "domain": "The Guardian",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Trump reportedly mulling new attacks on Iran - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXJSVkxQQmp0dHc2dEFETTFzZ3J0QlJLTVR3RjNpSnk2YUxfbkIyRi0zZFc1ZE5ZWXFYWmNtR1pzNVRoQllXZ3RjUC1fWnprVTVweTNXU2l5bS14MnBkU0JManlkR1FNbzlvNmQwaFlWbTZnSGxzYnR4ZVdMb1BUNGxIVWZWd2V6bG1IR0NnbEQ?oc=5",
-      "category": "CONFLICT",
-      "severity": 1,
-      "seen": "2026-12-31T09:51:00+00:00",
-      "domain": "The Guardian",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "In 1968, NASA's Apollo 8 Spacecraft Captured a Picture of a Nuclear Explosion on Earth—but for Decades, No One Knew - Smithsonian Magazine",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZHQyS3o5cktEeGYxc0czclB3WExrTlpuM09uZEppT29kZkd4d0l5VmRKMFluTDV4M1JPVlBzVGdlZkVsTTZhUms0VnhIWm5NOWUyeThUWnNCZDVmVl9LX0UyXzZ6QUxjQk9PeVRyY19vWVF2dzdLWGE5S3RiVldSLVpZR25QZnhOY0tBMHhvT2RLQXI0VE5Sa0Q5cm1PTVBiSS1pRmxjZ1pWcVRkckdNSkdjYVgzS2dJWlVKMEZYZXNzeEZmTUdnX0w1SVN6eklEX2tVQ2podmx1MFktekNvaDZoeDZ6QkdGSTU5Ug?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2026-12-30T20:58:49+00:00",
-      "domain": "Smithsonian Magazine",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "The Machine Invented the Target. Who Answers for It? - Modern War Institute -",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOekt4djZhME5QVm1OaW9MT09KSldJQUZjUlJ3bXJSc0YyNjNfNy15THZ5QjJCbjJrSHVxQ2ZxVEdrSDc3NDQ5cTdsY0k1NndUZjJITlllR0JHclVsM3NZdWRZYWVycDhhTWxPRGJJSTVYemVESEl5Tl9WaEV3dHdlVTFhYw?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-31T09:52:42+00:00",
-      "domain": "Modern War Institute -",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Massive winter storm brings flood, blizzard conditions to California - CBC",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tN20td0kyTFFrdnFSem8tN0V2M0RZLTBTTTh2eS00Zjk4ZzNyenJqcF90RXJ3ME43X2JrRFl0eEtldWVXREpGVTB2Sy1WVUVNZ3lmYTJjUURYbWVTLWpzWGZGQ0NIVEF5ZHBHYVVGLXM?oc=5",
-      "category": "DISASTER",
-      "severity": 3,
-      "seen": "2026-12-31T08:08:02+00:00",
-      "domain": "CBC",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
-      "category": "CONFLICT",
-      "severity": 1,
-      "seen": "2026-12-31T08:34:27+00:00",
-      "domain": "Reuters",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "How trade, war and bailouts defined 2026 for Minnesota’s farmers - MPR News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTEpHdXdReW9uQndKMkktakJUdFZtdUxRVjJHTERoSzcxVVJnandYVmlzMEMzdjRDNGlFQ1pQZGw3MDVWWFVjVl9wbHhrbmVuTXhaVnJGQl9JemhKMEJObE5VZkZhZDVOVkRac1pTbWI0Nmc0a2xPZGFwWjNFc0tkZjcxWGc4cWE0cW9SS1JjeTJuUWlia2VVVFhTcWxibWljTzBvdW9B?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2026-12-31T10:00:00+00:00",
-      "domain": "MPR News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iTmh6M2w1eXFhR1ZjRHhfS0JmaUhWNWt5MGhuTmlvd3o2N3MtY0VFT2xJVjA5Y0UwMkVYLXE4cEVYdFE1RDJZRk8zWUxWTU1CODVoNUFlUXRuMGs?oc=5",
-      "category": "CEASEFIRE",
-      "severity": 2,
-      "seen": "2026-12-30T17:46:28+00:00",
-      "domain": "BBC",
       "language": "English",
       "sourcecountry": ""
     }
