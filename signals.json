@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T06:18:23.697749+00:00",
+  "fetched_at": "2027-01-02T14:29:00.163494+00:00",
   "source": "Google News RSS + LRT English",
   "query": "(war OR invasion OR ceasefire OR nuclear OR missile OR \"terror attack\" OR pandemic OR outbreak OR bioweapon OR genocide OR earthquake OR tsunami OR wildfire OR flood OR \"artificial intelligence\") when:1d",
   "source_status": {
@@ -69,42 +69,72 @@
       "sourcecountry": "LT"
     },
     {
-      "title": "Here's where things stand as US and Israel attack Iran again and Tehran responds - Oregon Public Broadcasting - OPB",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObXFvZjc3NVNFLWVod3lmSDh3Tk85dEZ6aHZsclRzOWgzRFRUU21uempVTF9TLXBGZ1BSX0xBdWpoNEpCTHh4MlVMTmRka2Y2NTJBd3pISGh0YWZDcVZBT3lUMW1rTjFqR1pNbGFMRmE5WHZta1o1bkVvSjJXLWc5VjkxY0FjT1lFelNSOXh1MWYtRzdZNVFTeU5mQXlEQmdFZzJwUnV3ZTh6b0FVdnIzTlV2U2pNaTd1SmdKbA?oc=5",
+      "title": "Middle East war reignites with major US, Israeli strikes, Iran retaliation - AFP.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQczVGUFdoeFRvS3JzY2UxYklZVXhkWDh1STRiekxYOGtGQzJBT09rTUh6UkFORFczajUweDRkM25xQU9XbWEyRVo0T3FFYVVmS1FCcHZvVEVkV241SEFnVkk3bHF0cG9rUlY4NlVuOXpqX01TNjJVbUtZLXIzVkcxOUNQdkdpYUl0VzJreFJac2k5UDVt?oc=5",
+      "category": "CONFLICT",
+      "severity": 3,
+      "seen": "2027-01-02T10:03:22+00:00",
+      "domain": "AFP.com",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Trump restarts Iran war with massive strikes, says leader may have been killed - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+      "category": "CONFLICT",
+      "severity": 3,
+      "seen": "2027-01-02T13:49:37+00:00",
+      "domain": "Reuters",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Live Updates: U.S. and Israel Launch Fresh Strikes on Iran, Reigniting War - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wQVFpSXpfTW43WmFuMXJhRVdzOEZ3YngyZ2ROMjVhYzcyN3ltYTI3Q1Y3S1VEakR1aS1LaXFMRjk1WUw5aVBWZnNYV2pyYVR6UldGX0VTVUk3cWQ4YWFVd2Ixakt1TmFkY2UyenR0NlJ1RUs0ZVVV?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2027-01-02T13:01:24+00:00",
+      "domain": "The New York Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "The road back to war: Inside Trump's decision to strike Iran again - Axios",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QblZ3d3Q0SHJCb0xGN09LZi1oNjhQTUU4azcybnZRdUpXM1RYLWVFVUJKbUcyMktYWGpaczB2YW5IczgzdUkwYmE3enMtbkpLNkQ3YUVpc3hVZTVLQTB2RWpyaUo2d2cyRnEtbHlVTXU1R1FzdXdPUDVQTm0?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2027-01-02T06:23:20+00:00",
+      "domain": "Axios",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "What we know about US and Israel's latest strikes on Iran - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MZWp6R19CR2NQbG5JbmdIdG01YjZHT196cDRFRjFEMVdKSHV3YzRNZW1SZng5MFFDSEpXU25vMVQwbk5ya1otVFExSmxrQkhiX2hGaElTbkZQNHM?oc=5",
       "category": "CONFLICT",
       "severity": 1,
-      "seen": "2027-01-02T00:18:46+00:00",
-      "domain": "Oregon Public Broadcasting - OPB",
+      "seen": "2027-01-02T12:31:31+00:00",
+      "domain": "BBC",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Flash flood emergency declared as Mojave River overtops levees near Victorville - NBC Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSVdSQlVGRjVBTmRHWTZLRDBBNk5zVTk5cDNCME9xYlVndHdtMUFmWl9wU25XZWNHQy1Qc3pOdkQ0dWhocExQTzdjNmVNamZ1UVYzZFZIZmo1RWZmZnRHWUtBcGFYVG1ZTEtEWU9OcjI1bHp2X2lIRi1jRVVQc1o3ZFR5dWtGcnZlRUhXS2xtd3V6c2xmNE5GNlo0aHUzMVhmMGNNaF9xa1JFSXp5NTJja0JnRnA3dWRRU2VObnFKaXl3bmFyRmR5UFFGVdIB0wFBVV95cUxOV3BvVXRVVGwwd3FTalBzVWVCdC02OEFzUk1fNDlpQm5UUUhqb0xXV25NV1dkanZkVm1CRXlVREs0c2M1eWVZT3NSR0FmM2VqZmRtWDNjNXNSZERyRVFzcExFZU1HZHlQdkdMNmh5bzdCdFFqSm9KcmlvblBua01Od2VsTE5rREduOHhzRVV1MFJsemJkYUI2X3RPc2drLS04TW1Rb3duR0dFWUtDNmFiNzkzYjhjM2xyXzVWaUVIUXV6RklteUNoRGZkYTVYM0FSVTVF?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2027-01-02T04:21:38+00:00",
-      "domain": "NBC Los Angeles",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Opinion | This Time, Win the Iran War - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JZ1U4WGdQOEdYV3ZkeVBKTXVvRXJSenBrUldjR183dnFJYWEyNlN0OGNHcG9qeG9VZ29mZy1EOUd2aFFUeG5FYWhKWmhsLVVXbWd0QjUteTl4RDYzdnphWldCYS04RU55Q3BpRnFVNVk?oc=5",
+      "title": "India news: Modi calls for de-escalation amid renewed Iran war - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNalJ4TXRtVFhmc0VrZ000M2ZhNFFlTEtYem1qbThnSzBaQVZvclQ0ZGxpOERuTWpjeHplOEVHeEFjdWlyLWJmelcwa1pUY3JQWHRfSF9yVmZ2Z3JBWDhERmhMa2lLMlhRXzdfTHJCUnVjcHhod0dQdHhhQmRpLUF1ZlNzcm9haDNmenhCckZULVgxS3ZzeTFMeDNCNTJrdw?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2027-01-02T03:11:00+00:00",
-      "domain": "WSJ",
+      "seen": "2027-01-02T11:01:01+00:00",
+      "domain": "DW.com",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Reigniting the Iran war invites retaliation - Defense Priorities",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeXVLRkZiZjNVVjBfT2I4ZlhaRFBJVUNZZGRZYjQ1TGFTNzRNVTJyWDRKZ0ZwMVFfT1I2NUJkaTQzbXpNSXhLWjZ6ZzBBZ0xBSGZxRHpvVU53YUVyckpucVFZbk9TWU55YUdQMXhyVUpwc1kyVVVycG1oandaY20xMzRVaENYd0lwNDZ0eV9BNWt0dVBmT3d6QQ?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2027-01-02T02:08:31+00:00",
-      "domain": "Defense Priorities",
+      "title": "US Drops Its Biggest Non-Nuclear Bomb in Escalating Iran War - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdmExb2JaSDZueC1iOE5idGRfTHF3SGJlUTBFa0lSOGFiUGRDQVV1N2dyTXlrSnlkd052Qm5EeXJVQmJUUWh4QVlEbEtYcE8xVGtwdlBuci1VeUlnTXM2VW5STUFmWE1GQ0hudHhPSktlQU15TW9nMUZmbVVWTEVyRFVHMHVxSTJtWDc1aXpzSmNGbDRiVnZGQ3c2d0wwX3hvNzg0TFlMUENiU18yTWpBQg?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2027-01-02T10:48:30+00:00",
+      "domain": "Bloomberg",
       "language": "English",
       "sourcecountry": ""
     },
@@ -119,62 +149,22 @@
       "sourcecountry": ""
     },
     {
-      "title": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-      "category": "CONFLICT",
+      "title": "IAEA says Iran's Isfahan nuclear complex was hit in attacks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcU9tTmxUT0VkOTBCR3dQODJGV3RVUno2Q284WkhZdkdTMnlFLWV4X3hnc3FjRzdQSm8wT3hxd0kxODcwYWNBU2RVdWJKTVZURFFhNy01MXhWSUdtMmc5MW5rLTFMQ3Y5RHptNWxnR0pzNlZYSXBwT0NfcVh5aFBXMVBVcHNSWUFwZkMxUWlQdmw4WlY1T2RHVmJBY3VZNy1zLUpOeWtSRDlfd21NN3c?oc=5",
+      "category": "NUCLEAR",
       "severity": 3,
-      "seen": "2027-01-02T05:54:38+00:00",
+      "seen": "2027-01-02T11:27:37+00:00",
       "domain": "Reuters",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Gulf leaders urged Trump not to strike Iran. Now their region faces retaliation. - Axios",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc3l5QzZaTHdnZTVNdTkwTkxyT0JObjNQV2hXY3ByaUpxSEpNaUFZTEdoUUcwX2xPdXF1TmkwZUdpNExxRlBtYUZkR09CZVJrZEh2dF9UU3NZT0ctTmt5RlJ0ZWJZYk1Ocy1Ndm42ZXB3S20xT1JmVzFWX1Z1cl91bQ?oc=5",
-      "category": "CONFLICT",
-      "severity": 1,
-      "seen": "2027-01-02T02:45:46+00:00",
-      "domain": "Axios",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "New Years Storms Bring Road Closures, Flash Flood Warning to OC - Voice of OC",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX1dZbGhvTDJRcDRCM0laTkJYeWZ6TVAyWXMwdDJOWVZnNVphOGRyTUNSeEF2V29NNW1ETVhoSm9Iam5MdHU3YlZZSE1GRkhXdU1FcXFmbllzMDFrZ0xoRFFlVzBaX05PTUJ2VGlvb2M1RG45c3B4ODBLQjNFTllKN0pfenBZTzAwOGlWY2x4cmpuYnZ0cHFQbw?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2027-01-01T18:38:19+00:00",
-      "domain": "Voice of OC",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "New Jersey man killed in Cumberland County home invasion - ABC11 News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcmJKRmxkSHFQN3FKdWxHeTNqTk41cHhERkxhd3FQM0VGUk9zSHJLWlRYUmwwcG90TnVCZl80SlpVMFdCaXBDUk02cjNweWJZaGhSSnNndUFPN1FOY09TQzlkSjRQMEwzeUZiREY5enJleFIzX3FieHVIQ3kzTFlEadIBhgFBVV95cUxQYTNQSnNVeXRjSndlbHJkRFdNRVJrUVVUU2RvV0NTRUdIVnBfY1BOTnVJbWwzZ3RyWmF3ZXREZlBUVDRaOUlwdWhsdW5JazZOSWtCZ2I4Y0pZenNDZ285VWUwM2VXdGdoYXdGQU02ZnZIM3FPZVJwUGlrOUpoZmo3eDBiNFZWQQ?oc=5",
-      "category": "WAR",
+      "title": "Iran says ex-nuclear negotiator Saeed Jalili killed in US-Israel strikes - AFP.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWEEwUlh3bk5tQ3dUUW5zRHFNVHk2Z2FSLVgxblRrSDhHSnZtd2VuSDhwSUxGcmZiZlBkVzRZMl9RQjlqU3gtNXN5UjhNTnpnYmlCYWhMN3h3UGt5dFZNNUFrMHVGY0kyLW85clVreE8xUG5WWlZRMGpjdmk3Z0JRd01qdFZxYWN1VzdRWTMxVEFpcXVCeU1n?oc=5",
+      "category": "NUCLEAR",
       "severity": 3,
-      "seen": "2027-01-01T22:27:13+00:00",
-      "domain": "ABC11 News",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Xb2M3MTlzZjZoNFc5QlFXTkhpcDIxTFBQc050QnBtQkQwczJnM2daRUZGQzFfcl80RmZGYy1qLXRXeUF0Y1hmejlfemVQVk5uNldZclZscUpiQ1hSX1FsdXB1MG4?oc=5",
-      "category": "PANDEMIC",
-      "severity": 2,
-      "seen": "2026-12-29T08:00:00+00:00",
-      "domain": "Centers for Disease Control and Prevention | CDC (.gov)",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news - Oregon Public Broadcasting - OPB",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd3pES0UtV2RsejdYc093YkE2OS1FT1hab2JITUl0TURUb1VyNVlWNUdVeFZyUDlQWUk2bEs3VVdGRHpuT0ExbG1LeVZleXlJbElUVmY4VGdGSVRDMkFJZzNSb2JIYmRvd1hRQVB1dll5bV9UZmdYcDVFcHlqTnZLQkR0Z1diWHhHdzV0WjJ0VGtvSHdxNjdIUXFJVVVpaXNpc1RBZUxGYkZHQWpoV1psRzFDdlFIRHlmaDRKT3k1RXFDYXAxVkZNMUt4UDR5TVhG?oc=5",
-      "category": "CONFLICT",
-      "severity": 1,
-      "seen": "2027-01-02T00:15:22+00:00",
-      "domain": "Oregon Public Broadcasting - OPB",
+      "seen": "2027-01-02T04:04:06+00:00",
+      "domain": "AFP.com",
       "language": "English",
       "sourcecountry": ""
     },
@@ -189,22 +179,42 @@
       "sourcecountry": ""
     },
     {
-      "title": "Trump threatens Iran obliteration as war reignites - Axios",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkcVhES05HN3lHeFBfZWJoQ2UtbHlrS3pOaTI2Qmd3TXpCMVVBRGo0SkNJR3k0ejViY1Y3U2ZTbWxvWXAxbFFKZ21jb2xWd1VkbmlpdTB2cEo1cmNXUE9faHpLdno5SDN1ajdJ?oc=5",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Nc1NnVVR1VnYzaEhQck5aYzkzams4bEdZc0R6a21iYXBVR1hOcWFubkF4MUMyaFAzNHEzbDJ2eHVLZ1hEd3EzTVpPbUJkdXRyMGNBNUFTVFVoYWc?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2027-01-02T02:37:44+00:00",
-      "domain": "Axios",
+      "seen": "2027-01-02T03:28:53+00:00",
+      "domain": "BBC",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Missile alerts issued across Ukraine after New Year ceasefire ends - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlptQlNVZFZMQWg2YUV6VEh2TGlISmcxTm0xdjZuZHkwdG5sQTRCb2pLVFBXa2JTSUJKci1FemdxWnZJQ18wSHlZNUtfVmlJdjU0d0hfN1JDWnJta0J2NTN4cmRieXRoS0JJeC1CcFhLeC1ESV9iQnIyMUpoY2E0WUt3RWdVSTJMUUFleE1LSzdEVjJEQVdpT002aDFQOV9pcGJ6eTVNWjRZUdIBrwFBVV95cUxQWFJZRHVaZkNlbk1jRHllXzF4M3ZlMUFWdjRkS3Z4X3ByQmZDb1poY0tDQm5TTUhvSHNBMS1odFh5Z083MDhvUFNDbnI0TEd0cnJkWUlwRHFRRk9vN3RPNjhhamVJMmtGY2ZUSmR5d2NjbHkzOEE4eXhuaEZQd2g3VVdxbWYyeUZDMzdmckJ3MjdGbzVjTng5WXllcVZUZXFXUUtscmtRTnN4cnN1ODNF?oc=5",
-      "category": "CEASEFIRE",
+      "title": "World reacts to renewed US-Israeli attacks on Iran - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVkFyQ1pYY2NNd1NsMUNMb2lOTTZvamxRZ0RwQlo3aDdVUE9nWXFlVHVJNlRLYnFMT19zN1BJQlpPbExEWXUtSmh0bTFZcUswSnlYR2c4THdBX3NCeFhfemhheUtOcFEtdGdUNnI1OXZNSE1GdkdvMG5TNkQ3dGtJaXh1SlA3TlptT3UtY0szb1dnT3hr0gGaAUFVX3lxTFBELVRRN1pqbVM3SDY4VnlQdDVVOXVRQ2lZX1g0Z2t5UXB3ai1jWERDaDctWFh1Nm5PY2U2S2FfTDBaSk5DU0llOGdwTE9ZRnMzRVhMbEIzNnNCTlR1ejZqZXFKSlBBbldUaG9XXzlTSE85OGdfVlVuVllLVlRFczFyMVNsMkliYnNiQTlUV0psajZtaGlQVjYxb3c?oc=5",
+      "category": "CONFLICT",
       "severity": 1,
-      "seen": "2027-01-01T23:44:39+00:00",
+      "seen": "2027-01-02T11:47:27+00:00",
       "domain": "Al Jazeera",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Opinion | This Time, Win the Iran War - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JZ1U4WGdQOEdYV3ZkeVBKTXVvRXJSenBrUldjR183dnFJYWEyNlN0OGNHcG9qeG9VZ29mZy1EOUd2aFFUeG5FYWhKWmhsLVVXbWd0QjUteTl4RDYzdnphWldCYS04RU55Q3BpRnFVNVk?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2027-01-02T03:11:00+00:00",
+      "domain": "WSJ",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTMtMThERjdSTVAtVVVUR1EyWVFHNHAzVFBrUjMyNXFCa2RrZlNyWVozWEpDOWVYOWdSamxRdGV2SmphWkEyd2lhcWZ2WHdCYkFTdjhLVmVpVGowbmIzMTBzenhSTnVFazY4N3dtOGtUaFY5QlVEUGlVWjJKdEUxckRfYW4yOW9mVXJ6UjVMZkRoVHBWb2gySnNDc3VIWTNqQUpGbjMtZ2JpLV9u?oc=5",
+      "category": "NUCLEAR",
+      "severity": 3,
+      "seen": "2027-01-02T07:58:45+00:00",
+      "domain": "Reuters",
       "language": "English",
       "sourcecountry": ""
     },
@@ -219,6 +229,66 @@
       "sourcecountry": ""
     },
     {
+      "title": "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Xb2M3MTlzZjZoNFc5QlFXTkhpcDIxTFBQc050QnBtQkQwczJnM2daRUZGQzFfcl80RmZGYy1qLXRXeUF0Y1hmejlfemVQVk5uNldZclZscUpiQ1hSX1FsdXB1MG4?oc=5",
+      "category": "PANDEMIC",
+      "severity": 2,
+      "seen": "2026-12-29T08:00:00+00:00",
+      "domain": "Centers for Disease Control and Prevention | CDC (.gov)",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "There’s a 70% likelihood of a global pandemic in the next 25 years. Are we prepared for it? | Devi Sridhar - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNemlyNGFid2JKdndhT3dybk81QW9pYUkxT05sV2lQYjB5eThQMDdTcGdHY05TN0tzSVVvblRFRDlwOGpsXzF6ejk0RklXVm1uZm56aE5lUnFsZ1RFcjVnalJPVFNNUFFjdXZtWUI4a1ZqSHZoSVBaNWx4WW5sXzYzRlZNY3Brc3R0T0tfTWdpcWl4cUR5SUlLVGJTN013QQ?oc=5",
+      "category": "PANDEMIC",
+      "severity": 3,
+      "seen": "2027-01-02T11:35:00+00:00",
+      "domain": "The Guardian",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Trump threatens Iran obliteration as war reignites - Axios",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkcVhES05HN3lHeFBfZWJoQ2UtbHlrS3pOaTI2Qmd3TXpCMVVBRGo0SkNJR3k0ejViY1Y3U2ZTbWxvWXAxbFFKZ21jb2xWd1VkbmlpdTB2cEo1cmNXUE9faHpLdno5SDN1ajdJ?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2027-01-02T02:38:45+00:00",
+      "domain": "Axios",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Tehran vows 'crushing response' as US, Israel relaunch the Iran war - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQakFUbW1JVUlCMEhyTmNaQnNiazZPcWJ4X241VWZycW9EMVI2Qm83dVRZbTRTQ3ZVOFd5NTluTEVldkpmRlp6OG9IZC1BZDVtQVZkM0FzamozTVJiLTRzY0R4SnZIMUlfaTJ5ZXZNeFhvQW9OZGtMVUM4NmxaVkZQcFhOelBYcmhtdHY0YnJwOGpRbHNpYzVMdHNjV0ktcG9fMGk0WXY5U0RlVzJzbDN0b3l2eGIzWHNvOGhzaA?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2027-01-02T13:40:05+00:00",
+      "domain": "Euronews.com",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Return to War - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Ld3FGRzFHcWQ3X1AyOEd4RWpZQkFLdkFCX2o1aUlRN0I5cDI3R3dISTlqNDU2eHdxMWJGelBhRU1oTDNJU2V4LWtZQXhVSldTRUwzZkFHeDExdHQ2YlF3dWN6WUZ5bUFpUTFjeFRhd2RrX2NOVnN5Y0l6alU?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2027-01-02T11:38:20+00:00",
+      "domain": "The New York Times",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "Gulf leaders urged Trump not to strike Iran. Now their region faces retaliation. - Axios",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc3l5QzZaTHdnZTVNdTkwTkxyT0JObjNQV2hXY3ByaUpxSEpNaUFZTEdoUUcwX2xPdXF1TmkwZUdpNExxRlBtYUZkR09CZVJrZEh2dF9UU3NZT0ctTmt5RlJ0ZWJZYk1Ocy1Ndm42ZXB3S20xT1JmVzFWX1Z1cl91bQ?oc=5",
+      "category": "CONFLICT",
+      "severity": 1,
+      "seen": "2027-01-02T02:46:56+00:00",
+      "domain": "Axios",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
       "title": "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
       "category": "CONFLICT",
@@ -229,72 +299,22 @@
       "sourcecountry": ""
     },
     {
-      "title": "Trump believes Iran attack is ‘his closing act’ of the war analyst says - CNN",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNUl2ajBldDRsNWRWYjF0RUdEX294Mmdhem9FWlFBTVl5elVEZFF0REdWNkFsX0trY1J2bXl6bGZxTjF4N2k2cGpUMXRuWU1qSDdPa21MNG9lcTdaaEFmbFBCN2JsWmlqRXZIV3lSd3lxV2VOS0FsQUEyWFVIdHN3LTBLOVI1UHFKY2ZvZkVfNUdKczB3VXEybFF2SQ?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2027-01-02T04:59:35+00:00",
-      "domain": "CNN",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Update | US and Israel strike Iran, targeting nuclear site and supreme leader - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTEzYUwzQnlLNTdCMkxPSmhLYmVBTVI2NDFackpvbENHWnNQTVhsTkxNZ0locVNQVHFpMGs3Y3ExXy1SbUVLMVZKSzVZS0lGTkFTYjZCNFJ4LTdfemJkQWk4SU5KWXFmUGI3bzQzMUVtS3JYdURYUk82SlV1b0xwZ1laNUJaVEJwOTBIWmtWRzBXZmo1VWpaTktVdWVwOFNOYWRuMUluSG4yZ19XYk41Zm9LTWzSAbQBQVVfeXFMT3g2OUtjWWVNX3laSXowZHRrV0JRWkE4ZjV6Q0t3cUU0bC1JYUpMTkc1QjJWcmRLVkRxcnFZNEx3SXN2UFZoa3g4WEMyWGpteF92TjRvVjNNbkR1QlJJczN4SUJYQzhxQTFWT3ZFRVpiM2RucS1mU1JVTzFfVTZFMDV5eUpRUUtqNm9hODh5emZRVGk0cXdCaGR5UWRiY3QzMndOMXNPMHdYRVQ1WnlKb3FVM1FI?oc=5",
-      "category": "NUCLEAR",
-      "severity": 3,
-      "seen": "2027-01-02T03:50:02+00:00",
-      "domain": "South China Morning Post",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Russia violated new year ceasefire killing six people, says Ukraine - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHo2MG1QazdsWnhhbjhfU2w1LTFTNmxieGVIdjNYMTNBZEtHcTliSzJGNEpKTlFlRnNYR21ULWwyVGRLa2t0Rzk3aUtxV3AwckJlTWMzRDRIUU5IcnNYeE1VRk0yZG5ycmJxa05GUlIwSXNXUzFnMWdacTNZMDF0VmhLOGxRVmx0US1JZmdKaE44NXlDbkk4WGpEczlNcFNpY1lUc2FpemNxeWx6Tld1UGlB?oc=5",
-      "category": "CEASEFIRE",
-      "severity": 1,
-      "seen": "2027-01-02T02:30:00+00:00",
-      "domain": "The Guardian",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Riverside neighborhood flooded after channel overflows; people and pets rescued - ABC7 Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYXppX1ZHMk93bmUzU010cTJaMDlvTU9TNnZLZ09GODUtRDBFbWNYc0U1WkJja0U4QjlpWldXVGxWZmVvcTZiSTd4VWpnYnhJY1NOUjVjZHd5bXkwVTZLeHpRTVNUVGNiclhuWEpxQWliSjZiaUtOTGNpZk9FV3NiR2JJUG1FUGVVQk9QSTk5WWswREVlUVBRV2kyanFXalJtR0HSAacBQVVfeXFMTnRVOW00VlJOQ29XRUtTcktWTHNIVW9zdUk5U0xWUlFodGphbl93c3lHaFBLaHBrblVVT2FMV3hMVkFTUXdfS2dmb3pTUlpIREZoVEVkN0wwUm1OV0czdHRqbzRwbDU1SzlyaXB4djRJM3Rjb2dqMUNuMzFLOE5xUFJaUWpMV1BjTVpEV3M3UE9wdE84UTVJaHRBbHh4bERfdzlpRElhM1k?oc=5",
+      "title": "New Years Storms Bring Road Closures, Flash Flood Warning to OC - Voice of OC",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX1dZbGhvTDJRcDRCM0laTkJYeWZ6TVAyWXMwdDJOWVZnNVphOGRyTUNSeEF2V29NNW1ETVhoSm9Iam5MdHU3YlZZSE1GRkhXdU1FcXFmbllzMDFrZ0xoRFFlVzBaX05PTUJ2VGlvb2M1RG45c3B4ODBLQjNFTllKN0pfenBZTzAwOGlWY2x4cmpuYnZ0cHFQbw?oc=5",
       "category": "DISASTER",
       "severity": 2,
-      "seen": "2027-01-02T04:15:07+00:00",
-      "domain": "ABC7 Los Angeles",
+      "seen": "2027-01-01T18:38:19+00:00",
+      "domain": "Voice of OC",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "The Iran War Reignites. Markets Face a Rocky Start to 2027. - Barron's",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OZXl2dDZ6YmxGTHBIZHFqTXZucFdPUXFMWk15LVVFdnlpZ1BjdE5VRDM4T0xqRjJZVEJSQUZsQXhIeVU3eGp3T3l4WW1RVmVjaVB2V1VTM1BDdHlaRHdmUFVzREl0djVNTDduRG9MWE0?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2027-01-02T00:38:00+00:00",
-      "domain": "Barron's",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNU5kOUNMM1htcVdMRkF5RFRJd0cxU3NpdlRTZTZoNTFLc1pvN2tjRHNfcHFiZ2VOZHpVSnA1U1NqdWdCS0YtMHU5Yks4ZTZvODJibmw3cVZhYnRPLWotTE9fSjRwWGZULXJOMkhlMjU0cXpOV0I3WVYwRmtNZVR3aW1oMVhJbktVMVE?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2027-01-01T19:19:33+00:00",
-      "domain": "The New York Times",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "LIVE UPDATES: ‘Mother of all bombs’ used in new Iran strikes - NewsNation",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX1o1UDJ6b0ZiTFJaZm9zeUlXOFFES0pITU1JeEVQWW11dFplazFOMXd0VncwN2JZdUFwRUhSSVVrajZrSGRGUTduVThGY0IzWUhsSkFUbGVPYjFlTmJ5ZlQtRE5HcHJLTnNCS1ZXc2REZ3RaVU5fbmY1VFZzLXRnZWZhM3IyWV9tTnNHSlR0WGFod3ZjQ3ZVSngwQTRZZ9IBowFBVV95cUxNdEJKeEh0eFZLNm1NYzRRa3plN1VvSjUtd2RGdEw1RktSTnAwc1piaUFYNGNQUTZLUFQtalpzeHNCQ2pZUFBEUTJUMllheWJDNzE2eVRIYU9fLUNaZnY3Y3JUYTJTYWlQQ00tYy1wTDBCUF94QUd6ZVZFV3JRRTZNVTh6TE5qUDZxRlprUFlVT1dIR2JaelFKX0xVcW9vZDEyMFhj?oc=5",
-      "category": "CONFLICT",
+      "title": "Missile alerts issued across Ukraine after New Year ceasefire ends - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlptQlNVZFZMQWg2YUV6VEh2TGlISmcxTm0xdjZuZHkwdG5sQTRCb2pLVFBXa2JTSUJKci1FemdxWnZJQ18wSHlZNUtfVmlJdjU0d0hfN1JDWnJta0J2NTN4cmRieXRoS0JJeC1CcFhLeC1ESV9iQnIyMUpoY2E0WUt3RWdVSTJMUUFleE1LSzdEVjJEQVdpT002aDFQOV9pcGJ6eTVNWjRZUdIBrwFBVV95cUxQWFJZRHVaZkNlbk1jRHllXzF4M3ZlMUFWdjRkS3Z4X3ByQmZDb1poY0tDQm5TTUhvSHNBMS1odFh5Z083MDhvUFNDbnI0TEd0cnJkWUlwRHFRRk9vN3RPNjhhamVJMmtGY2ZUSmR5d2NjbHkzOEE4eXhuaEZQd2g3VVdxbWYyeUZDMzdmckJ3MjdGbzVjTng5WXllcVZUZXFXUUtscmtRTnN4cnN1ODNF?oc=5",
+      "category": "CEASEFIRE",
       "severity": 1,
-      "seen": "2027-01-02T03:04:10+00:00",
-      "domain": "NewsNation",
+      "seen": "2027-01-01T23:44:39+00:00",
+      "domain": "Al Jazeera",
       "language": "English",
       "sourcecountry": ""
     },
@@ -309,6 +329,26 @@
       "sourcecountry": ""
     },
     {
+      "title": "New Jersey man killed in Cumberland County home invasion - ABC11 News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcmJKRmxkSHFQN3FKdWxHeTNqTk41cHhERkxhd3FQM0VGUk9zSHJLWlRYUmwwcG90TnVCZl80SlpVMFdCaXBDUk02cjNweWJZaGhSSnNndUFPN1FOY09TQzlkSjRQMEwzeUZiREY5enJleFIzX3FieHVIQ3kzTFlEadIBhgFBVV95cUxQYTNQSnNVeXRjSndlbHJkRFdNRVJrUVVUU2RvV0NTRUdIVnBfY1BOTnVJbWwzZ3RyWmF3ZXREZlBUVDRaOUlwdWhsdW5JazZOSWtCZ2I4Y0pZenNDZ285VWUwM2VXdGdoYXdGQU02ZnZIM3FPZVJwUGlrOUpoZmo3eDBiNFZWQQ?oc=5",
+      "category": "WAR",
+      "severity": 3,
+      "seen": "2027-01-01T22:27:13+00:00",
+      "domain": "ABC11 News",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "EXCLUSIVE: Iran's security chiefs poised to steer war as Khamenei's fate unclear - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
+      "category": "CONFLICT",
+      "severity": 2,
+      "seen": "2027-01-02T13:42:24+00:00",
+      "domain": "Reuters",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
       "title": "NRT Global Flood Products - NASA Earthdata (.gov)",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlM4aGtsUXJCX3hBTkpPeTVKUEJfaHpkdC1STU9LQlpNQXoxb2podWxEN2MwMnhnN2ZRM1ZCUkhoSHBUcjdObFlEX2hOWEduZlMzc1B5U1dyQWExSk1pNWtobjM0c3J3azA0M1duVkZ6Vm00aUk4U2luYlI1djYxMEJIaGNfTnotWEllNF9LSWxtREcxX2FGVFdmX0E0WGpE?oc=5",
       "category": "DISASTER",
@@ -319,92 +359,52 @@
       "sourcecountry": ""
     },
     {
-      "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BeU5LZU1lRk5MdHQyaHZnZ3RFamRwQzNWTTNYQmpHTlVjdVRZM0stWk5vcGNmWmNGUDZ5S3VONXlWUWZkTkpVQ0RZckk3NEpGZ0VLTTctTy1pR1k?oc=5",
-      "category": "CEASEFIRE",
-      "severity": 2,
-      "seen": "2027-01-01T21:47:59+00:00",
-      "domain": "BBC",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "House Democrats plan early votes targeting Trump’s Medicaid cuts, war powers and Canada tariffs - Politico",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWEowaHhTT0JlSVQxdXp2UkNybl9zLVo1VWFMOWlFQmFZT2JYNG9SeHhlakJ1MTRYWXRjTlZjcW9EY05mdWhDZ3lYWk9OV1JKMzRjbnZCYXYxSFZ5NU51UFdwNVdaXzRac0x0Y1B6NHQyT25lU0dvMTZTN2hvcmFvLWhGU29fUy1DalBr?oc=5",
+      "title": "Trump believes Iran attack is ‘his closing act’ of the war analyst says - CNN",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNUl2ajBldDRsNWRWYjF0RUdEX294Mmdhem9FWlFBTVl5elVEZFF0REdWNkFsX0trY1J2bXl6bGZxTjF4N2k2cGpUMXRuWU1qSDdPa21MNG9lcTdaaEFmbFBCN2JsWmlqRXZIV3lSd3lxV2VOS0FsQUEyWFVIdHN3LTBLOVI1UHFKY2ZvZkVfNUdKczB3VXEybFF2SQ?oc=5",
       "category": "CONFLICT",
       "severity": 2,
-      "seen": "2027-01-01T23:52:00+00:00",
-      "domain": "Politico",
+      "seen": "2027-01-02T04:59:35+00:00",
+      "domain": "CNN",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "Former CENTCOM Deputy: Iran's Missile, Drone Capabilities Are Key To Ending War - Radio Free Europe/Radio Liberty",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMWgtbVhNOU1TcDlFSm5yU0Ffc0xubEM4enhkSFRfVE9vM0R6aTZreTBnZDhlaE9SdzJnQU9fMjFwWXVsUnF3NWZmZ0lRMDFWc1RQbUE4dm5WRllYd0dfTnIyNnNEU2xDSk5vel94a1JpTy1IUnI3SGtNTjIxUGk4eWhCbFlQV3hpUWt0UDhTY9IBkgFBVV95cUxPbmEyT2lQcEtHQVlxYWRZSDJzVk1lekFITWZHOG4wVklocjk1bXhuc295d0hDajVOYi0tMTRMTzNlYW03aVd3WkV3SjA1bHJFRWsyekw5OUIzUl83YzNwaHpiUWV4Y1dsbGRocXZTbzdBQzFEV3NfSEV3bzJEVzNTLVdBSGF0cHRUY1ZvZkpJMGFOUQ?oc=5",
+      "title": "Ebola outbreak update as of December 30 - Outbreak News Today",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTHpEUHZsZGZtTkJ6SjcxTWlHU0FWM0VwRE1JalBsQ1ZvSWx2Z0RaSUt3dkFhMmp3TnRtVWstZ1MyLUVNcjBKSDJjN29GNE5qUy12d2NGMjIxclVlZHpqY0ZvdUlQb2FVOWFpTERLcS1aWlAwUGJ0MnN0TlNyeDBPQzhWRW9uV25E?oc=5",
+      "category": "PANDEMIC",
+      "severity": 2,
+      "seen": "2027-01-02T14:00:14+00:00",
+      "domain": "Outbreak News Today",
+      "language": "English",
+      "sourcecountry": ""
+    },
+    {
+      "title": "US and Israel attack Iran again: What we know so far - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYUFtNXB2d3dNVm9sWU9zMjBlMUxxaHFSOXBqRU15WEc2Q080cXFNSFVtem1OOHdYbEZqaGpKLU1LOWIwUVRNcVF0S2haYTFPbFM4ejNKM2J1QUVuZlJRSTc4SVFOcU5WOVk5UW1Xb2RSTEh6MU5KM21ER2JBMjhJdWdnVWJScm85eGFSMVhqNzVTY1F3TVHSAZsBQVVfeXFMT2RDNEFpZWppTzZqYk5JMXhBYy1FTlZkSXlLMk9vdzFLd2hrSHBGa0c3WXdYcWo4T1JZLU1wZGtCZzVXOFlSeFJINkRhMkpCcGlZS3VKYjJvVmRmYUxlMk0tbXZRUHd1YldxcDVOQnFORGdYYzJ3VFd1aVg0ZmxmN2FUS1k3MElfcjdlRGdDY0tyQkRrdzJiLXUzS2s?oc=5",
       "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2027-01-02T02:58:49+00:00",
-      "domain": "Radio Free Europe/Radio Liberty",
+      "severity": 1,
+      "seen": "2027-01-02T10:54:10+00:00",
+      "domain": "Al Jazeera",
       "language": "English",
       "sourcecountry": ""
     },
     {
-      "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWVZWTHhELTQyOXE2Y0JteVpnU3hwckExYnR3OXNTOVJ5ZmlKRzBJYVk2WWFwSkVmOC1PRHZMVGo4WFlvSlA4dTRudjM4eVdMSHJaTElKM01nRVVKeFI2VDV0cGdrUnNoazdmS1B3Wm5HaHRZMXNTSXNkaVE1eGdFYkxSdkVxSlpNaHp4UFBwNDI3cGEtN1VOWTF2ZmhVTXVhRUtTdVR1R2l2WkE?oc=5",
-      "category": "AI",
-      "severity": 2,
-      "seen": "2027-01-02T02:30:00+00:00",
-      "domain": "The Guardian",
+      "title": "US-Iran news today: Nearly 100 people killed, 389 hurt, in US and Israeli strikes in Iran, Iran's health ministry says - ABC7 Chicago",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSjVLV01xaGtEZ0IyZUx2OUtvUDRFSUllWGFiWGI5bE5qN0RWNDJReE4wdHJWNi1VV1drVjV4UnZ2V2MyRWdibHdqa1dkN3NKOUtqQWsyZEwxejFpUWg3T0ppZHQxVzJmRGRfTFU3UXJNZVloSE5pSFF4X3M3QlBtVk9oOUNuMFdfcFRCZlZsTEt3UmxPd1BVOWFhMC1rZmpWQW02VmJfdmJKSndDMW1ROEhacFRiMm92aXU1Z9IBwgFBVV95cUxPRVJrOWh6TXVXYVBVLWlhMmlGbl9NSjZqdXZYLTctTkRFLURtUzNVVHU0bERGWWJ0SEpReXJ3VWUza01KOVlraXNYMG5xOUJlaHdkZFFZQlJQLVhvenFJbzhWMFBBMEhCOGdfTnVZT2FwbVdSZTVpQk9wTGtBdGxwWHlzUVBUVExBTHJpVHlOdDdxXy16WkQzNjRiZUZ5ZjVtdVBXZ05ka2lxVWM4TVlqQmc1SDNTcDAzdy1qWVdPZGV3QQ?oc=5",
+      "category": "CONFLICT",
+      "severity": 1,
+      "seen": "2027-01-02T11:35:26+00:00",
+      "domain": "ABC7 Chicago",
       "language": "English",
       "sourcecountry": ""
     },
     {
       "title": "Video: Floodwaters swallow cars, destroy roads in Hesperia as atmospheric river slams Southern California - FOX Weather",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTG5ZdTFaenRXcTlMcTdRWFlwNTZzeWNXN2IzbE43ZVltY2trbkRSM1hnZEl2RHZjOUk0Nkt4d1pTYkVKSEY0TEYzdm8wZWtuVVk1MkMzd21iM255QWZCQ1FWcXFHTVV4andWc3VxNDRIN1JZRnREQmtrVFVHQTNGdGU3RlAzUGQxbjJ5Znc5bklURTRWcFFNZVhlS3pIYW1lRHFMNnlaV2l4WWdrYngzTlNB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTG5ZdTFaenRXcTlMcTdRWFlwNTZzeWNXN2IzbE43ZVltY2trbkRSM1hnZEl2RHZjOUk0Nkt4d1pTYkVKSEY0TEYzdm8wZWtuVVk1MkMzd21iM255QWZCQ1FWcXFHTVV4andWc3VxNDRIN1JZRnREQmtrVFVHQTNGdGU3RlAzUGQxbjJ5Znc5bklURTRWcFFNZVhlS3pIYW1lRHFMNnlaV2l4WWdrYngzTlNB0gG3AUFVX3lxTE1GM295WkJJbnpsWEUtdVhwVThqWklBek40d3gzSmFBZ3dEUzhNbEluZFFkR0RHSDBKeXVwWFdfMlNmMHN4dXRqZHBydzU2ZHZKbkZza2JqcVM4T3VJMEFzNjYwV09jSEk2ejl1MHdrUkJWM0xTUWZjcFgyMEpfT1lfU2hfQ0ZySlBaWXhGa0Vab3JtRmFfY25VaHU3anFfSHJrMk1meEhHV1ZYUUVEY2pvVXNpNm5aVQ?oc=5",
       "category": "DISASTER",
       "severity": 2,
       "seen": "2027-01-02T01:49:00+00:00",
       "domain": "FOX Weather",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "6PM: Fashion Valley, Sports Arena areas flood as powerful storm hits San Diego - cbs8.com",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQV2F1aUt2dElCNFcwLVVhM3ZvREo0dF82RUh0VXd6enZEZTduMnd4YlRJZmlxWFpsWXNFeWFMbTdJbVg3S3J1THZiOVI3emNMeF96MEQ3ZE1BZUJiUFZhcW1SN2I4UjBSMEpLWktrbXZPS190OFd3Z1A3Tl9KSzQ0V3IxSkxHMzdPZHNOemRfaEpaa3V3M0N4YmJEZE9CU1ZVS2JVbkpqNUtHdWdiMXkzOXFkV2hnc1dwZFpkS3gtV1Ywc0dsbzhoMW5yZmNXOGFoRG1qZEh5Ymk5UVZkS3FFMllnalE1Q1VkcGE5RUY4MTdGekJ0cGQtemlNOA?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2027-01-02T02:24:00+00:00",
-      "domain": "cbs8.com",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Man dead in home invasion, Cumberland County deputies investigating - WRAL",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYXR4MWVocDdoS2tuYWUzVXlZWjlaX0lab2RaNzd4THVuNk9RRC1mSVNCOGpKN3VqaC1GLUIzR2lCaDBjQTZvSGc2RzJaMng5WmVBZnZWNm5RYmgyUVcwWFhuVllITUFTVzA5SlRLc1lwSnc2ZGtKajJtMUtoWmEwUFZ4eU9kZEhNR0xfVGxJZHE0UUVmQjhBa2l5cTBvU0psbXJfRUtRWk9QM3pGWmc?oc=5",
-      "category": "WAR",
-      "severity": 3,
-      "seen": "2027-01-02T00:02:10+00:00",
-      "domain": "WRAL",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "December 2026 Flooding - National Park Service (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QQ0dST1c2OVNsRTVKdlphOHFfVDltS3gzZ2dFSVRFTHhkbE9qQ3hfZVR2R21WV2JHZUhMei10dUZRcTItdnF1VW5VZXNsbGFqVXRmWU1wZWc2dm5ZWV9EamphWVZwdzVUYm00dFlPTQ?oc=5",
-      "category": "DISASTER",
-      "severity": 2,
-      "seen": "2026-12-30T08:00:00+00:00",
-      "domain": "National Park Service (.gov)",
-      "language": "English",
-      "sourcecountry": ""
-    },
-    {
-      "title": "Jeffries, Schumer vow to end ‘reckless’ war after renewed Iran strikes - The Hill",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5cFYzUzBqMVVpcWhUNmtGeDI2cm51d2t2dnRnbmpVa3pRV1NwY3oyYkhIRTFtbjliYzB5QVhyQnhKeURiX0NkbC1IYXNhMmVFbDZwc3lVanVyam1KVXlkNWNNYThOVC1QVndNOTBoYXRGenJsN0V3dUhZVdIBgAFBVV95cUxQLVlOa0Z6QjFlLTJMdkYwYVpIc0lOMlJtVDhyQkU4MUItSEk5a0E3Ui1DVE5xNmhPUjV1QWhGVDlhR3RiaWNILTZCNU9reExuUzJyQTFXQ0lvM3J0aTc1RGZCTlRGR0NxbGdlYTdGRTY4aGJieU5ObU1lWlRDcVBVRg?oc=5",
-      "category": "CONFLICT",
-      "severity": 2,
-      "seen": "2027-01-02T00:41:00+00:00",
-      "domain": "The Hill",
       "language": "English",
       "sourcecountry": ""
     }
